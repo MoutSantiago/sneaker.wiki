@@ -82,6 +82,15 @@ La información deberá estar disponible:
 - Mediante notificaciones enviadas por correo electrónico cuando corresponda.
 
 ---
+### RF11 – Historial de compras
+El sistema deberá permitir a los clientes consultar el historial de compras realizadas.
+Para cada compra se deberá mostrar información relevante.
+Muestra los detalles como:
+- Estado del envio
+- Importe
+El cliente puede recomprar un pedido mediante el hisotrial, anadiendolo al carrito.
+
+---
 ### Usuario
 - Navegar por el catálogo sin necesidad de iniciar sesión.
 - Buscar y filtrar productos.
