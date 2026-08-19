@@ -70,6 +70,11 @@ Durante el proceso de compra, el sistema deberá permitir:
 9. Permitir el retorno del usuario a la página principal.  
 
 ---
+### RF09 – Integración con Mercado Pago
+El sistema deberá integrar un medio de pago electrónico mediante Mercado Pago.  
+El sistema deberá registrar el resultado del proceso de pago y asociarlo con la compra correspondiente.
+
+---
 ### Usuario
 - Navegar por el catálogo sin necesidad de iniciar sesión.
 - Buscar y filtrar productos.
