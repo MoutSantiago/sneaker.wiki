@@ -1,1 +1,7 @@
-Welcome to the sneaker_c wiki!
+# Requerimientos
+---
+## Funcionales
+- Inicio de secion con una red social
+
+## No funcionales
+- Test
