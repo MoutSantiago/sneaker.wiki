@@ -50,6 +50,7 @@ Además, el sistema deberá permitir iniciar sesión utilizando, como mínimo, u
 - Gestionar productos.
 - Gestionar la información asociada a los productos.
 - Gestionar promociones.
+- Gestionar combos.
 - Generar y administrar cupones de descuento.
 - Consultar ventas.
 - Consultar estadísticas.
