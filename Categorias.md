@@ -22,3 +22,8 @@
 - Medias
 - Cordones
 - Plantillas
+
+## Cupones
+- Usos
+- Fecha de inicio
+- Fecha de fin
