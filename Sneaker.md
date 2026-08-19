@@ -1,7 +1,7 @@
 ### Ubicación
 Concepción del Uruguay, Entre Ríos (sin local físico de atención al público, solo un almacén/depósito de stock).
 
-### Dueños/Administradores:
+### Dueños
 - **Nicolás**
 - **Agustín**
 
