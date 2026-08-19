@@ -24,6 +24,7 @@
 - Consultar ventas.
 - Consultar estadísticas.
 - Recibir avisos relacionados con productos sin stock o con bajo stock.
+- Puede hacer consultas al soporte.
 
 ## No funcionales
 - El stock no puede ser modificado manualmente, solo mediante compra de productos, venta o extraccion.
