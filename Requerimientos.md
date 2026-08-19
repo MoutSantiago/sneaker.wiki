@@ -1,6 +1,6 @@
 ## Funcionales
 
-### RF01 – Navegación del catálogo
+### RF01 - Navegación del catálogo
 El sistema deberá permitir a los usuarios navegar y consultar el catálogo de productos sin necesidad de iniciar sesión. El catálogo deberá incluir productos pertenecientes, entre otras, a las siguientes categorías:
 - Zapatillas deportivas
 - Zapatillas casuales
@@ -9,12 +9,12 @@ El sistema deberá permitir a los usuarios navegar y consultar el catálogo de p
 Los combos deberán estar condicionados a la disponibilidad de los productos que los componen.
 
 ---
-### RF02 – Búsqueda de productos
+### RF02 - Búsqueda de productos
 El sistema deberá permitir realizar búsquedas de productos dentro del catálogo.  
 La búsqueda deberá permitir filtrar productos utilizando los diferentes atributos disponibles.
 
 ---
-### RF03 – Asistente de búsqueda
+### RF03 - Asistente de búsqueda
 El sistema deberá contar con un asistente que permita recomendar productos a los clientes de acuerdo con sus preferencias y necesidades.  
 El asistente podrá utilizar información como:
 - Tipo de actividad o uso.
@@ -22,19 +22,19 @@ El asistente podrá utilizar información como:
 - Categoría del producto.
 
 ---
-### RF04 – Registro e inicio de sesión
+### RF04 - Registro e inicio de sesión
 El sistema deberá permitir a los usuarios registrarse e iniciar sesión.  
 El registro deberá incluir mecanismos de validación y seguridad de credenciales.  
 En caso de utilizar un sistema tradicional de registro mediante correo electrónico y contraseña, deberá existir un mecanismo de verificación de contraseña.  
 Además, el sistema deberá permitir iniciar sesión utilizando, como mínimo, una red social o proveedor externo.
 
 ---
-### RF05 – Gestión de favoritos
+### RF05 - Gestión de favoritos
 El sistema deberá permitir a los clientes autenticados agregar y eliminar productos de una lista de favoritos.  
 La funcionalidad de favoritos estará disponible únicamente para usuarios que hayan iniciado sesión.
 
 ---
-### RF06 – Gestión del carrito
+### RF06 - Gestión del carrito
 El sistema deberá permitir a los clientes agregar productos al carrito de compras.  
 El cliente podrá: 
 - Agregar productos
@@ -45,7 +45,7 @@ El cliente podrá:
 - Aplicar cupones de descuento (porcentuales)
 
 ---
-### RF07 – Gestión de direcciones
+### RF07 - Gestión de direcciones
 El cliente deberá poder registrar una o más direcciones asociadas a su perfil.  
 Las direcciones deberán poder:
 - Agregarse.
@@ -55,9 +55,10 @@ Las direcciones deberán poder:
 El usuario también deberá tener la posibilidad de registrar o modificar una dirección antes de finalizar una compra.
 
 ---
-### RF08 – Proceso de compra
+### RF08 - Proceso de compra
 Para realizar una compra, el cliente deberá iniciar sesión.  
-Si el pago es rechazado, el sistema muestra el mensaje correspondiente, devuelve los productos al carrito y deja el stock intacto.  
+Si el pago es rechazado, el sistema muestra el mensaje correspondiente, devuelve los productos al carrito y deja el stock intacto.
+El sistema deberá validar la disponibilidad de los productos antes de permitir continuar con una compra.  
 Durante el proceso de compra, el sistema deberá permitir:
 1. Seleccionar o registrar una dirección de envío.
 2. Revisar el detalle de la compra.
@@ -70,19 +71,19 @@ Durante el proceso de compra, el sistema deberá permitir:
 9. Permitir el retorno del usuario a la página principal.  
 
 ---
-### RF09 – Integración con Mercado Pago
+### RF09 - Integración con Mercado Pago
 El sistema deberá integrar un medio de pago electrónico mediante Mercado Pago.  
 El sistema deberá registrar el resultado del proceso de pago y asociarlo con la compra correspondiente.
 
 ---
-### RF10 – Seguimiento de pedidos
+### RF10 - Seguimiento de pedidos
 El sistema deberá permitir a los clientes consultar el estado de sus pedidos.
 La información deberá estar disponible:
 - Desde la interfaz del sistema.
 - Mediante notificaciones enviadas por correo electrónico cuando corresponda.
 
 ---
-### RF11 – Historial de compras
+### RF11 - Historial de compras
 El sistema deberá permitir a los clientes consultar el historial de compras realizadas.
 Para cada compra se deberá mostrar información relevante.
 Muestra los detalles como:
@@ -91,7 +92,7 @@ Muestra los detalles como:
 El cliente puede recomprar un pedido mediante el hisotrial, anadiendolo al carrito.
 
 ---
-### RF12 – Repetición de compras
+### RF12 - Repetición de compras
 El sistema deberá permitir a los clientes repetir compras realizadas anteriormente, anadiendolas de nuevo al carrito.  
 El sistema deberá verificar nuevamente la disponibilidad y el precio actual de los productos antes de confirmar una nueva compra.
 
@@ -125,11 +126,26 @@ El sistema deberá verificar nuevamente la disponibilidad y el precio actual de 
 - Puede contactar con el soporte.
 - Posibilidad de exportar el historial de ventas o informes en formato Excel para respaldar la información histórica que ya venían manejando de forma casera.
 - Actualizar el estado de los envios.
+- Se avisara al administrador sobre productos con poco stock.
 
 ---
 ## No funcionales
-- El stock no puede ser modificado manualmente, solo mediante compra de productos, venta o extraccion.
-- El sistema deberá validar la disponibilidad de los productos antes de permitir continuar con una compra.
-- Tiene que ser un aplicativo web responsive.
-- Se avisara al administrador sobre productos con poco stock.
-- La pagina no debe quedar cargada, si se agrega que sume.
+
+### RNF01 - Diseño responsive
+La plataforma deberá ser responsive y permitir una correcta utilización desde diferentes tipos de dispositivos, especialmente computadoras y dispositivos móviles.
+
+---
+### RNF02 - Seguridad
+El sistema deberá implementar mecanismos adecuados para la autenticación y protección de las credenciales de los usuarios.
+
+---
+### RNF03 - Integración externa
+El sistema deberá integrarse con Mercado Pago para procesar los pagos electrónicos.
+
+---
+### RNF04 - Notificaciones
+El sistema deberá contar con la capacidad de enviar notificaciones mediante correo electrónico.
+
+---
+### RNF05 - Menejo de stock
+El stock no puede ser modificado manualmente, solo mediante compra de productos, venta o extraccion.
