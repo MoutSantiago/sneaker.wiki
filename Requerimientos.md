@@ -10,7 +10,7 @@ Los combos deberán estar condicionados a la disponibilidad de los productos que
 
 ---
 ### RF02 – Búsqueda de productos
-El sistema deberá permitir realizar búsquedas de productos dentro del catálogo.
+El sistema deberá permitir realizar búsquedas de productos dentro del catálogo.\n
 La búsqueda deberá permitir filtrar productos utilizando los diferentes atributos disponibles.
 
 ---
