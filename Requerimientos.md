@@ -75,6 +75,13 @@ El sistema deberá integrar un medio de pago electrónico mediante Mercado Pago.
 El sistema deberá registrar el resultado del proceso de pago y asociarlo con la compra correspondiente.
 
 ---
+### RF10 – Seguimiento de pedidos
+El sistema deberá permitir a los clientes consultar el estado de sus pedidos.
+La información deberá estar disponible:
+- Desde la interfaz del sistema.
+- Mediante notificaciones enviadas por correo electrónico cuando corresponda.
+
+---
 ### Usuario
 - Navegar por el catálogo sin necesidad de iniciar sesión.
 - Buscar y filtrar productos.
@@ -103,6 +110,7 @@ El sistema deberá registrar el resultado del proceso de pago y asociarlo con la
 - Recibir avisos relacionados con productos sin stock o con bajo stock.
 - Puede contactar con el soporte.
 - Posibilidad de exportar el historial de ventas o informes en formato Excel para respaldar la información histórica que ya venían manejando de forma casera.
+- Actualizar el estado de los envios.
 
 ---
 ## No funcionales
