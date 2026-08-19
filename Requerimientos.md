@@ -126,3 +126,5 @@ El cliente puede recomprar un pedido mediante el hisotrial, anadiendolo al carri
 - El stock no puede ser modificado manualmente, solo mediante compra de productos, venta o extraccion.
 - El sistema deberá validar la disponibilidad de los productos antes de permitir continuar con una compra.
 - Tiene que ser un aplicativo web responsive.
+- Se avisara al administrador sobre productos con poco stock.
+- La pagina no debe quedar cargada, si se agrega que sume.
