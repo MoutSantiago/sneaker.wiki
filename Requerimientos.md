@@ -55,7 +55,7 @@ Además, el sistema deberá permitir iniciar sesión utilizando, como mínimo, u
 - Consultar ventas.
 - Consultar estadísticas.
 - Recibir avisos relacionados con productos sin stock o con bajo stock.
-- Puede hacer consultas al soporte.
+- Puede contactar con el soporte.
 
 ---
 ## No funcionales
