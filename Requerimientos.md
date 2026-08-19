@@ -12,6 +12,14 @@ Los combos deberán estar condicionados a la disponibilidad de los productos que
 El sistema deberá permitir realizar búsquedas de productos dentro del catálogo.
 La búsqueda deberá permitir filtrar productos utilizando los diferentes atributos disponibles.
 
+### RF03 – Asistente de búsqueda
+El sistema deberá contar con un asistente que permita recomendar productos a los clientes de acuerdo con sus preferencias y necesidades.
+El asistente podrá utilizar información como:
+- Tipo de actividad o uso.
+- Preferencias de calzado.
+- Categoría del producto.
+- Otras características relevantes del producto.
+
 ### Usuario
 - Navegar por el catálogo sin necesidad de iniciar sesión.
 - Buscar y filtrar productos.
