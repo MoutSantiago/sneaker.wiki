@@ -24,6 +24,7 @@
 - Plantillas
 
 ## Cupones
+- Porcentaje
 - Usos
 - Fecha de inicio
 - Fecha de fin
