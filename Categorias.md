@@ -8,9 +8,13 @@
 - Talle.
 - Color.
 - Material.
-- Estado (activo / inactivo).
+- Estado.
+  - Activo.
+  - Inactivo
 - Tipo de uso.
-- Disponibilidad.
+  - Basquet.
+  - Correr.
+  - Etc.
 - Garantia
 
 ## Accesorios
