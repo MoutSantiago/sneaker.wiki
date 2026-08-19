@@ -10,3 +10,5 @@ Venden calzado por redes sociales y WhatsApp (lo cual seguirán haciendo en para
 
 ### Identidad visual
 Se partirá de un logotipo oficial que les darán para extraer los colores principales y guiar el diseño. La estética debe ser formal, limpia y que cumpla su finalidad de manera directa.
+
+---
