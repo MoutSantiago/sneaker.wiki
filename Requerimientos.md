@@ -29,6 +29,11 @@ En caso de utilizar un sistema tradicional de registro mediante correo electrón
 Además, el sistema deberá permitir iniciar sesión utilizando, como mínimo, una red social o proveedor externo.
 
 ---
+### RF05 – Gestión de favoritos
+El sistema deberá permitir a los clientes autenticados agregar y eliminar productos de una lista de favoritos.  
+La funcionalidad de favoritos estará disponible únicamente para usuarios que hayan iniciado sesión.
+
+---
 ### Usuario
 - Navegar por el catálogo sin necesidad de iniciar sesión.
 - Buscar y filtrar productos.
