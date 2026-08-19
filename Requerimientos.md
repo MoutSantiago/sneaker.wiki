@@ -56,7 +56,9 @@ El usuario también deberá tener la posibilidad de registrar o modificar una di
 
 ---
 ### RF08 – Proceso de compra
-Para realizar una compra, el cliente deberá iniciar sesión. Durante el proceso de compra, el sistema deberá permitir:
+Para realizar una compra, el cliente deberá iniciar sesión.
+Si el pago es rechazado, el sistema muestra el mensaje correspondiente, devuelve los productos al carrito y deja el stock intacto.
+Durante el proceso de compra, el sistema deberá permitir:
 1. Seleccionar o registrar una dirección de envío.
 2. Revisar el detalle de la compra.
 3. Aplicar descuentos o cupones, si corresponde.
@@ -65,7 +67,6 @@ Para realizar una compra, el cliente deberá iniciar sesión. Durante el proceso
 6. Generar un comprobante de la operación.
 7. Mostrar al usuario una confirmación de la compra.
 8. Permitir el retorno del usuario a la página principal.  
-Si el pago es rechazado, el sistema muestra el mensaje correspondiente, devuelve los productos al carrito y deja el stock intacto.
 
 ---
 ### Usuario
