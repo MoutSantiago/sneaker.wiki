@@ -6,7 +6,7 @@ El sistema deberá permitir a los usuarios navegar y consultar el catálogo de p
 - Zapatillas casuales.
 - Accesorios.
 - Combos de productos.
-  Los combos deberán estar condicionados a la disponibilidad de los productos que los componen.
+Los combos deberán estar condicionados a la disponibilidad de los productos que los componen.
 
 ### Usuario
 - Navegar por el catálogo sin necesidad de iniciar sesión.
