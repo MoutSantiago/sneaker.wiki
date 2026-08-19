@@ -300,15 +300,18 @@ RN09. La información de una compra deberá persistirse en la base de datos.
 RN10. El proceso de compra deberá requerir una dirección de envío válida.
 
 # 10. Requerimientos no funcionales
-RNF01 – Diseño responsive
+## RNF01 – Diseño responsive
 La plataforma deberá ser responsive y permitir una correcta utilización desde diferentes tipos
 de dispositivos, especialmente computadoras y dispositivos móviles.
-RNF02 – Seguridad
+
+## RNF02 – Seguridad
 El sistema deberá implementar mecanismos adecuados para la autenticación y protección de
 las credenciales de los usuarios.
-RNF03 – Integración externa
+
+## RNF03 – Integración externa
 El sistema deberá integrarse con Mercado Pago para procesar los pagos electrónicos.
-RNF04 – Comunicación
+
+## RNF04 – Comunicación
 El sistema deberá contar con la capacidad de enviar comunicaciones mediante correo
 electrónico.
 
