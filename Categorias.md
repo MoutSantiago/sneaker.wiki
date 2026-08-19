@@ -28,3 +28,6 @@
 - Usos
 - Fecha de inicio
 - Fecha de fin
+
+## Estadisticas de administrador
+- Productos mas vendidos
