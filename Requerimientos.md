@@ -10,12 +10,12 @@ Los combos deberán estar condicionados a la disponibilidad de los productos que
 
 ---
 ### RF02 – Búsqueda de productos
-El sistema deberá permitir realizar búsquedas de productos dentro del catálogo.\n
+El sistema deberá permitir realizar búsquedas de productos dentro del catálogo.  
 La búsqueda deberá permitir filtrar productos utilizando los diferentes atributos disponibles.
 
 ---
 ### RF03 – Asistente de búsqueda
-El sistema deberá contar con un asistente que permita recomendar productos a los clientes de acuerdo con sus preferencias y necesidades.
+El sistema deberá contar con un asistente que permita recomendar productos a los clientes de acuerdo con sus preferencias y necesidades.  
 El asistente podrá utilizar información como:
 - Tipo de actividad o uso.
 - Preferencias de calzado.
@@ -23,9 +23,9 @@ El asistente podrá utilizar información como:
 
 ---
 ### RF04 – Registro e inicio de sesión
-El sistema deberá permitir a los usuarios registrarse e iniciar sesión.
-El registro deberá incluir mecanismos de validación y seguridad de credenciales.
-En caso de utilizar un sistema tradicional de registro mediante correo electrónico y contraseña, deberá existir un mecanismo de verificación de contraseña.
+El sistema deberá permitir a los usuarios registrarse e iniciar sesión.  
+El registro deberá incluir mecanismos de validación y seguridad de credenciales.  
+En caso de utilizar un sistema tradicional de registro mediante correo electrónico y contraseña, deberá existir un mecanismo de verificación de contraseña.  
 Además, el sistema deberá permitir iniciar sesión utilizando, como mínimo, una red social o proveedor externo.
 
 ---
