@@ -7,3 +7,5 @@
 * En calzado deportivo, ¿entran la venta de botines?
 * ¿Los accesorios son únicamente cordones, plantillas y medias o hay otras más?
 * ¿Qué tipo de medias entran?
+* ¿El comprobante de compra se envía únicamente al correo o se puede ver también por la interfaz web?
+* ¿Cuáles son los estados del envío?
