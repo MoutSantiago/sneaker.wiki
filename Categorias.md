@@ -1,21 +1,21 @@
 ## Zapatillas
-- Id.
-- Marca.
-- Categoría.
+- Id
+- Marca
+- Categoría
   - Deportivas
   - Casualaes
   - Urbanas?
-- Precio.
-- Talle.
-- Color.
-- Material.
-- Estado.
-  - Activo.
+- Precio
+- Talle
+- Color
+- Material
+- Estado
+  - Activo
   - Inactivo
-- Tipo de uso.
-  - Basquet.
-  - Correr.
-  - Etc.
+- Tipo de uso
+  - Basquet
+  - Correr
+  - Etc
 - Garantia
 
 ## Accesorios
