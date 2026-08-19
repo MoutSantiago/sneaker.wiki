@@ -66,7 +66,8 @@ Durante el proceso de compra, el sistema deberá permitir:
 5. Registrar la compra en la base de datos.
 6. Generar un comprobante de la operación.
 7. Mostrar al usuario una confirmación de la compra.
-8. Permitir el retorno del usuario a la página principal.  
+8. Enviar comprobante por email.
+9. Permitir el retorno del usuario a la página principal.  
 
 ---
 ### Usuario
