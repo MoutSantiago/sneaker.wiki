@@ -72,6 +72,7 @@ El cliente podrá:
 - Consultar estadísticas.
 - Recibir avisos relacionados con productos sin stock o con bajo stock.
 - Puede contactar con el soporte.
+- Posibilidad de exportar el historial de ventas o informes en formato Excel para respaldar la información histórica que ya venían manejando de forma casera.
 
 ---
 ## No funcionales
