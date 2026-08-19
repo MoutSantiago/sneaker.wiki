@@ -22,6 +22,13 @@ El asistente podrá utilizar información como:
 - Categoría del producto.
 
 ---
+### RF04 – Registro e inicio de sesión
+El sistema deberá permitir a los usuarios registrarse e iniciar sesión.
+El registro deberá incluir mecanismos de validación y seguridad de credenciales.
+En caso de utilizar un sistema tradicional de registro mediante correo electrónico y contraseña, deberá existir un mecanismo de verificación de contraseña.
+Además, el sistema deberá permitir iniciar sesión utilizando, como mínimo, una red social o proveedor externo.
+
+---
 ### Usuario
 - Navegar por el catálogo sin necesidad de iniciar sesión.
 - Buscar y filtrar productos.
