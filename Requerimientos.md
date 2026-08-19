@@ -34,6 +34,17 @@ El sistema deberá permitir a los clientes autenticados agregar y eliminar produ
 La funcionalidad de favoritos estará disponible únicamente para usuarios que hayan iniciado sesión.
 
 ---
+### RF06 – Gestión del carrito
+El sistema deberá permitir a los clientes agregar productos al carrito de compras.  
+El cliente podrá: 
+- Agregar productos
+- Eliminar productos
+- Modificar la cantidad de unidades de un producto
+- Continuar agregando productos mientras mantiene un carrito activo
+- Visualizar el detalle de los productos seleccionados
+- Aplicar cupones de descuento
+
+---
 ### Usuario
 - Navegar por el catálogo sin necesidad de iniciar sesión.
 - Buscar y filtrar productos.
@@ -65,3 +76,4 @@ La funcionalidad de favoritos estará disponible únicamente para usuarios que h
 ---
 ## No funcionales
 - El stock no puede ser modificado manualmente, solo mediante compra de productos, venta o extraccion.
+- El sistema deberá validar la disponibilidad de los productos antes de permitir continuar con una compra.
