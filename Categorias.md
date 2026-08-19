@@ -30,6 +30,7 @@
 - Fecha de fin
 
 ## Estadisticas
+- Todas las estadisticas posibles.
 - Productos más vendidos y evolución de las ventas a lo largo del tiempo.
 - Alertas visuales cuando un producto se está quedando sin stock.
 - Métricas financieras y de rendimiento (ingresos semanales, etc., presentados de forma clara, sin requerir gráficos complejos obligatorios, pero sumando valor si se incorporan).
