@@ -91,6 +91,11 @@ Muestra los detalles como:
 El cliente puede recomprar un pedido mediante el hisotrial, anadiendolo al carrito.
 
 ---
+### RF12 – Repetición de compras
+El sistema deberá permitir a los clientes repetir compras realizadas anteriormente, anadiendolas de nuevo al carrito.  
+El sistema deberá verificar nuevamente la disponibilidad y el precio actual de los productos antes de confirmar una nueva compra.
+
+---
 ### Usuario
 - Navegar por el catálogo sin necesidad de iniciar sesión.
 - Buscar y filtrar productos.
