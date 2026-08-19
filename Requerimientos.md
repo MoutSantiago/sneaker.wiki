@@ -87,7 +87,7 @@ El sistema deberá permitir a los clientes consultar el historial de compras rea
 Para cada compra se deberá mostrar información relevante.
 Muestra los detalles como:
 - Estado del envio
-- Importe
+- Importe  
 El cliente puede recomprar un pedido mediante el hisotrial, anadiendolo al carrito.
 
 ---
