@@ -77,3 +77,4 @@ El cliente podrá:
 ## No funcionales
 - El stock no puede ser modificado manualmente, solo mediante compra de productos, venta o extraccion.
 - El sistema deberá validar la disponibilidad de los productos antes de permitir continuar con una compra.
+- Tiene que ser un aplicativo web responsive.
