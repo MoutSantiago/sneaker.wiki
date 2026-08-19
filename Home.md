@@ -1,3 +1,5 @@
+## Sobre Sneaker
+
 ### Ubicación
 Concepción del Uruguay, Entre Ríos (sin local físico de atención al público, solo un almacén/depósito de stock).
 
@@ -5,10 +7,18 @@ Concepción del Uruguay, Entre Ríos (sin local físico de atención al público
 - **Nicolás**
 - **Agustín**
 
-### Modelo actual y objetivo
-Venden calzado por redes sociales y WhatsApp (lo cual seguirán haciendo en paralelo, sin integrarlo al sistema para no sumar complejidad). Buscan dar el salto de calidad, abandonar el Excel y las anotaciones en papel, y formalizar las operaciones mediante un e-commerce web (diseño responsive).
+### Actividad comercial
+Venta de calzado deportivo, calzado casual y accesorios relacionados.
+
+### Situación actual
+Actualmente realizan ventas principalmente a través de redes sociales, Instagram y WhatsApp. Poseen un almacén de stock desde el cual gestionan los productos disponibles.
+
+### Objetivo del sistema
+Desarrollar una plataforma de comercio electrónico que permita a los clientes consultar y buscar productos, gestionar compras y realizar pagos en línea.
+Además, el sistema deberá permitir a los administradores gestionar productos, promociones, ventas y estadísticas del negocio.
 
 ### Identidad visual
 Se partirá de un logotipo oficial que les darán para extraer los colores principales y guiar el diseño. La estética debe ser formal, limpia y que cumpla su finalidad de manera directa.
 
 ---
+## 
