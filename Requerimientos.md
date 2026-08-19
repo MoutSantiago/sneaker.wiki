@@ -7,21 +7,21 @@ El sistema deberá permitir a los usuarios navegar y consultar el catálogo de p
 - Accesorios
 - Combos de productos;
 Los combos deberán estar condicionados a la disponibilidad de los productos que los componen.
----
 
+---
 ### RF02 – Búsqueda de productos
 El sistema deberá permitir realizar búsquedas de productos dentro del catálogo.
 La búsqueda deberá permitir filtrar productos utilizando los diferentes atributos disponibles.
----
 
+---
 ### RF03 – Asistente de búsqueda
 El sistema deberá contar con un asistente que permita recomendar productos a los clientes de acuerdo con sus preferencias y necesidades.
 El asistente podrá utilizar información como:
 - Tipo de actividad o uso.
 - Preferencias de calzado.
 - Categoría del producto.
----
 
+---
 ### Usuario
 - Navegar por el catálogo sin necesidad de iniciar sesión.
 - Buscar y filtrar productos.
@@ -37,8 +37,8 @@ El asistente podrá utilizar información como:
 - Consultar su historial de compras.
 - Repetir compras realizadas anteriormente.
 - Recibir información sobre promociones por correo electrónico.
----
 
+---
 ### Administrador de ventas
 - Gestionar productos.
 - Gestionar la información asociada a los productos.
@@ -48,7 +48,7 @@ El asistente podrá utilizar información como:
 - Consultar estadísticas.
 - Recibir avisos relacionados con productos sin stock o con bajo stock.
 - Puede hacer consultas al soporte.
----
 
+---
 ## No funcionales
 - El stock no puede ser modificado manualmente, solo mediante compra de productos, venta o extraccion.
