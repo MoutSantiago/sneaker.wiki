@@ -8,6 +8,20 @@ El sistema deberá permitir a los usuarios navegar y consultar el catálogo de p
 - Combos de productos.
 Los combos deberán estar condicionados a la disponibilidad de los productos que los componen.
 
+### RF02 – Búsqueda de productos
+El sistema deberá permitir realizar búsquedas de productos dentro del catálogo.
+La búsqueda deberá permitir filtrar productos utilizando los diferentes atributos disponibles, tales como:
+- Marca.
+- Categoría.
+- Precio.
+- Talle.
+- Color.
+- Material.
+- Estado (activo / inactivo).
+- Tipo de uso.
+- Disponibilidad.
+- Garantia
+
 ### Usuario
 - Navegar por el catálogo sin necesidad de iniciar sesión.
 - Buscar y filtrar productos.
