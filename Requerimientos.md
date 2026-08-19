@@ -1,4 +1,3 @@
-# Requerimientos
 ## Funcionales
 - Inicio de secion con una red social
 
