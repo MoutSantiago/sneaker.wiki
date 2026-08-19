@@ -2,25 +2,15 @@
 
 ### RF01 – Navegación del catálogo
 El sistema deberá permitir a los usuarios navegar y consultar el catálogo de productos sin necesidad de iniciar sesión. El catálogo deberá incluir productos pertenecientes, entre otras, a las siguientes categorías:
-- Zapatillas deportivas.
-- Zapatillas casuales.
-- Accesorios.
-- Combos de productos.
+- Zapatillas deportivas
+- Zapatillas casuales
+- Accesorios
+- Combos de productos
 Los combos deberán estar condicionados a la disponibilidad de los productos que los componen.
 
 ### RF02 – Búsqueda de productos
 El sistema deberá permitir realizar búsquedas de productos dentro del catálogo.
-La búsqueda deberá permitir filtrar productos utilizando los diferentes atributos disponibles, tales como:
-- Marca.
-- Categoría.
-- Precio.
-- Talle.
-- Color.
-- Material.
-- Estado (activo / inactivo).
-- Tipo de uso.
-- Disponibilidad.
-- Garantia
+La búsqueda deberá permitir filtrar productos utilizando los diferentes atributos disponibles.
 
 ### Usuario
 - Navegar por el catálogo sin necesidad de iniciar sesión.
