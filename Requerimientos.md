@@ -64,7 +64,7 @@ Para realizar una compra, el cliente deberá iniciar sesión. Durante el proceso
 5. Registrar la compra en la base de datos.
 6. Generar un comprobante de la operación.
 7. Mostrar al usuario una confirmación de la compra.
-8. Permitir el retorno del usuario a la página principal.
+8. Permitir el retorno del usuario a la página principal.  
 Si el pago es rechazado, el sistema muestra el mensaje correspondiente, devuelve los productos al carrito y deja el stock intacto.
 
 ---
