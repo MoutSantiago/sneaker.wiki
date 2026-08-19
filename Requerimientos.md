@@ -26,4 +26,4 @@
 - Recibir avisos relacionados con productos sin stock o con bajo stock.
 
 ## No funcionales
-- Test
+- El stock no puede ser modificado manualmente, solo mediante compra de productos, venta o extraccion.
