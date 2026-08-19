@@ -42,7 +42,7 @@ El cliente podrá:
 - Modificar la cantidad de unidades de un producto
 - Continuar agregando productos mientras mantiene un carrito activo
 - Visualizar el detalle de los productos seleccionados
-- Aplicar cupones de descuento
+- Aplicar cupones de descuento (porcentuales)
 
 ---
 ### Usuario
