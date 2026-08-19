@@ -45,6 +45,16 @@ El cliente podrá:
 - Aplicar cupones de descuento (porcentuales)
 
 ---
+### RF07 – Gestión de direcciones
+El cliente deberá poder registrar una o más direcciones asociadas a su perfil.  
+Las direcciones deberán poder:
+- Agregarse.
+- Modificarse.
+- Eliminarse.
+- Seleccionarse durante el proceso de compra.
+El usuario también deberá tener la posibilidad de registrar o modificar una dirección antes de finalizar una compra.
+
+---
 ### Usuario
 - Navegar por el catálogo sin necesidad de iniciar sesión.
 - Buscar y filtrar productos.
