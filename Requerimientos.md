@@ -18,7 +18,6 @@ El asistente podrá utilizar información como:
 - Tipo de actividad o uso.
 - Preferencias de calzado.
 - Categoría del producto.
-- Otras características relevantes del producto.
 
 ### Usuario
 - Navegar por el catálogo sin necesidad de iniciar sesión.
