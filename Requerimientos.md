@@ -55,6 +55,18 @@ Las direcciones deberán poder:
 El usuario también deberá tener la posibilidad de registrar o modificar una dirección antes de finalizar una compra.
 
 ---
+### RF08 – Proceso de compra
+Para realizar una compra, el cliente deberá iniciar sesión. Durante el proceso de compra, el sistema deberá permitir:
+1. Seleccionar o registrar una dirección de envío.
+2. Revisar el detalle de la compra.
+3. Aplicar descuentos o cupones, si corresponde.
+4. Realizar el pago mediante Mercado Pago.
+5. Registrar la compra en la base de datos.
+6. Generar un comprobante de la operación.
+7. Mostrar al usuario una confirmación de la compra.
+8. Permitir el retorno del usuario a la página principal.
+
+---
 ### Usuario
 - Navegar por el catálogo sin necesidad de iniciar sesión.
 - Buscar y filtrar productos.
