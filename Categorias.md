@@ -1,4 +1,6 @@
 ## Zapatillas
+Cada producto deberá contar con información general y variaciones.
+Información general del producto Se identificaron los siguientes atributos:
 - Id
 - Marca
 - Categoría
