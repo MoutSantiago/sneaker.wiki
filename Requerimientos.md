@@ -102,6 +102,15 @@ El sistema deberá verificar nuevamente la disponibilidad y el precio actual de 
 El sistema deberá contar con la capacidad de enviar notificaciones mediante correo electrónico relacionada con la compra de productos y promociones.
 
 ---
+### RF14 - Estadisticas
+El administrador podra acceder a un apartado de estadisticas de todo tipo, algunos ejemplos:
+- Cantidad de ventas.
+- Productos más vendidos.
+- Ingresos.
+- Productos sin stock.
+- Productos con bajo nivel de disponibilidad.
+
+---
 ### Usuario
 - Navegar por el catálogo sin necesidad de iniciar sesión.
 - Buscar y filtrar productos.
