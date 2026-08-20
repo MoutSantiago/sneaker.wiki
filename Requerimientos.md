@@ -111,6 +111,10 @@ El administrador podra acceder a un apartado de estadisticas de todo tipo, algun
 - Productos con bajo nivel de disponibilidad.
 
 ---
+### RF15 - Extraccion
+El administrador de ventas debe poder realizar extracciones de productos.
+
+---
 ### Usuario
 - Navegar por el catálogo sin necesidad de iniciar sesión.
 - Buscar y filtrar productos.
