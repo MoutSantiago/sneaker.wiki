@@ -9,3 +9,4 @@
 * ¿Qué tipo de medias entran?
 * ¿El comprobante de compra se envía únicamente al correo o se puede ver también por la interfaz web?
 * ¿Cuáles son los estados del envío?
+* ¿Cuáles serían los usos específicos de los calzados?
