@@ -11,3 +11,4 @@
 * ¿Cuáles son los estados del envío?
 * ¿Cuáles serían los usos específicos de los calzados?
 * ¿Cómo ingresa nuevo stock al sistema? 
+* ¿El usuario puede elegir si desea recibir o no correos promocionales?
