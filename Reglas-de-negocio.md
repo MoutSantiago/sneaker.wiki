@@ -2,7 +2,7 @@
 **Un usuario podrá navegar por el catálogo sin iniciar sesión.**
 
 ## RN02.
-Un usuario deberá autenticarse para realizar una compra.
+**Un usuario deberá autenticarse para realizar una compra.**
 
 ## RN03.
 **Un usuario deberá autenticarse para utilizar la funcionalidad de favoritos.**
