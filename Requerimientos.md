@@ -150,3 +150,12 @@ El sistema deberá contar con la capacidad de enviar notificaciones mediante cor
 ---
 ### RNF05 - Menejo de stock
 El stock no puede ser modificado manualmente, solo mediante compra de productos, venta o extraccion.
+
+---
+### PNF06 - Disponibilidad
+El sistema debera considerar la disponibilidad de los productos.  
+El sistema debera alertar al administrador cuando quede poco stock de un determinado producto.  
+Cuando un producto no posea unidades disponibles:
+- Debera mostrarce como 'no stock'
+- Debera reducirse su prioridad en los resultados de busqueda y navegacion.
+- No debera permitirse su compra.
