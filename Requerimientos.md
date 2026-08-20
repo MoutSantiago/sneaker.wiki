@@ -98,6 +98,10 @@ El sistema deberá permitir a los clientes repetir compras realizadas anteriorme
 El sistema deberá verificar nuevamente la disponibilidad y el precio actual de los productos antes de confirmar una nueva compra.
 
 ---
+### RF13 - Notificaciones
+El sistema deberá contar con la capacidad de enviar notificaciones mediante correo electrónico relacionada con la compra de productos y promociones.
+
+---
 ### Usuario
 - Navegar por el catálogo sin necesidad de iniciar sesión.
 - Buscar y filtrar productos.
@@ -144,15 +148,11 @@ El sistema deberá implementar mecanismos adecuados para la autenticación y pro
 El sistema deberá integrarse con Mercado Pago para procesar los pagos electrónicos.
 
 ---
-### RNF04 - Notificaciones
-El sistema deberá contar con la capacidad de enviar notificaciones mediante correo electrónico.
-
----
-### RNF05 - Menejo de stock
+### RNF04 - Menejo de stock
 El stock no puede ser modificado manualmente, solo mediante compra de productos, venta o extraccion.
 
 ---
-### PNF06 - Disponibilidad
+### PNF05 - Disponibilidad
 El sistema debera considerar la disponibilidad de los productos.  
 El sistema debera alertar al administrador cuando quede poco stock de un determinado producto.  
 Cuando un producto no posea unidades disponibles:
