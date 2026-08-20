@@ -1,2 +1,2 @@
-## RN01
+### RN01
 **Un usuario podrá navegar por el catálogo sin iniciar sesión.**
