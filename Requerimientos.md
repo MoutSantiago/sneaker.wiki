@@ -19,7 +19,8 @@ El sistema deberá contar con un asistente que permita recomendar productos a lo
 El asistente podrá utilizar información como:
 - Tipo de actividad o uso.
 - Preferencias de calzado.
-- Categoría del producto.
+- Categoría del producto.  
+El atributo tipo de uso podría utilizarse como información para el asistente de recomendaciones. 
 
 ---
 ### RF04 - Registro e inicio de sesión
