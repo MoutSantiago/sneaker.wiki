@@ -150,7 +150,8 @@ El administrador de ventas debe poder realizar extracciones de productos.
 ## No funcionales
 
 ### RNF01 - Diseño responsive
-La plataforma deberá ser responsive y permitir una correcta utilización desde diferentes tipos de dispositivos, especialmente computadoras y dispositivos móviles.
+La plataforma deberá ser responsive y permitir una correcta utilización desde diferentes tipos de dispositivos, especialmente computadoras y dispositivos móviles.  
+A su vez la pagina no debe quedar muy cargada.
 
 ---
 ### RNF02 - Seguridad
