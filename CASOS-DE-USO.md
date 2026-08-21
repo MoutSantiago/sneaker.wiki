@@ -14,6 +14,7 @@
 * Gestión de historial (repetición de compra)
 * Gestión de seguimiento de pedido
 * Flujo de compra
+* Colocar cupón de descuento
 
 ### Administrador de ventas:
 * Gestión de promociones, descuentos, precios y combos
