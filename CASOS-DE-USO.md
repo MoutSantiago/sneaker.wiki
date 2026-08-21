@@ -20,6 +20,7 @@
 * Gestión de promociones, descuentos, precios y combos
 * Visualizar estadísticas e información
 * Realizar extracción de productos
+* Actualizar estado del pedido
 
 
 
