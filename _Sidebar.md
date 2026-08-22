@@ -1,1 +1,1 @@
-[Github Proyect](https://github.com/users/Chantun/projects/6)
+[Github Project](https://github.com/users/Chantun/projects/6)
