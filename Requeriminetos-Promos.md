@@ -26,7 +26,12 @@ Las promociones solo pueden ser creadas por un administrador.
 ### Descripción
 El usuario deberia poder aplicar cupones porcentuales al momento de realizar una compra.  
 Los cupones son creados por un administrador.  
-Solo se puede canjear un cupon por compra.
+Solo se puede canjear un cupon por compra.  
+Cada cupon debe tener:
+- **Porcentaje**
+- **Usos**
+- **Fecha de inicio**
+- **Fecha de fin**
 
 ### Criterios de aceptación
 - [ ] Poder crear cupones.
