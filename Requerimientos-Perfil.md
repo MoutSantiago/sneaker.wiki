@@ -138,3 +138,4 @@ Esta función debe estar alojada en el perfil y debe enviar notificaicones al us
 
 ### Dependencias
 - [RF06 - Acceso al perfil](#rf06---acceso-al-perfil)
+- [RF14 - Proceso de compra](Requerimientos-Compra#rf14---proceso-de-compra)
