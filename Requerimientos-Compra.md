@@ -4,7 +4,7 @@
 **Prioridad:**  
 **Issue:**  
 
-## Descripción
+### Descripción
 El sistema deberá integrar un medio de pago electrónico mediante Mercado Pago.  
 El sistema deberá registrar el resultado del proceso de pago y asociarlo con la compra correspondiente.  
 
