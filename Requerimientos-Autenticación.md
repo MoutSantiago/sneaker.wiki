@@ -10,6 +10,7 @@ No es necesaria la impelentacion de un sistema tradicional de registro mediante 
 
 ### Criterios de aceptación
 - [ ] Debe permitirse la registracion con al menos una plataforma externa.
+- [ ] no debe permitirse la registracion de un usuario ya registrado.
 - [ ] Se debe enviar un email de confirmación tras el registro.
 
 ---
@@ -25,6 +26,7 @@ Si se permite el registro mediante credenciales, debe permitirse el inicio de se
 
 ### Criterios de aceptación
 - [ ] Debe permitirse iniciar secion con al menos una plataforma externa.
+- [ ] Si no se tiene cuenta se redirige al registro.
 
 ### Dependencias
 - [RF04 - Registro de usuario](#rf04---registro-de-usuario)
