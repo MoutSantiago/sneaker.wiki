@@ -21,9 +21,10 @@ Información general del producto Se identificaron los siguientes atributos:
 - Garantia
 
 ## Accesorios
-- Medias
+- Medias generales
 - Cordones
 - Plantillas
+- Productos de limpieza
 
 ## Cupones
 - Porcentaje
