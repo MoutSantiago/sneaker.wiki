@@ -43,4 +43,4 @@ Este apartado solo sera accesible si el usuario ha iniciado sesion.
 
 ### Dependencias
 - [RF05 - Inicio de sesion](#rf05---inicio-de-sesion)
-- [RF01 - Navegación del catálogo](Requerimientos-Navegación#rf05---inicio-de-sesion)
+- [RF01 - Navegación del catálogo](Requerimientos-Navegación#rf01---navegación-del-catálogo)
