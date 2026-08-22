@@ -88,7 +88,7 @@ Las direcciones tambien deben ser seleccionables al momento de realizar una comp
 **Prioridad:**  
 **Issue:**  
 
-## Descripción
+### Descripción
 El sistema deberá permitir a los clientes consultar el historial de compras realizadas.  
 Las mismas seran accesibles a traves del perfil del usuario.  
 Cada compra mostrara caracteristicas como:
