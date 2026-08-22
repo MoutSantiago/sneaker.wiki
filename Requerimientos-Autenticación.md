@@ -1,7 +1,8 @@
 ## RF04 - Registro de Usuario
 
-**Tipo:** Funcional
-**Prioridad:** 
+**Tipo:** Funcional  
+**Prioridad:**  
+**Issue:**  
 
 ### Descripción
 El sistema debe permitir el registro de usuarios mediante al menos una plataforma externa.  
@@ -14,8 +15,9 @@ No es necesaria la impelentacion de un sistema tradicional de registro mediante 
 ---
 ## RF05 - Inicio de sesion
 
-**Tipo:** Funcional
-**Prioridad:** 
+**Tipo:** Funcional  
+**Prioridad:**  
+**Issue:**  
 
 ### Descripción
 De la misma forma que el registro, el inicio de secion debe ser posible mediante una plataforma externa.  
