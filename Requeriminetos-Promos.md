@@ -2,7 +2,7 @@
 
 **Tipo:** Funcional  
 **Prioridad:**  
-**Issue:**
+**Issue:** [issue #26](https://github.com/Chantun/sneaker_c/issues/26)
 
 ### Descripción
 El sistema deberá mostrar las promociones en los productos en los que aplica.  
@@ -21,7 +21,7 @@ Las promociones solo pueden ser creadas por un administrador.
 
 **Tipo:** Funcional  
 **Prioridad:**  
-**Issue:**
+**Issue:** [issue #27](https://github.com/Chantun/sneaker_c/issues/27)
 
 ### Descripción
 El usuario deberia poder aplicar cupones porcentuales al momento de realizar una compra.  
@@ -46,7 +46,7 @@ Cada cupon debe tener:
 
 **Tipo:** Funcional  
 **Prioridad:**  
-**Issue:**
+**Issue:** [issue #28](https://github.com/Chantun/sneaker_c/issues/28)
 
 ### Descripción
 El sistema debe aplicar una tarifa de envio a la compra dependiendo del importe de la compra y de la ubicacion del envio.
