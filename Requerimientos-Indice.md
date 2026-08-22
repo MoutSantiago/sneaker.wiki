@@ -13,6 +13,7 @@
 | [RF09](Requerimientos-Perfil#rf09---gestión-de-direcciones) | Gestión de direcciones | perfil| | Abierto| |
 | [RF10](Requerimientos-Perfil#rf10---historial-de-compras) | Historial de compras | perfil| | Abierto| |
 | [RF11](Requerimientos-Perfil#rf11---repetición-de-compras) | Repetición de compras | perfil| | Abierto| |
+| [RF12](Requerimientos-Perfil#rf12---seguimiento-de-pedidos) | Seguimiento de pedidos | perfil| | Abierto| |
 
 ---
 ## Requerimientos no funcionales
