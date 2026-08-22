@@ -7,6 +7,7 @@
 ### Descripción
 El usuario porda acceder a su perfil, donde se muestra su nombre, email e informacion varia sobre sus compras y preferencias.   
 Este apartado solo sera accesible si el usuario ha iniciado sesion.
+En el perfil solo se pueden editar las caracteristicas que no son generadas en el registro.
 
 ### Criterios de aceptación
 - [ ] Se debe poder acceder al apartado de perfil.
