@@ -30,7 +30,7 @@ El administrador debe poder ingresar a un panel especial donde tiene todas las o
 - [RF15 - Administrador](#rf15---administrador)
 
 ---
-## RF17 - Extraccion
+## RF17 - Extracción
 
 **Tipo:** Funcional  
 **Prioridad:**  
