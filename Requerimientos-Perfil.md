@@ -2,7 +2,7 @@
 
 **Tipo:** Funcional  
 **Prioridad:**  
-**Issue:**  
+**Issue:** [issue #6](https://github.com/Chantun/sneaker_c/issues/6)
 
 ### Descripción
 El usuario porda acceder a su perfil, donde se muestra su nombre, email e informacion varia sobre sus compras y preferencias.   
@@ -21,7 +21,7 @@ Este apartado solo sera accesible si el usuario ha iniciado sesion.
 
 **Tipo:** Funcional  
 **Prioridad:**  
-**Issue:**  
+**Issue:** [issue #7](https://github.com/Chantun/sneaker_c/issues/7)
 
 ### Descripción
 El sistema deberá permitir a los clientes autenticados agregar y eliminar productos de una lista de favoritos.  
@@ -40,7 +40,7 @@ La funcionalidad de favoritos estará disponible únicamente para usuarios que h
 
 **Tipo:** Funcional  
 **Prioridad:**  
-**Issue:**  
+**Issue:** [issue #8](https://github.com/Chantun/sneaker_c/issues/8)
 
 ### Descripción
 El sistema deberá permitir a los clientes agregar productos al carrito de compras y acceder a el mediante su perfil.
@@ -62,7 +62,7 @@ El sistema deberá permitir a los clientes agregar productos al carrito de compr
 
 **Tipo:** Funcional  
 **Prioridad:**  
-**Issue:**  
+**Issue:** [issue #9](https://github.com/Chantun/sneaker_c/issues/9)
 
 ### Descripción
 El cliente deberá poder registrar y manejar hasta un maximo de 3 direcciones asociadas a su perfil.  
@@ -86,7 +86,7 @@ Las direcciones tambien deben ser seleccionables al momento de realizar una comp
 
 **Tipo:** Funcional  
 **Prioridad:**  
-**Issue:**  
+**Issue:** [issue #10](https://github.com/Chantun/sneaker_c/issues/10)
 
 ### Descripción
 El sistema deberá permitir a los clientes consultar el historial de compras realizadas.  
@@ -108,7 +108,7 @@ Cada compra mostrara caracteristicas como:
 
 **Tipo:** Funcional  
 **Prioridad:**  
-**Issue:**  
+**Issue:** [issue #11](https://github.com/Chantun/sneaker_c/issues/11)
 
 ### Descripción
 El cliente debe poder recomprar algo desde su historial de compras.  
@@ -126,7 +126,7 @@ Al recomprar el producto se le añadira al historial con los datos actualizados 
 
 **Tipo:** Funcional  
 **Prioridad:**  
-**Issue:**  
+**Issue:** [issue #12](https://github.com/Chantun/sneaker_c/issues/12)
 
 ### Descripción
 El sistema deberá permitir a los clientes consultar el estado de sus pedidos.  
