@@ -2,7 +2,7 @@
 
 **Tipo:** Funcional  
 **Prioridad:**  
-**Issue:**  
+**Issue:** [issue #13](https://github.com/Chantun/sneaker_c/issues/13)
 
 ### Descripción
 El sistema deberá integrar un medio de pago electrónico mediante Mercado Pago.  
@@ -19,7 +19,7 @@ Este es el unico metodo de pago con el que trabaja el sistema.
 
 **Tipo:** Funcional  
 **Prioridad:**  
-**Issue:**  
+**Issue:** [issue #14](https://github.com/Chantun/sneaker_c/issues/14)
 
 ### Descripción
 Para realizar una compra, el cliente deberá iniciar sesión.  
