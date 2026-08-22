@@ -120,3 +120,18 @@ Al recomprar el producto se le añadira al historial con los datos actualizados 
 
 ### Dependencias
 - [RF10 - Hisotrial de Compras](#rf10---historial-de-compras)
+
+---
+## RF12 - Seguimiento de pedidos
+
+**Tipo:** Funcional  
+**Prioridad:**  
+**Issue:**  
+
+### Descripción
+El sistema deberá permitir a los clientes consultar el estado de sus pedidos.  
+Esta función debe estar alojada en el perfil y debe enviar notificaicones al usuario cada vez que se produce un cambio con el estado de su pedido.
+
+### Criterios de aceptación
+- [ ] Se debe poder ver el estado de los pedidos desde el perfil.
+- [ ] Se enviaran notificaciones a los usuarios para avisar sobre el estado de sus pedidos.
