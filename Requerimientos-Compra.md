@@ -26,6 +26,10 @@ Para realizar una compra, el cliente deberá iniciar sesión.
 Si el pago es rechazado, el sistema muestra el mensaje correspondiente, devuelve los productos al carrito y deja el stock intacto.  
 El sistema deberá validar la disponibilidad de los productos antes de permitir continuar con una compra.  
 Si la compra es exitosa se mostrara el comprobante en pantalla y se enviara por correo electronico.  
+El comprobante debe tener:
+- **La compra**
+- **Descuentos**
+- **Importe **
 
 ### Criterios de aceptación
 - [ ] Solo se peude comprar los productos del carrito.
