@@ -38,5 +38,22 @@ Cada cupon debe tener:
 - [ ] Poder canjear cupones al momento de comprar.
 
 ### Dependencias
-- [RF01 - Navegación del catálogo](Requerimientos-Navegación#rf01---navegación-del-catalogo)
+- [RF14 - Proceso de compra](Requerimientos-Compra#rf14---proceso-de-compra)
+- [RF15 - Administrador](Requerimientos-Administración#rf15---administrador)
+
+---
+## RF23 - Tarifa de envio
+
+**Tipo:** Funcional  
+**Prioridad:**  
+**Issue:**
+
+### Descripción
+El sistema debe aplicar una tarifa de envio a la compra dependiendo del importe de la compra y de la ubicacion del envio.
+
+### Criterios de aceptación
+- [ ] No se cobra envio si una compra tiene un importe mayor a 200000 pesos.
+- [ ] El precio del envio varia según la ubicación.
+
+### Dependencias
 - [RF14 - Proceso de compra](Requerimientos-Compra#rf14---proceso-de-compra)
