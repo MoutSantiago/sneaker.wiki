@@ -1,7 +1,8 @@
 ## RF01 - Navegación del catálogo
 
-**Tipo:** Funcional
-**Prioridad:**
+**Tipo:** Funcional  
+**Prioridad:**  
+**Issue:**  
 
 ### Descripción
 El sistema debe permitir a los usuarios navegar y consultar el catálogo de productos sin necesidad de iniciar sesión.  
@@ -21,8 +22,9 @@ El inicio de sesion se pedira al intentar acceder a ciertas funcionalidades.
 ---
 ## RF02 - Búsqueda de productos
 
-**Tipo:** Funcional
-**Prioridad:**
+**Tipo:** Funcional  
+**Prioridad:**  
+**Issue:**  
 
 ### Descripción
 El sistema deberá permitir realizar búsquedas de productos dentro del catálogo.  
@@ -39,8 +41,9 @@ Los filtros permiten filtrar por varias categorias como por varios colores.
 ---
 ## RF03 - Asistente de búsqueda
 
-**Tipo:** Funcional
-**Prioridad:**
+**Tipo:** Funcional  
+**Prioridad:**  
+**Issue:**  
 
 ### Descripción
 El sistema deberá contar con un asistente que permita recomendar productos a los clientes de acuerdo con sus preferencias y necesidades.  
