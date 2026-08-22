@@ -52,6 +52,7 @@ El sistema deberá permitir a los clientes agregar productos al carrito de compr
 - [ ] Se debe poder modificar la cantidad de unidades de un producto en el carrito.
 - [ ] Se puede visualizar el detalle de los productos seleccionados.
 - [ ] Se debe dejar aplicar cupones de descuento.
+- [ ] Cuando se ingresa un producto al carrito, se debe reservar por unos 2-3 minutos.
 
 ### Dependencias
 - [RF05 - Inicio de sesion](Requerimientos-Autenticación#rf05---inicio-de-sesion)
