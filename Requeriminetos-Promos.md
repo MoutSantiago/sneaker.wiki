@@ -14,3 +14,4 @@ Las promociones solo pueden ser creadas por un administrador.
 
 ### Dependencias
 - [RF01 - Navegación del catálogo](Requerimientos-Navegación#rf01---navegación-del-catalogo)
+- [RF15 - Administrador](Requerimientos-Administración#rf15---administrador)
