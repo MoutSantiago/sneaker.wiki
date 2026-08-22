@@ -2,7 +2,7 @@
 
 **Tipo:** Funcional  
 **Prioridad:**  
-**Issue:**  
+**Issue:** [issue #15](https://github.com/Chantun/sneaker_c/issues/15)
 
 ### Descripción
 Los administradores son una cuenta normal pero con funciones añadidas.
@@ -17,7 +17,7 @@ Los administradores son una cuenta normal pero con funciones añadidas.
 
 **Tipo:** Funcional  
 **Prioridad:**  
-**Issue:**  
+**Issue:** [issue #16](https://github.com/Chantun/sneaker_c/issues/16)
 
 ### Descripción
 El administrador debe poder ingresar a un panel especial donde tiene todas las opciones de administración.
@@ -34,7 +34,7 @@ El administrador debe poder ingresar a un panel especial donde tiene todas las o
 
 **Tipo:** Funcional  
 **Prioridad:**  
-**Issue:**  
+**Issue:** [issue #17](https://github.com/Chantun/sneaker_c/issues/17)
 
 ### Descripción
 El administrador debe poder extraer productos del catalogo.  
@@ -54,7 +54,7 @@ El administrador debe poder extraer productos del catalogo.
 
 **Tipo:** Funcional  
 **Prioridad:**  
-**Issue:**  
+**Issue:** [issue #18](https://github.com/Chantun/sneaker_c/issues/18)
 
 ### Descripción
 El administrador podra acceder a un apartado de estadisticas de todo tipo (preferentemente con graficos), algunos ejemplos:
@@ -76,7 +76,7 @@ El administrador podra acceder a un apartado de estadisticas de todo tipo (prefe
 
 **Tipo:** Funcional  
 **Prioridad:**  
-**Issue:**  
+**Issue:** [issue #19](https://github.com/Chantun/sneaker_c/issues/19)
 
 ### Descripción
 Los administradores tendran un apartado en el panel de administración donde puedan contactar con el soporte.
