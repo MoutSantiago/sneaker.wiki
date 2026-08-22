@@ -15,3 +15,23 @@ Las promociones solo pueden ser creadas por un administrador.
 ### Dependencias
 - [RF01 - Navegación del catálogo](Requerimientos-Navegación#rf01---navegación-del-catalogo)
 - [RF15 - Administrador](Requerimientos-Administración#rf15---administrador)
+
+---
+## RF22 - Cupones
+
+**Tipo:** Funcional  
+**Prioridad:**  
+**Issue:**
+
+### Descripción
+El usuario deberia poder aplicar cupones porcentuales al momento de realizar una compra.  
+Los cupones son creados por un administrador.  
+Solo se puede canjear un cupon por compra.
+
+### Criterios de aceptación
+- [ ] Poder crear cupones.
+- [ ] Poder canjear cupones al momento de comprar.
+
+### Dependencias
+- [RF01 - Navegación del catálogo](Requerimientos-Navegación#rf01---navegación-del-catalogo)
+- [RF14 - Proceso de compra](Requerimientos-Compra#rf14---proceso-de-compra)
