@@ -16,5 +16,11 @@
 | [RF12](Requerimientos-Perfil#rf12---seguimiento-de-pedidos) | Seguimiento de pedidos | perfil | | Abierto | |
 | [RF13](Requerimientos-Compra#rf13---integración-con-mercado-Pago) | Integración con Mercado Pago | compra | | Abierto | |
 | [RF14](Requerimientos-Compra#rf14---proceso-de-compra) | Proceso de compra | compra | | Abierto | |
+| [RF15](Requerimientos-Administración#rf15---administrador) | Administrador | administración | | Abierto | |
+| [RF15](Requerimientos-Administración#rf15---administrador) | Administrador | administración | | Abierto | |
+| [RF15](Requerimientos-Administración#rf15---administrador) | Administrador | administración | | Abierto | |
+| [RF15](Requerimientos-Administración#rf15---administrador) | Administrador | administración | | Abierto | |
+| [RF15](Requerimientos-Administración#rf15---administrador) | Administrador | administración | | Abierto | |
+
 ---
 ## Requerimientos no funcionales
