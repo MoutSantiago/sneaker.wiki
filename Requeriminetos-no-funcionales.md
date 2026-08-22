@@ -2,7 +2,7 @@
 
 **Tipo:** No funcional  
 **Prioridad:**  
-**Issue:**  
+**Issue:** [issue #21](https://github.com/Chantun/sneaker_c/issues/21)
 
 ### Descripción
 El sistema solo debe ser desarrollado para web, pero debe estar adaptado para multitud de dispositivos, como computadoras y celulares.
@@ -12,7 +12,7 @@ El sistema solo debe ser desarrollado para web, pero debe estar adaptado para mu
 
 **Tipo:** No funcional  
 **Prioridad:**  
-**Issue:**  
+**Issue:** [issue #22](https://github.com/Chantun/sneaker_c/issues/22)
 
 ### Descripción
 El sistema deberá implementar mecanismos adecuados para la autenticación y protección de las credenciales de los usuarios.
@@ -22,7 +22,7 @@ El sistema deberá implementar mecanismos adecuados para la autenticación y pro
 
 **Tipo:** No funcional  
 **Prioridad:**  
-**Issue:**  
+**Issue:** [issue #23](https://github.com/Chantun/sneaker_c/issues/23)
 
 ### Descripción
 El sistema deberá integrarse con Mercado Pago para procesar los pagos electrónicos.
@@ -32,7 +32,7 @@ El sistema deberá integrarse con Mercado Pago para procesar los pagos electrón
 
 **Tipo:** No funcional  
 **Prioridad:**  
-**Issue:**  
+**Issue:** [issue #24](https://github.com/Chantun/sneaker_c/issues/24)
 
 ### Descripción
 El stock no puede ser modificado manualmente, solo mediante compra de productos, venta o extraccion.
@@ -42,7 +42,7 @@ El stock no puede ser modificado manualmente, solo mediante compra de productos,
 
 **Tipo:** No funcional  
 **Prioridad:**  
-**Issue:**  
+**Issue:** [issue #25](https://github.com/Chantun/sneaker_c/issues/25)
 
 ### Descripción
 El sistema debera considerar la disponibilidad de los productos.  
