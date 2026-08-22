@@ -1,0 +1,60 @@
+## RF01 - Navegación del catálogo
+
+**Tipo:** Funcional
+**Prioridad:**
+
+### Descripción
+El sistema debe permitir a los usuarios navegar y consultar el catálogo de productos sin necesidad de iniciar sesión.  
+El catálogo deberá incluir productos pertenecientes, entre otras, a las siguientes categorías:
+- *Zapatillas deportivas*
+- *Zapatillas casuales*
+- *Accesorios*
+- *Combos de productos*  
+Los combos deberán estar condicionados a la disponibilidad de los productos que los componen.
+
+### Criterios de aceptación
+- [ ] La navegacion debe ser accesible sin iniciar sesion.
+
+### Notas
+El inicio de sesion se pedira al intentar acceder a ciertas funcionalidades.
+
+---
+## RF02 - Búsqueda de productos
+
+**Tipo:** Funcional
+**Prioridad:**
+
+### Descripción
+El sistema deberá permitir realizar búsquedas de productos dentro del catálogo.  
+La búsqueda deberá permitir filtrar productos utilizando los diferentes atributos disponibles.  
+Los filtros permiten filtrar por varias categorias como por varios colores.
+
+### Criterios de aceptación
+- [ ] Debe poder buscar productos por coincidencia de nombre o descripcion.
+- [ ] Debe poder filtar el catalogo en base a los atributos disponibles.
+
+### Dependencias
+- [RF01 - Navegación del catálogo](#rf01---navegación-del-catalogo)
+
+---
+## RF03 - Asistente de búsqueda
+
+**Tipo:** Funcional
+**Prioridad:**
+
+### Descripción
+El sistema deberá contar con un asistente que permita recomendar productos a los clientes de acuerdo con sus preferencias y necesidades.  
+El asistente podrá utilizar información como:
+- Tipo de actividad o uso.
+- Preferencias de calzado.
+- Categoría del producto.
+
+### Criterios de aceptación
+- [ ] Se debe poder acceder desde el catalogo.
+- [ ] A travez de un texto dado debe poder recomendar productos.
+
+### Dependencias
+- [RF01 - Navegación del catálogo](#rf01---navegación-del-catalogo)
+
+### Notas
+El asistente es marketing, un filtrado de ocacion, es decirt por el uso que el cliente le quiere dar al calzado, la intencion es que se "adapte" a las necesidades del cliente.
