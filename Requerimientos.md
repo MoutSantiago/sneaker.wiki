@@ -2,7 +2,7 @@
 
 | ID     | Nombre              | Modulo | Prioridad | Estado | Issue |
 |--------|---------------------|--------|-----------|--------|-------|
-| [RF01](Requerimientos-Navegación#rf01---navegación-del-catálogo) | Navegación del catálogo | navegación | | Abierto | |
+| [RF01](Requerimientos-Navegación#rf01---navegación-del-catálogo) | Navegación del catálogo | navegación | | Abierto | [issue #1](https://github.com/Chantun/sneaker_c/issues/1) |
 | [RF02](Requerimientos-Navegación#rf02---búsqueda-de-productos) | Busqueda de productos | navegación | | Abierto | |
 | [RF03](Requerimientos-Navegación#rf03---asistente-de-búsqueda) | Asistente de búsqueda | navegación | | Abierto | |
 | [RF04](Requerimientos-Autenticación#rf04---registro-de-usuario) | Registro de usuario | autenticación | | Abierto | |
