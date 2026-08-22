@@ -3,6 +3,6 @@
 | [RF01](Requerimientos-Navegacion#rf01---navegación-del-catálogo) | Navegación del catálogo | navegación| | Abierto| |
 | [RF02](Requerimientos-Navegacion#rf02---búsqueda-de-productos) | Busqueda de productos | navegación| | Abierto| |
 | [RF03](Requerimientos-Navegacion#rf03---asistente-de-búsqueda) | Asistente de búsqueda | navegación| | Abierto| |
-| [RF04](Requerimientos-Autenticación#rf04---registro-de-usuario) | Registro de usuario | usuario| | Abierto| |
-| [RF05](Requerimientos-Autenticación#rf05---inicio-de-sesion) | Inicio de sesion | usuario| | Abierto| |
+| [RF04](Requerimientos-Autenticación#rf04---registro-de-usuario) | Registro de usuario | autenticación| | Abierto| |
+| [RF05](Requerimientos-Autenticación#rf05---inicio-de-sesion) | Inicio de sesion | autenticación| | Abierto| |
 | [RF06](Requerimientos-Usuario#rf06---perfil) | perfil | usuario| | Abierto| |
