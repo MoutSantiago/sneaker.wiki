@@ -1,3 +1,5 @@
+## Requerimientos funcionales
+
 | ID     | Nombre              | Clasificacion | Prioridad | Estado | Issue |
 |--------|---------------------|--------|-----------|--------|-------|
 | [RF01](Requerimientos-Navegacion#rf01---navegación-del-catálogo) | Navegación del catálogo | navegación| | Abierto| |
@@ -11,3 +13,6 @@
 | [RF09](Requerimientos-Perfil#rf09---gestión-de-direcciones) | Gestión de direcciones | perfil| | Abierto| |
 | [RF10](Requerimientos-Perfil#rf10---historial-de-compras) | Historial de compras | perfil| | Abierto| |
 | [RF11](Requerimientos-Perfil#rf11---repetición-de-compras) | Repetición de compras | perfil| | Abierto| |
+
+---
+## Requerimientos no funcionales
