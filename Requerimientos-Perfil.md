@@ -1,7 +1,8 @@
 ## RF06 - Acceso al perfil
 
-**Tipo:** Funcional
-**Prioridad:** 
+**Tipo:** Funcional  
+**Prioridad:**  
+**Issue:**  
 
 ### Descripción
 El usuario porda acceder a su perfil, donde se muestra su nombre, email e informacion varia sobre sus compras y preferencias.   
@@ -18,8 +19,9 @@ Este apartado solo sera accesible si el usuario ha iniciado sesion.
 ---
 ## RF07 - Gestión de favoritos
 
-**Tipo:** Funcional
-**Prioridad:** 
+**Tipo:** Funcional  
+**Prioridad:**  
+**Issue:**  
 
 ### Descripción
 El sistema deberá permitir a los clientes autenticados agregar y eliminar productos de una lista de favoritos.  
@@ -36,8 +38,9 @@ La funcionalidad de favoritos estará disponible únicamente para usuarios que h
 ---
 ## RF08 - Gestión del carrito
 
-**Tipo:** Funcional
-**Prioridad:** 
+**Tipo:** Funcional  
+**Prioridad:**  
+**Issue:**  
 
 ### Descripción
 El sistema deberá permitir a los clientes agregar productos al carrito de compras y acceder a el mediante su perfil.
@@ -57,8 +60,9 @@ El sistema deberá permitir a los clientes agregar productos al carrito de compr
 ---
 ## RF09 - Gestión de direcciones
 
-**Tipo:** Funcional
-**Prioridad:**
+**Tipo:** Funcional  
+**Prioridad:**  
+**Issue:**  
 
 ### Descripción
 El cliente deberá poder registrar y manejar hasta un maximo de 3 direcciones asociadas a su perfil.  
@@ -80,8 +84,9 @@ Las direcciones tambien deben ser seleccionables al momento de realizar una comp
 ---
 ## RF10 - Historial de compras
 
-**Tipo:** Funcional
-**Prioridad:**
+**Tipo:** Funcional  
+**Prioridad:**  
+**Issue:**  
 
 ## Descripción
 El sistema deberá permitir a los clientes consultar el historial de compras realizadas.  
@@ -101,8 +106,9 @@ Cada compra mostrara caracteristicas como:
 ---
 ## RF11 - Repetición de compras
 
-**Tipo:** Funcional
-**Prioridad:**
+**Tipo:** Funcional  
+**Prioridad:**  
+**Issue:**  
 
 ### Descripción
 El cliente debe poder recomprar algo desde su historial de compras.  
