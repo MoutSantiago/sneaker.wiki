@@ -28,7 +28,7 @@ El sistema deberá implementar mecanismos adecuados para la autenticación y pro
 El sistema deberá integrarse con Mercado Pago para procesar los pagos electrónicos.
 
 ---
-## RNF04 - Menejo de stock
+## RNF04 - Manejo de stock
 
 **Tipo:** No funcional  
 **Prioridad:**  
