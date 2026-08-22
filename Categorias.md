@@ -5,8 +5,8 @@ Información general del producto Se identificaron los siguientes atributos:
 - Marca
 - Categoría
   - Deportivas
-  - Casualaes
-  - Urbanas?
+  - Casualaes?
+  - Urbanas
 - Precio
 - Talle
 - Color
