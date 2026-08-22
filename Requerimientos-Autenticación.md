@@ -2,7 +2,7 @@
 
 **Tipo:** Funcional  
 **Prioridad:**  
-**Issue:**  
+**Issue:** [issue #4](https://github.com/Chantun/sneaker_c/issues/4)
 
 ### Descripción
 El sistema debe permitir el registro de usuarios mediante al menos una plataforma externa.  
@@ -18,7 +18,7 @@ No es necesaria la impelentacion de un sistema tradicional de registro mediante 
 
 **Tipo:** Funcional  
 **Prioridad:**  
-**Issue:**  
+**Issue:** [issue #5](https://github.com/Chantun/sneaker_c/issues/5)
 
 ### Descripción
 De la misma forma que el registro, el inicio de secion debe ser posible mediante una plataforma externa.  
