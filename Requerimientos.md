@@ -1,6 +1,6 @@
 ## Requerimientos funcionales
 
-| ID     | Nombre              | Clasificacion | Prioridad | Estado | Issue |
+| ID     | Nombre              | Modulo | Prioridad | Estado | Issue |
 |--------|---------------------|--------|-----------|--------|-------|
 | [RF01](Requerimientos-Navegacion#rf01---navegación-del-catálogo) | Navegación del catálogo | navegación | | Abierto | |
 | [RF02](Requerimientos-Navegacion#rf02---búsqueda-de-productos) | Busqueda de productos | navegación | | Abierto | |
