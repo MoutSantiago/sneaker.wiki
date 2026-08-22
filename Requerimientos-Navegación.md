@@ -2,7 +2,7 @@
 
 **Tipo:** Funcional  
 **Prioridad:**  
-**Issue:**  
+**Issue:** [issue #1](https://github.com/Chantun/sneaker_c/issues/1) 
 
 ### Descripción
 El sistema debe permitir a los usuarios navegar y consultar el catálogo de productos sin necesidad de iniciar sesión.  
@@ -24,7 +24,7 @@ El inicio de sesion se pedira al intentar acceder a ciertas funcionalidades.
 
 **Tipo:** Funcional  
 **Prioridad:**  
-**Issue:**  
+**Issue:** [issue #2](https://github.com/Chantun/sneaker_c/issues/2)
 
 ### Descripción
 El sistema deberá permitir realizar búsquedas de productos dentro del catálogo.  
@@ -43,7 +43,7 @@ Los filtros permiten filtrar por varias categorias como por varios colores.
 
 **Tipo:** Funcional  
 **Prioridad:**  
-**Issue:**  
+**Issue:** [issue #3](https://github.com/Chantun/sneaker_c/issues/3)
 
 ### Descripción
 El sistema deberá contar con un asistente que permita recomendar productos a los clientes de acuerdo con sus preferencias y necesidades.  
