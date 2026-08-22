@@ -2,7 +2,7 @@
 
 | ID     | Nombre              | Clasificacion | Prioridad | Estado | Issue |
 |--------|---------------------|--------|-----------|--------|-------|
-| [RF01](Requerimientos-Navegacion#rf01---navegación-del-catálogo) | Navegación del catálogo | navegación| | Abierto| |
+| [RF01](Requerimientos-Navegacion#rf01---navegación-del-catálogo) | Navegación del catálogo | navegación | | Abierto | |
 | [RF02](Requerimientos-Navegacion#rf02---búsqueda-de-productos) | Busqueda de productos | navegación | | Abierto | |
 | [RF03](Requerimientos-Navegacion#rf03---asistente-de-búsqueda) | Asistente de búsqueda | navegación | | Abierto | |
 | [RF04](Requerimientos-Autenticación#rf04---registro-de-usuario) | Registro de usuario | autenticación | | Abierto | |
@@ -25,3 +25,43 @@
 
 ---
 ## Requerimientos no funcionales
+
+| ID     | Nombre              | Prioridad | Estado | Issue |
+|--------|---------------------|-----------|--------|-------|
+| [RNF01](Requeriminetos-no-funcionales#rnf01---diseño-responsive) | Diseño responsive | | Abierto | |
+| [RNF02](Requeriminetos-no-funcionales#rnf02---seguridad) | Seguridad | | Abierto | |
+| [RNF03](Requeriminetos-no-funcionales#rnf03---integración-externa) | Integración externa | | Abierto | |
+| [RNF04](Requeriminetos-no-funcionales#rnf04---manejo-de-stock) | Manejo de stock | | Abierto | |
+| [RNF05](Requeriminetos-no-funcionales#rnf05---disponibilidad) | Disponibilidad | | Abierto | |
+
+---
+## Usuario
+- Navegar por el catálogo sin necesidad de iniciar sesión.
+- Buscar y filtrar productos.
+- Utilizar un asistente de búsqueda basado en sus preferencias.
+- Registrarse e iniciar sesión.
+- Gestionar su perfil.
+- Gestionar sus direcciones.
+- Agregar productos a favoritos.
+- Agregar productos al carrito.
+- Aplicar cupones de descuento.
+- Realizar compras.
+- Consultar el estado de sus pedidos.
+- Consultar su historial de compras.
+- Repetir compras realizadas anteriormente.
+- Recibir información sobre promociones por correo electrónico.
+
+---
+## Administrador de ventas
+- Gestionar productos.
+- Gestionar la información asociada a los productos.
+- Gestionar promociones.
+- Gestionar combos.
+- Generar y administrar cupones de descuento.
+- Consultar ventas.
+- Consultar estadísticas.
+- Recibir avisos relacionados con productos sin stock o con bajo stock.
+- Puede contactar con el soporte.
+- Posibilidad de exportar el historial de ventas o informes en formato Excel para respaldar la información histórica que ya venían manejando de forma casera.
+- Actualizar el estado de los envios.
+- Se avisara al administrador sobre productos con poco stock.
