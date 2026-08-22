@@ -21,6 +21,7 @@
 | [RF17](Requerimientos-Administración#rf17---extracción) | Extracción | administración | | Abierto | |
 | [RF18](Requerimientos-Administración#rf18---estadisticas) | Estadisticas | administración | | Abierto | |
 | [RF19](Requerimientos-Administración#rf19---soporte) | Soporte | administración | | Abierto | |
+| [RF20](Requerimientos-Otros#rf20---notificaciones) | Notificaciones | otros | | Abierto | |
 
 ---
 ## Requerimientos no funcionales
