@@ -29,7 +29,7 @@ Si la compra es exitosa se mostrara el comprobante en pantalla y se enviara por 
 El comprobante debe tener:
 - **La compra**
 - **Descuentos**
-- **Importe **
+- **Importe**
 
 ### Criterios de aceptación
 - [ ] Solo se peude comprar los productos del carrito.
