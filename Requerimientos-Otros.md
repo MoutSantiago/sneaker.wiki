@@ -2,7 +2,7 @@
 
 **Tipo:** Funcional  
 **Prioridad:**  
-**Issue:**  
+**Issue:** [issue #20](https://github.com/Chantun/sneaker_c/issues/20)
 
 ### Descripción
 El sistema deberá contar con la capacidad de enviar notificaciones mediante correo electrónico relacionada con la compra de productos, promociones, administracion, entre otros.
