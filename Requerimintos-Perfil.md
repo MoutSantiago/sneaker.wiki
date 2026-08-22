@@ -1,4 +1,4 @@
-## RF06 - Perfil
+## RF06 - Acceso al perfil
 
 **Tipo:** Funcional
 **Prioridad:** 
@@ -31,7 +31,7 @@ La funcionalidad de favoritos estará disponible únicamente para usuarios que h
 
 ### Dependencias
 - [RF05 - Inicio de sesion](Requerimientos-Autenticación#rf05---inicio-de-sesion)
-- [RF06 - Perfil](#rf06---perfil)
+- [RF06 - Perfil](#rf06---acceso-al-perfil)
 
 ---
 ## RF08 - Gestión del carrito
@@ -52,7 +52,7 @@ El sistema deberá permitir a los clientes agregar productos al carrito de compr
 
 ### Dependencias
 - [RF05 - Inicio de sesion](Requerimientos-Autenticación#rf05---inicio-de-sesion)
-- [RF06 - Perfil](#rf06---perfil)
+- [RF06 - Perfil](#rf06---acceso-al-perfil)
 
 ---
 ## RF09 - Gestión de direcciones
@@ -72,7 +72,7 @@ Las mismas seran accesibles mediante el apartado del prefil, donde se podra hace
 
 ### Dependencias
 - [RF05 - Inicio de sesion](Requerimientos-Autenticación#rf05---inicio-de-sesion)
-- [RF06 - Perfil](#rf06---perfil)
+- [RF06 - Perfil](#rf06---acceso-al-perfil)
 
 ### Notas
 Las direcciones tambien deben ser seleccionables al momento de realizar una compra.
@@ -96,7 +96,7 @@ Cada compra mostrara caracteristicas como:
 - [ ] Debe mostrar todas las comprar realizadas.
 
 ### Dependencias
-- [RF06 - Perfil](#rf06---perfil)
+- [RF06 - Perfil](#rf06---acceso-al-perfil)
 
 ---
 ## RF11 - Repetición de compras
