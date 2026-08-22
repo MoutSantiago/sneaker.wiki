@@ -25,4 +25,21 @@ Si se permite el registro mediante credenciales, debe permitirse el inicio de se
 - [ ] Debe permitirse iniciar secion con al menos una plataforma externa.
 
 ### Dependencias
-- [RF04](#rf04---registro-de-usuario)
+- [RF04 - Registro de usuario](#rf04---registro-de-usuario)
+
+---
+## RF06 - Perfil
+
+**Tipo:** Funcional
+**Prioridad:** 
+
+### Descripción
+El usuario porda acceder a su perfil, donde se muestra su nombre, email e informacion varia sobre sus compras y preferencias.  
+Este apartado solo sera accesible si el usuario ha iniciado sesion.
+
+### Criterios de aceptación
+- [ ] Se debe poder acceder al apartado de perfil.
+- [ ] Si no se ha iniciado sesion se solicitara que lo haga.
+
+### Dependencias
+- [RF05 - Inicio de sesion](#rf05---inicio-de-sesion)
