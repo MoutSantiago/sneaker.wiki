@@ -19,7 +19,7 @@
 | [RF15](Requerimientos-Administración#rf15---administrador) | Administrador | administración | | Abierto | [issue #15](https://github.com/Chantun/sneaker_c/issues/15) |
 | [RF16](Requerimientos-Administración#rf16---panel-de-administración) | Panel de administración | administración | | Abierto | [issue #16](https://github.com/Chantun/sneaker_c/issues/16) |
 | [RF17](Requerimientos-Administración#rf17---extracción) | Extracción | administración | | Abierto | [issue #17](https://github.com/Chantun/sneaker_c/issues/17) |
-| [RF18](Requerimientos-Administración#rf18---estadisticas) | Estadisticas | administración | | Abierto | [issue #18(https://github.com/Chantun/sneaker_c/issues/18) |
+| [RF18](Requerimientos-Administración#rf18---estadisticas) | Estadisticas | administración | | Abierto | [issue #18](https://github.com/Chantun/sneaker_c/issues/18) |
 | [RF19](Requerimientos-Administración#rf19---soporte) | Soporte | administración | | Abierto | [issue #19](https://github.com/Chantun/sneaker_c/issues/19) |
 | [RF20](Requerimientos-Otros#rf20---notificaciones) | Notificaciones | otros | | Abierto | [issue #20](https://github.com/Chantun/sneaker_c/issues/20) |
 
