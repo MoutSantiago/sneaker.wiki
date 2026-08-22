@@ -4,7 +4,7 @@
 **Prioridad:** 
 
 ### Descripción
-El usuario porda acceder a su perfil, donde se muestra su nombre, email e informacion varia sobre sus compras y preferencias.  
+El usuario porda acceder a su perfil, donde se muestra su nombre, email e informacion varia sobre sus compras y preferencias.   
 Este apartado solo sera accesible si el usuario ha iniciado sesion.
 
 ### Criterios de aceptación
@@ -22,7 +22,7 @@ Este apartado solo sera accesible si el usuario ha iniciado sesion.
 **Prioridad:** 
 
 ### Descripción
-El sistema deberá permitir a los clientes autenticados agregar y eliminar productos de una lista de favoritos.
+El sistema deberá permitir a los clientes autenticados agregar y eliminar productos de una lista de favoritos.  
 La funcionalidad de favoritos estará disponible únicamente para usuarios que hayan iniciado sesión.
 
 ### Criterios de aceptación
@@ -32,3 +32,85 @@ La funcionalidad de favoritos estará disponible únicamente para usuarios que h
 ### Dependencias
 - [RF05 - Inicio de sesion](Requerimientos-Autenticación#rf05---inicio-de-sesion)
 - [RF06 - Perfil](#rf06---perfil)
+
+---
+## RF08 - Gestión del carrito
+
+**Tipo:** Funcional
+**Prioridad:** 
+
+### Descripción
+El sistema deberá permitir a los clientes agregar productos al carrito de compras y acceder a el mediante su perfil.
+
+### Criterios de aceptación
+- [ ] Se debe poder añadir productos al carrito.
+- [ ] Se debe poder acceder al carrito desde el perfil.
+- [ ] Dentro del carrito se debe poder eliminar productos.
+- [ ] Se debe poder modificar la cantidad de unidades de un producto en el carrito.
+- [ ] Se puede visualizar el detalle de los productos seleccionados.
+- [ ] Se debe dejar aplicar cupones de descuento.
+
+### Dependencias
+- [RF05 - Inicio de sesion](Requerimientos-Autenticación#rf05---inicio-de-sesion)
+- [RF06 - Perfil](#rf06---perfil)
+
+---
+## RF09 - Gestión de direcciones
+
+**Tipo:** Funcional
+**Prioridad:**
+
+### Descripción
+El cliente deberá poder registrar y manejar hasta un maximo de 3 direcciones asociadas a su perfil.  
+Las mismas seran accesibles mediante el apartado del prefil, donde se podra hacer varias operaciones sobre ellas.
+
+### Criterios de aceptación
+- [ ] Se debe poder acceder a las direcciones mediante el perfil.
+- [ ] Se puede almacenar hasta 3 direcciones.
+- [ ] Se puede modificar direccioens ya existentes.
+- [ ] Se puede eliminar direcciones registradas.
+
+### Dependencias
+- [RF05 - Inicio de sesion](Requerimientos-Autenticación#rf05---inicio-de-sesion)
+- [RF06 - Perfil](#rf06---perfil)
+
+### Notas
+Las direcciones tambien deben ser seleccionables al momento de realizar una compra.
+
+---
+## RF10 - Historial de compras
+
+**Tipo:** Funcional
+**Prioridad:**
+
+## Descripción
+El sistema deberá permitir a los clientes consultar el historial de compras realizadas.  
+Las mismas seran accesibles a traves del perfil del usuario.  
+Cada compra mostrara caracteristicas como:
+- **Estado del envio**
+- **Importe**
+- **Productos**
+
+### Criterios de aceptación
+- [ ] Se debe poder acceder al historial mediante el perfil.
+- [ ] Debe mostrar todas las comprar realizadas.
+
+### Dependencias
+- [RF06 - Perfil](#rf06---perfil)
+
+---
+## RF11 - Repetición de compras
+
+**Tipo:** Funcional
+**Prioridad:**
+
+### Descripción
+El cliente debe poder recomprar algo desde su historial de compras.  
+Al recomprar el producto se le añadira al historial con los datos actualizados en caso de que sigua con stock.
+
+### Criterios de aceptación
+- [ ] Al seleccionar la recompra el producto se suma al carrito.
+- [ ] Se verifica que el produto tenga stock.
+
+### Dependencias
+- [RF10 - Hisotrial de Compras](#rf10---historial-de-compras)
