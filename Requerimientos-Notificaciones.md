@@ -1,7 +1,7 @@
 ## RF20 - Notificaciones de pedido
 
 **Tipo:** Funcional  
-**Prioridad: SHOULD**  
+**Prioridad: MUST**  
 **Issue:** [issue #20](https://github.com/Chantun/sneaker_c/issues/20)
 
 ### Descripción
@@ -17,7 +17,7 @@ El sistema deberá contar con la capacidad de enviar notificaciones mediante cor
 ## RF27 - Notificaciones de inicio de sesión
 
 **Tipo:** Funcional  
-**Prioridad: MUST**  
+**Prioridad: COULD**  
 **Issue:** [issue #32](https://github.com/Chantun/sneaker_c/issues/32)
 
 ### Descripción
@@ -47,7 +47,7 @@ No es necesaria la impelentacion de un sistema tradicional de registro mediante 
 ## RF29 - Notificaciones comerciales
 
 **Tipo:** Funcional  
-**Prioridad: MUST**  
+**Prioridad: SHOULD**  
 **Issue:** [issue #34](https://github.com/Chantun/sneaker_c/issues/34)
 
 ### Descripción
