@@ -1,4 +1,4 @@
-# DUDAS A PREGUNTAR
+# DUDAS A PREGUNTAS -> RESPONDIDAS
 1. ¿Cómo ingresa nuevo stock al sistema?
 El administrador puede tener o hacer una orden de compra por medio de una interfaz hacia los proveedores
 PD: El administrador puede comprar por el mismo perfil.
