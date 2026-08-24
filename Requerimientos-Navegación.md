@@ -42,7 +42,7 @@ Los filtros permiten filtrar por varias categorias como por varios colores.
 ## RF03 - Asistente de búsqueda
 
 **Tipo:** Funcional  
-**Prioridad:**  
+**Prioridad: MUST**  
 **Issue:** [issue #3](https://github.com/Chantun/sneaker_c/issues/3)
 
 ### Descripción
