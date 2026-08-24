@@ -1,12 +1,12 @@
 ## RF21 - Promociones
 
 **Tipo:** Funcional  
-**Prioridad:**  
+**Prioridad: MUST**  
 **Issue:** [issue #26](https://github.com/Chantun/sneaker_c/issues/26)
 
 ### Descripción
 El sistema deberá mostrar las promociones en los productos en los que aplica.  
-Las promociones solo pueden ser creadas por un administrador.
+Las promociones solo pueden ser creadas y editadas por un administrador.
 
 ### Criterios de aceptación
 - [ ] Poder crear promociones.
@@ -20,7 +20,7 @@ Las promociones solo pueden ser creadas por un administrador.
 ## RF22 - Cupones
 
 **Tipo:** Funcional  
-**Prioridad:**  
+**Prioridad: MUST**  
 **Issue:** [issue #27](https://github.com/Chantun/sneaker_c/issues/27)
 
 ### Descripción
@@ -42,10 +42,10 @@ Cada cupon debe tener:
 - [RF15 - Administrador](Requerimientos-Administración#rf15---administrador)
 
 ---
-## RF23 - Tarifa de envio
+## RF23 - Tarifa de envió
 
 **Tipo:** Funcional  
-**Prioridad:**  
+**Prioridad: SHOULD**  
 **Issue:** [issue #28](https://github.com/Chantun/sneaker_c/issues/28)
 
 ### Descripción
