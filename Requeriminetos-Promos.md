@@ -57,3 +57,21 @@ El sistema debe aplicar una tarifa de envio a la compra dependiendo del importe 
 
 ### Dependencias
 - [RF14 - Proceso de compra](Requerimientos-Compra#rf14---proceso-de-compra)
+
+---
+## RF24 - Combos
+
+**Tipo:** Funcional  
+**Prioridad:**  
+**Issue:** [issue #29](https://github.com/Chantun/sneaker_c/issues/29)
+
+### Descripción
+El sistema debe permitir la creación de combos los cuales incluyen un calsado y diversos accesorios.  
+Los combos solo pueden ser creados por el administrador y verian en función de la disponibilidad de los productos, si uno de los productos que lo conforman se acaba, el combo tambien.
+
+### Criterios de aceptación
+- [ ] Que se puedan crear combos.
+- [ ] Que se eliminen solos al quedarse sin un producto.
+
+### Dependencias
+- [RF15 - Administrador](Requerimientos-Administración#rf15---administrador)
