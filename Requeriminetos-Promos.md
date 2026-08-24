@@ -62,7 +62,7 @@ El sistema debe aplicar una tarifa de envio a la compra dependiendo del importe 
 ## RF24 - Combos
 
 **Tipo:** Funcional  
-**Prioridad:**  
+**Prioridad: MUST**  
 **Issue:** [issue #29](https://github.com/Chantun/sneaker_c/issues/29)
 
 ### Descripción
