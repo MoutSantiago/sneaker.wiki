@@ -60,3 +60,5 @@ No es necesaria la impelentacion de un sistema tradicional de registro mediante 
 
 ### Dependencias
 - [RF04 - Registro de usuario](#rf04---registro-de-usuario)
+- [RF25 - Registro de usuario tradicional](#rf25---registro-de-usuario-tradicional)
+
