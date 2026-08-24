@@ -1,5 +1,8 @@
 # DUDAS A PREGUNTAR
 1. ¿Cómo ingresa nuevo stock al sistema?
+El administrador puede tener o hacer una orden de compra por medio de una interfaz hacia los proveedores
+PD: El administrador puede comprar por el mismo perfil.
+
 2. Todo lo relacionado al funcionamiento del asistente de búsqueda.
 Lo que dijo el profesor: Funciona a través de etiquetas (tags) asociadas a los productos para indicar la ocasión de uso (por ejemplo, casual, deporte, running, básquet, fútbol 5). A nivel técnico actúa como un filtro refinado más, pero comercialmente y para la presentación del proyecto se vende como un "asistente inteligente" que da una visión de mercado y sugiere el calzado según la necesidad del cliente.
 
