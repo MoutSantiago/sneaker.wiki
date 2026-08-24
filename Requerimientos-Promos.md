@@ -42,7 +42,7 @@ Cada cupon debe tener:
 - [RF15 - Administrador](Requerimientos-Administración#rf15---administrador)
 
 ---
-## RF23 - Tarifa de envió
+## RF23 - Tarifa de envio
 
 **Tipo:** Funcional  
 **Prioridad: SHOULD**  
