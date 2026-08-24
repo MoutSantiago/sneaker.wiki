@@ -1,7 +1,7 @@
 ## RF04 - Registro de Usuario
 
 **Tipo:** Funcional  
-**Prioridad:**  
+**Prioridad: MUST**  
 **Issue:** [issue #4](https://github.com/Chantun/sneaker_c/issues/4)
 
 ### Descripción
@@ -17,7 +17,7 @@ No es necesaria la impelentacion de un sistema tradicional de registro mediante 
 ## RF05 - Inicio de sesion
 
 **Tipo:** Funcional  
-**Prioridad:**  
+**Prioridad: MUST**  
 **Issue:** [issue #5](https://github.com/Chantun/sneaker_c/issues/5)
 
 ### Descripción
