@@ -5,21 +5,31 @@
 
 ## Casos de uso:
 ### Usuario:
-* Navegación de catálogo
-* Búsqueda y filtro
-* Registro e inicio de sesión
-* Gestión de favoritos
-* Gestión de carrito
-* Gestión de direcciones
-* Gestión de historial (repetición de compra)
-* Gestión de seguimiento de pedido
-* Flujo de compra
-* Colocar cupón de descuento
+* Consultar catálogo
+* Buscar y consultar productos
+* Consultar detalles de producto
+* Registrarse
+* iniciar sesión
+* Gestionar perfil
+    * Gestionar favoritos
+    * Gestionar carrito
+    * Gestionar direcciones
+* Consultar historial
+* Repetición de compra
+* Consultar estado del pedido
+* Consultar comprobante de compra
+* Realizar compra
+    * Colocar cupón de descuento
+* Utilizar asistente
 
 ### Administrador de ventas:
-* Gestión de promociones, descuentos, precios y combos
-* Visualizar estadísticas e información
-* Realizar extracción de productos
+* Gestionar productos
+* Gestionar de promociones y cupones
+* Gestionar combos
+* Registrar extracción de productos
+* Consultar estadísticas
+* Consultar información del stock
+* Consultar alertas de bajo stock 
 * Actualizar estado del pedido
 
 
