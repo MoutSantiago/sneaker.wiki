@@ -25,6 +25,7 @@
 | [RF21](Requerimientos-Promos#rf21---promociones) | Promociones | promos | | Abierto | [issue #26](https://github.com/Chantun/sneaker_c/issues/26) |
 | [RF22](Requerimientos-Promos#rf21---cupones) | Cupones | promos | | Abierto | [issue #27](https://github.com/Chantun/sneaker_c/issues/27) |
 | [RF23](Requerimientos-Promos#rf22---tarifa-de-envio) | Tarifa de envio | promos | | Abierto | [issue #28](https://github.com/Chantun/sneaker_c/issues/28) |
+| [RF24](Requerimientos-Promos#rf24---combos) | Combos | promos | | Abierto | [issue #29](https://github.com/Chantun/sneaker_c/issues/29) |
 
 ---
 ## Requerimientos no funcionales
