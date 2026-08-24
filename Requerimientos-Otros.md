@@ -1,7 +1,7 @@
 ## RF20 - Notificaciones
 
 **Tipo:** Funcional  
-**Prioridad:**  
+**Prioridad: SHOULD**  
 **Issue:** [issue #20](https://github.com/Chantun/sneaker_c/issues/20)
 
 ### Descripción
