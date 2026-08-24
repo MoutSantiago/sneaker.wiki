@@ -23,7 +23,7 @@ El inicio de sesion se pedira al intentar acceder a ciertas funcionalidades.
 ## RF02 - Búsqueda de productos
 
 **Tipo:** Funcional  
-**Prioridad:**  
+**Prioridad: MUST**  
 **Issue:** [issue #2](https://github.com/Chantun/sneaker_c/issues/2)
 
 ### Descripción
