@@ -1,7 +1,7 @@
 ## RF13 - Integración con Mercado Pago
 
 **Tipo:** Funcional  
-**Prioridad:**  
+**Prioridad: MUST**  
 **Issue:** [issue #13](https://github.com/Chantun/sneaker_c/issues/13)
 
 ### Descripción
@@ -18,7 +18,7 @@ Este es el unico metodo de pago con el que trabaja el sistema.
 ## RF14 - Proceso de compra
 
 **Tipo:** Funcional  
-**Prioridad:**  
+**Prioridad: MUST**  
 **Issue:** [issue #14](https://github.com/Chantun/sneaker_c/issues/14)
 
 ### Descripción
