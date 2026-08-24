@@ -1,7 +1,7 @@
 ## RNF01 - Diseño responsive
 
 **Tipo:** No funcional  
-**Prioridad:**  
+**Prioridad: SHOULD**  
 **Issue:** [issue #21](https://github.com/Chantun/sneaker_c/issues/21)
 
 ### Descripción
@@ -11,7 +11,7 @@ El sistema solo debe ser desarrollado para web, pero debe estar adaptado para mu
 ## RNF02 - Seguridad
 
 **Tipo:** No funcional  
-**Prioridad:**  
+**Prioridad: MUST**  
 **Issue:** [issue #22](https://github.com/Chantun/sneaker_c/issues/22)
 
 ### Descripción
@@ -21,7 +21,7 @@ El sistema deberá implementar mecanismos adecuados para la autenticación y pro
 ## RNF03 - Integración externa
 
 **Tipo:** No funcional  
-**Prioridad:**  
+**Prioridad: MUST**  
 **Issue:** [issue #23](https://github.com/Chantun/sneaker_c/issues/23)
 
 ### Descripción
@@ -31,17 +31,17 @@ El sistema deberá integrarse con Mercado Pago para procesar los pagos electrón
 ## RNF04 - Manejo de stock
 
 **Tipo:** No funcional  
-**Prioridad:**  
+**Prioridad: MUST**  
 **Issue:** [issue #24](https://github.com/Chantun/sneaker_c/issues/24)
 
 ### Descripción
-El stock no puede ser modificado manualmente, solo mediante compra de productos, venta o extraccion.
+El stock no puede ser modificado manualmente, solo mediante compra de productos, venta o extracción.
 
 ---
 ## RNF05 - Disponibilidad
 
 **Tipo:** No funcional  
-**Prioridad:**  
+**Prioridad: MUST**  
 **Issue:** [issue #25](https://github.com/Chantun/sneaker_c/issues/25)
 
 ### Descripción
