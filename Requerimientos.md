@@ -32,11 +32,11 @@
 
 | ID     | Nombre              | Prioridad | Estado | Issue |
 |--------|---------------------|-----------|--------|-------|
-| [RNF01](Requeriminetos-no-funcionales#rnf01---diseño-responsive) | Diseño responsive | | Abierto | [issue #21](https://github.com/Chantun/sneaker_c/issues/21) |
-| [RNF02](Requeriminetos-no-funcionales#rnf02---seguridad) | Seguridad | | Abierto | [issue #22](https://github.com/Chantun/sneaker_c/issues/22) |
-| [RNF03](Requeriminetos-no-funcionales#rnf03---integración-externa) | Integración externa | | Abierto | [issue #23](https://github.com/Chantun/sneaker_c/issues/23) |
-| [RNF04](Requeriminetos-no-funcionales#rnf04---manejo-de-stock) | Manejo de stock | | Abierto | [issue #24](https://github.com/Chantun/sneaker_c/issues/24) |
-| [RNF05](Requeriminetos-no-funcionales#rnf05---disponibilidad) | Disponibilidad | | Abierto | [issue #25](https://github.com/Chantun/sneaker_c/issues/25) |
+| [RNF01](Requerimientos-no-funcionales#rnf01---diseño-responsive) | Diseño responsive | Should | Abierto | [issue #21](https://github.com/Chantun/sneaker_c/issues/21) |
+| [RNF02](Requerimientos-no-funcionales#rnf02---seguridad) | Seguridad | Must | Abierto | [issue #22](https://github.com/Chantun/sneaker_c/issues/22) |
+| [RNF03](Requerimientos-no-funcionales#rnf03---integración-externa) | Integración externa | Must | Abierto | [issue #23](https://github.com/Chantun/sneaker_c/issues/23) |
+| [RNF04](Requerimientos-no-funcionales#rnf04---manejo-de-stock) | Manejo de stock | Must | Abierto | [issue #24](https://github.com/Chantun/sneaker_c/issues/24) |
+| [RNF05](Requerimientos-no-funcionales#rnf05---disponibilidad) | Disponibilidad | Must | Abierto | [issue #25](https://github.com/Chantun/sneaker_c/issues/25) |
 
 ---
 ## Usuario
