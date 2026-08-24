@@ -1,27 +1,27 @@
 ## RF06 - Acceso al perfil
 
 **Tipo:** Funcional  
-**Prioridad:**  
+**Prioridad: SHOULD**  
 **Issue:** [issue #6](https://github.com/Chantun/sneaker_c/issues/6)
 
 ### Descripción
-El usuario porda acceder a su perfil, donde se muestra su nombre, email e informacion varia sobre sus compras y preferencias.   
-Este apartado solo sera accesible si el usuario ha iniciado sesion.
-En el perfil solo se pueden editar las caracteristicas que no son generadas en el registro.
+El usuario podrá acceder a su perfil, donde se muestra su nombre, email e información varia sobre sus compras y preferencias.   
+Este apartado solo será accesible si el usuario ha iniciado sesión.
+En el perfil solo se pueden editar las características que no son generadas en el registro.
 
 ### Criterios de aceptación
 - [ ] Se debe poder acceder al apartado de perfil.
-- [ ] Si no se ha iniciado sesion se solicitara que lo haga.
+- [ ] Si no se ha iniciado sesión se solicitara que lo haga.
 
 ### Dependencias
-- [RF05 - Inicio de sesion](Requerimientos-Autenticación#rf05---inicio-de-sesion)
+- [RF05 - Inicio de sesión](Requerimientos-Autenticación#rf05---inicio-de-sesión)
 - [RF01 - Navegación del catálogo](Requerimientos-Navegación#rf01---navegación-del-catálogo)
 
 ---
 ## RF07 - Gestión de favoritos
 
 **Tipo:** Funcional  
-**Prioridad:**  
+**Prioridad: SHOULD**  
 **Issue:** [issue #7](https://github.com/Chantun/sneaker_c/issues/7)
 
 ### Descripción
@@ -29,18 +29,18 @@ El sistema deberá permitir a los clientes autenticados agregar y eliminar produ
 La funcionalidad de favoritos estará disponible únicamente para usuarios que hayan iniciado sesión.
 
 ### Criterios de aceptación
-- [ ] Se debe poder acceder a la seccion de favoritos.
+- [ ] Se debe poder acceder a la sección de favoritos.
 - [ ] Los favoritos deben estar en el perfil.
 
 ### Dependencias
-- [RF05 - Inicio de sesion](Requerimientos-Autenticación#rf05---inicio-de-sesion)
+- [RF05 - Inicio de sesión](Requerimientos-Autenticación#rf05---inicio-de-sesión)
 - [RF06 - Acceso al perfil](#rf06---acceso-al-perfil)
 
 ---
 ## RF08 - Gestión del carrito
 
 **Tipo:** Funcional  
-**Prioridad:**  
+**Prioridad: MUST**  
 **Issue:** [issue #8](https://github.com/Chantun/sneaker_c/issues/8)
 
 ### Descripción
@@ -56,28 +56,28 @@ El sistema deberá permitir a los clientes agregar productos al carrito de compr
 - [ ] Cuando se ingresa un producto al carrito, se debe reservar por unos 2-3 minutos.
 
 ### Dependencias
-- [RF05 - Inicio de sesion](Requerimientos-Autenticación#rf05---inicio-de-sesion)
+- [RF05 - Inicio de sesión](Requerimientos-Autenticación#rf05---inicio-de-sesión)
 - [RF06 - Acceso al perfil](#rf06---acceso-al-perfil)
 
 ---
 ## RF09 - Gestión de direcciones
 
 **Tipo:** Funcional  
-**Prioridad:**  
+**Prioridad: SHOULD**  
 **Issue:** [issue #9](https://github.com/Chantun/sneaker_c/issues/9)
 
 ### Descripción
-El cliente deberá poder registrar y manejar hasta un maximo de 3 direcciones asociadas a su perfil.  
-Las mismas seran accesibles mediante el apartado del prefil, donde se podra hacer varias operaciones sobre ellas.
+El cliente deberá poder registrar y manejar hasta un máximo de 3 direcciones asociadas a su perfil.  
+Las mismas serán accesibles mediante el apartado del perfil, donde se podrá hacer varias operaciones sobre ellas.
 
 ### Criterios de aceptación
 - [ ] Se debe poder acceder a las direcciones mediante el perfil.
 - [ ] Se puede almacenar hasta 3 direcciones.
-- [ ] Se puede modificar direccioens ya existentes.
+- [ ] Se puede modificar direcciones ya existentes.
 - [ ] Se puede eliminar direcciones registradas.
 
 ### Dependencias
-- [RF05 - Inicio de sesion](Requerimientos-Autenticación#rf05---inicio-de-sesion)
+- [RF05 - Inicio de sesión](Requerimientos-Autenticación#rf05---inicio-de-sesión)
 - [RF06 - Acceso al perfil](#rf06---acceso-al-perfil)
 
 ### Notas
@@ -87,14 +87,14 @@ Las direcciones tambien deben ser seleccionables al momento de realizar una comp
 ## RF10 - Historial de compras
 
 **Tipo:** Funcional  
-**Prioridad:**  
+**Prioridad: MUST**  
 **Issue:** [issue #10](https://github.com/Chantun/sneaker_c/issues/10)
 
 ### Descripción
 El sistema deberá permitir a los clientes consultar el historial de compras realizadas.  
-Las mismas seran accesibles a traves del perfil del usuario.  
-Cada compra mostrara caracteristicas como:
-- **Estado del envio**
+Las mismas serán accesibles a través del perfil del usuario.  
+Cada compra mostrara características como:
+- **Estado del envió**
 - **Importe**
 - **Productos**
 
@@ -109,31 +109,31 @@ Cada compra mostrara caracteristicas como:
 ## RF11 - Repetición de compras
 
 **Tipo:** Funcional  
-**Prioridad:**  
+**Prioridad: SHOULD**  
 **Issue:** [issue #11](https://github.com/Chantun/sneaker_c/issues/11)
 
 ### Descripción
 El cliente debe poder recomprar algo desde su historial de compras.  
-Al recomprar el producto se le añadira al historial con los datos actualizados en caso de que sigua con stock.
+Al recomprar el producto se le añadirá al historial con los datos actualizados en caso de que sigua con stock.
 
 ### Criterios de aceptación
 - [ ] Al seleccionar la recompra el producto se suma al carrito.
-- [ ] Se verifica que el produto tenga stock.
+- [ ] Se verifica que el producto tenga stock.
 
 ### Dependencias
-- [RF10 - Hisotrial de Compras](#rf10---historial-de-compras)
+- [RF10 - Historial de Compras](#rf10---historial-de-compras)
 
 ---
 ## RF12 - Seguimiento de pedidos
 
 **Tipo:** Funcional  
-**Prioridad:**  
+**Prioridad: MUST**  
 **Issue:** [issue #12](https://github.com/Chantun/sneaker_c/issues/12)
 
 ### Descripción
 El sistema deberá permitir a los clientes consultar el estado de sus pedidos.  
-Esta función debe estar alojada en el perfil y debe enviar notificaicones al usuario cada vez que se produce un cambio con el estado de su pedido.  
-Los estados del envio son:
+Esta función debe estar alojada en el perfil y debe enviar notificaciones al usuario cada vez que se produce un cambio con el estado de su pedido.  
+Los estados del envió son:
 - **En preparación**
 - **En camino**
 - **Llegó**
