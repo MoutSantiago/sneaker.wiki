@@ -1,22 +1,22 @@
 ## RF15 - Administrador
 
 **Tipo:** Funcional  
-**Prioridad:**  
+**Prioridad: MUST**  
 **Issue:** [issue #15](https://github.com/Chantun/sneaker_c/issues/15)
 
 ### Descripción
 Los administradores son una cuenta normal pero con funciones añadidas.
 
 ### Criterios de aceptación
-- [ ] Debe mostrar la disponivilidad de los productos.
+- [ ] Debe mostrar la disponibilidad de los productos.
 - [ ] Debe tener acceso al panel de administración.
-- [ ] Se le enviaran notificaciones relacionadas con estadisticas.
+- [ ] Se le enviaran notificaciones relacionadas con estadísticas.
 
 ---
 ## RF16 - Panel de administración
 
 **Tipo:** Funcional  
-**Prioridad:**  
+**Prioridad: MUST**  
 **Issue:** [issue #16](https://github.com/Chantun/sneaker_c/issues/16)
 
 ### Descripción
@@ -33,7 +33,7 @@ El administrador debe poder ingresar a un panel especial donde tiene todas las o
 ## RF17 - Extracción
 
 **Tipo:** Funcional  
-**Prioridad:**  
+**Prioridad: SHOULD**  
 **Issue:** [issue #17](https://github.com/Chantun/sneaker_c/issues/17)
 
 ### Descripción
@@ -44,20 +44,20 @@ El administrador debe poder extraer productos del catalogo.
 - [ ] Debe seleccionar la cantidad que quiere extraer.
 - [ ] Se debe dar una justificación.
 - [ ] Se debe almacenar el nombre de quien hizo la extracción.
-- [ ] Se debe almafecha y hora de la extracción.
+- [ ] Se debe almacenar fecha y hora de la extracción.
 
 ### Dependencias
 - [RF16 - Panel de administración](#rf16---panel-de-administración)
 
 ---
-## RF18 - Estadisticas
+## RF18 - Estadísticas
 
 **Tipo:** Funcional  
-**Prioridad:**  
+**Prioridad: SHOULD**  
 **Issue:** [issue #18](https://github.com/Chantun/sneaker_c/issues/18)
 
 ### Descripción
-El administrador podra acceder a un apartado de estadisticas de todo tipo (preferentemente con graficos), algunos ejemplos:
+El administrador podrá acceder a un apartado de estadísticas de todo tipo (preferentemente con gráficos), algunos ejemplos:
 - Cantidad de ventas.
 - Productos más vendidos.
 - Ingresos.
@@ -66,7 +66,7 @@ El administrador podra acceder a un apartado de estadisticas de todo tipo (prefe
 
 ### Criterios de aceptación
 - [ ] Debe poder accederse mediante el panel de administración.
-- [ ] Debe mostrar todas las estadisticas posbiles
+- [ ] Debe mostrar todas las estadísticas posibles
 
 ### Dependencias
 - [RF16 - Panel de administración](#rf16---panel-de-administración)
@@ -75,11 +75,11 @@ El administrador podra acceder a un apartado de estadisticas de todo tipo (prefe
 ## RF19 - Soporte
 
 **Tipo:** Funcional  
-**Prioridad:**  
+**Prioridad: MUST**  
 **Issue:** [issue #19](https://github.com/Chantun/sneaker_c/issues/19)
 
 ### Descripción
-Los administradores tendran un apartado en el panel de administración donde puedan contactar con el soporte.
+Los administradores tendrán un apartado en el panel de administración donde puedan contactar con el soporte.
 
 ### Criterios de aceptación
 - [ ] Debe dar acceso a un correo para contacto con el soporte.
