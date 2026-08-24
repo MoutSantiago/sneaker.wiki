@@ -5,32 +5,32 @@
 
 ## Casos de uso:
 ### Usuario:
-* Consultar catálogo
-* Buscar y consultar productos
-* Consultar detalles de producto
-* Registrarse
-* iniciar sesión
-* Gestionar perfil
+1. Consultar catálogo
+2. Buscar y consultar productos
+3. Consultar detalles de producto
+4. Registrarse
+5. iniciar sesión
+6. Gestionar perfil
     * Gestionar favoritos
     * Gestionar carrito
     * Gestionar direcciones
-* Consultar historial
-* Repetición de compra
-* Consultar estado del pedido
-* Consultar comprobante de compra
-* Realizar compra
+7. Consultar historial
+8. Repetición de compra
+9. Consultar estado del pedido
+10. Consultar comprobante de compra
+11. Realizar compra
     * Colocar cupón de descuento
-* Utilizar asistente
+12. Utilizar asistente
 
 ### Administrador de ventas:
-* Gestionar productos
-* Gestionar de promociones y cupones
-* Gestionar combos
-* Registrar extracción de productos
-* Consultar estadísticas
-* Consultar información del stock
-* Consultar alertas de bajo stock 
-* Actualizar estado del pedido
+13. Gestionar productos
+14. Gestionar de promociones y cupones
+15. Gestionar combos
+16. Registrar extracción de productos
+17. Consultar estadísticas
+18. Consultar información del stock
+19. Consultar alertas de bajo stock 
+20. Actualizar estado del pedido
 
 
 
