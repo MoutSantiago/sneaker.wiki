@@ -14,18 +14,18 @@ No es necesaria la impelentacion de un sistema tradicional de registro mediante 
 - [ ] Se debe enviar un email de confirmación tras el registro.
 
 ---
-## RF05 - Inicio de sesion
+## RF05 - Inicio de sesión
 
 **Tipo:** Funcional  
 **Prioridad: MUST**  
 **Issue:** [issue #5](https://github.com/Chantun/sneaker_c/issues/5)
 
 ### Descripción
-De la misma forma que el registro, el inicio de secion debe ser posible mediante una plataforma externa.  
-Si se permite el registro mediante credenciales, debe permitirse el inicio de secion mediante el mismo metodo.
+De la misma forma que el registro, el inicio de sesión debe ser posible mediante una plataforma externa.  
+Si se permite el registro mediante credenciales, debe permitirse el inicio de sesión mediante el mismo sesión.
 
 ### Criterios de aceptación
-- [ ] Debe permitirse iniciar secion con al menos una plataforma externa.
+- [ ] Debe permitirse iniciar sesión con al menos una plataforma externa.
 - [ ] Si no se tiene cuenta se redirige al registro.
 
 ### Dependencias
