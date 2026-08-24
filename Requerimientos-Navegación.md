@@ -1,7 +1,7 @@
 ## RF01 - Navegación del catálogo
 
 **Tipo:** Funcional  
-**Prioridad:**  
+**Prioridad: MUST**  
 **Issue:** [issue #1](https://github.com/Chantun/sneaker_c/issues/1) 
 
 ### Descripción
