@@ -60,29 +60,29 @@ Tambien se debe poder acceder a ellos mediante el carrito o el historial de comp
 
 ### Precondiciones
 - [ ] El sistema se encuentra disponible.
-- [ ] El producto que se selecciona debe estar dispoible.
+- [ ] El producto que se selecciona debe estar disponible.
 
 ### Postcondiciones
-- [ ] El usuario visualiza todas las caracteristicas del producto.
+- [ ] El usuario visualiza todas las características del producto.
 - [ ] No se modifica información persistente del sistema.
 
 ### Secuencia
 1. El usuario ingresa a un producto.
 2. El sistema muestra la información del producto.
-3. El usuario explora la información del produto.
+3. El usuario explora la información del prodcuto.
 
 ---
 ## CU04 - Registrarse
 
-**Actor principal:** Usuario / Usuario no autenticado  
-**Actores secundarios:** Plataforma externa
+**Actor principal:** Usuario no autenticado  
+**Actores secundarios:** Proveedor de autenticación externo
 
 ### Descripción
-Permite al usuario registrarse en la plataforma mediante una plataforma externa.
+Permite al usuario registrarse en la pagina mediante una plataforma externa.
 
 ### Precondiciones
 - [ ] El sistema se encuentra disponible.
-- [ ] El usuraio no se ha registrado previamente.
+- [ ] El usuario no se ha registrado previamente.
 - [ ] El usuario tiene un correo vinculado con la plataforma externa.
 
 ### Postcondiciones
@@ -134,12 +134,12 @@ Permite al usuario autenticarse en el sistema para acceder a las funcionalidades
 **Actores secundarios:** -
 
 ### Descripción
-Permite al usuario ingresar a su perfil y gestional la información en el.  
+Permite al usuario ingresar a su perfil y gestionar la información en él.  
 Adicionalmente, el usuario podrá gestionar favoritos, carrito y direcciones.
 
 ### Precondiciones
 - [ ] El sistema se encuentra disponible.
-- [ ] El usuraio debe haber iniciado sesión.
+- [ ] El usuario debe haber iniciado sesión.
 
 ### Postcondiciones
 - [ ] Se registran los cambios que haya hecho en el perfil.
@@ -147,9 +147,9 @@ Adicionalmente, el usuario podrá gestionar favoritos, carrito y direcciones.
 ### Secuencia
 1. El usuario ingresa a su perfil.
 2. El sistema carga la información del usuario.
-3. El usuario puede modificar la informacion que no haya sido generada automaticamente en el registro.
-4. El usuario puede acceder y modificar a la seccion de favoritos.
-5. El usuario puede acceder y modificar a la seccion de direcciones.
+3. El usuario puede modificar la información que no haya sido generada automaticamente en el registro.
+4. El usuario puede acceder y modificar a la sección de favoritos.
+5. El usuario puede acceder y modificar a la sección de direcciones.
 6. El usuario puede acceder a su carrito.
 
 ---
@@ -175,7 +175,7 @@ Permite al usuario autenticado visualizar el listado detallado de todas sus comp
 2. El usuario selecciona la opción de consultar historial de compras.
 3. El sistema carga y muestra el listado de compras realizadas con sus respectivos detalles (fecha, productos, montos y estado).
 4. El usuario explora el historial de compras.
-5. (Opcional) El usuario selecciona una compra anterior para visualizar su detalle completo o utilizar la opción de repetir la compra.
+5. El usuario puede seleccionar una compra anterior para visualizar su detalle completo o utilizar la opción de repetir la compra.
 
 ---
 ## CU08 - Repetir compra
@@ -189,6 +189,7 @@ Permite al usuario autenticado recomprar algo desde su historial de compras. Al 
 ### Precondiciones
 - [ ] El sistema se encuentra disponible.
 - [ ] El usuario debe haber iniciado sesión.  
+- [ ] Debe haber una compra en el historial.
 
 ### Postcondiciones
 - [ ] El producto seleccionado se añade al carrito con los datos actualizados.  
@@ -237,21 +238,21 @@ Permite al usuario realizar una compra con los productos cargados en su carrito.
 
 ### Precondiciones
 - [ ] El sistema se encuentra disponible.
-- [ ] El usuraio debe haber iniciado sesión.
-- [ ] El usuraio debe tener productos en su carrito.
+- [ ] El usuario debe haber iniciado sesión.
+- [ ] El usuario debe tener productos en su carrito.
 
 ### Postcondiciones
 - [ ] Se registra la transacción.
 - [ ] Se actualiza el historial de compra del usuario.
 
 ### Secuencia
-1. El usuario ingresa a comprar carrito.
-2. El usuario selecciona una de las direcciones que tiene guardadas o crea una nueva (que se guarda o de un solo uso).
+1. El usuario ingresa a comprar el carrito.
+2. El usuario selecciona una de las direcciones que tiene guardadas o crea una nueva (que se guarda o es de un solo uso).
 3. El sistema muestra los detalles de la compra.
-4. El usuario puede ingresar un cupon de descuento.
+4. El usuario puede ingresar un cupón de descuento.
 5. Se realiza el pago mediante Mercado Pago.
-6. Se muestra el comprobante de compra y se envia al correo.
-7. Se retorna al usuario a la pagina principal.
+6. Se muestra el comprobante de compra y se envía al correo.
+7. Se retorna al usuario a la página principal.
 
 ---
 ## CU11 - Utilizar asistente
@@ -303,10 +304,10 @@ Permite al administrador gestionar los productos del catálogo. El administrador
 3. El administrador selecciona un producto para editarlo o gestionarlo.
 4. El administrador modifica los campos permitidos (cambiar prioridad, etiquetar, actualizar características o modificar el precio).
 5. El administrador guarda los cambios realizados.
-6. El sistema valida la información, actualiza los datos del producto de manera persistente y muestra un mensaje de éxito.
+6. El sistema valida la información, actualiza los datos del producto de manera persistente.
 
 ---
-## CU13 - Gestionar de promociones y cupones
+## CU13 - Gestionar promociones y cupones
 
 **Actor principal:** Administrador de ventas  
 **Actores secundarios:** -  
@@ -316,10 +317,10 @@ Permite al administrador crear, modificar o eliminar promociones y cupones.
 
 ### Precondiciones
 - [ ] El sistema se encuentra disponible.
-- [ ] El administrador debe de haber iniciado seción.
+- [ ] El administrador debe de haber iniciado sesión.
 
 ### Postcondiciones
-- [ ] Se registran los cambios que se hayan echo en las pormociones.
+- [ ] Se registran los cambios que se hayan hecho en las promociones.
 
 ### Secuencia
 1. El administrador accede al panel de administración.
@@ -327,6 +328,7 @@ Permite al administrador crear, modificar o eliminar promociones y cupones.
 3. El administrador puede crear promociones.
 4. El administrador puede modificar promociones existentes.
 5. El administrador puede eliminar promociones existentes.
+6. El sistema guarda los cmabios realizados.
 
 ---
 ## CU14 - Gestionar combos
@@ -335,15 +337,15 @@ Permite al administrador crear, modificar o eliminar promociones y cupones.
 **Actores secundarios:** -  
 
 ### Descripción
-Permite al administrador crear combos formados por un calzado y diversos accesorios. El sistema gestiona automáticamente la disponibilidad del combo en función del stock de los productos que lo integran; si uno de los productos componentes se queda sin stock, el combo se elimina o desactiva automáticamente.  
+Permite al administrador crear combos formados por un calzado y diversos accesorios. El sistema gestiona automáticamente la disponibilidad del combo en función del stock de los productos que lo integran; si uno de los productosque lo componen se queda sin stock, el combo se elimina o desactiva automáticamente.  
 
 ### Precondiciones
 - [ ] El sistema se encuentra disponible.
-- [ ] El administrador se encuentra autenticado.   
+- [ ] El administrador se encuentra autenticado.
 
 ### Postcondiciones
 - [ ] Se registra la creación del combo en el sistema de manera persistente.
-- [ ] El sistema desactiva o elimina automáticamente el combo si alguno de sus productos componentes se queda sin stock.  
+- [ ] El sistema desactiva o elimina automáticamente el combo si alguno de sus productos que lo componen se queda sin stock.
 
 ### Secuencia
 1. El administrador accede al panel de administración y selecciona la sección de gestión de combos.
@@ -410,11 +412,11 @@ Permite al administrador consultar información estadística relacionada con las
 
 ### Descripción
 Permite al administrador ver la información sobre el stock actual.  
-Adicinalemente podrá ver alertas sobre bajo stock.
+Adicionalmente podrá ver alertas sobre bajo stock.
 
 ### Precondiciones
 - [ ] El sistema se encuentra disponible.
-- [ ] El administrador debe de haber iniciado seción.
+- [ ] El administrador debe de haber iniciado sesión.
 
 ### Postcondiciones
 - [ ] No se registran cambios sobre los datos.
@@ -422,8 +424,8 @@ Adicinalemente podrá ver alertas sobre bajo stock.
 ### Secuencia
 1. El administrador accede al panel de administración.
 2. El administrador accede a la sección de stock.
-3. El sistema cargará la información generale y alertas.
-4. El administrador puede buscar información especifica sobre categorias o productos.
+3. El sistema cargará la información general y alertas.
+4. El administrador puede buscar información específica sobre categorias o productos.
 5. El sistema carga la información sobre los productos buscados.
 6. El administrador puede explorar la información retornada.
 
@@ -445,7 +447,7 @@ Permite al administrador visualizar las alertas generadas por el sistema cuando 
 
 ### Secuencia
 1. El administrador accede al panel de administración.
-2. El administrador selecciona la sección de estadísticas o alertas de stock.
+2. El administrador selecciona la sección de stock.
 3. El sistema procesa y muestra el listado de productos que se encuentran por debajo del requisito mínimo de stock.
 4. El administrador explora y consulta la información de las alertas mostradas.
 
