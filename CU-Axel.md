@@ -56,7 +56,6 @@ Permite al usuario autenticado seleccionar una compra anterior de su historial y
 ### Precondiciones
 - [ ] El sistema se encuentra disponible.
 - [ ] El usuario debe haber iniciado sesión.
-- [ ] El usuario posee al menos una compra anterior registrada en su historial.  
 
 ### Postcondiciones
 - [ ] Los productos de la compra anterior quedan cargados en el carrito de compras actual del usuario.  
