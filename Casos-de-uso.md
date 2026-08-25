@@ -14,7 +14,7 @@ Permite al usuario consultar el catálogo de productos disponibles en Sneaker si
 - [ ] El usuario visualiza el catálogo y la información general de los productos disponibles.
 - [ ] No se modifica información persistente del sistema.
 
-### Secuencia (flujo)
+### Secuencia
 1. El usuario ingresa al catálogo.
 2. El sistema muestra las categorías disponibles.
 3. El usuario selecciona una categoría o visualiza el catálogo general.
@@ -39,7 +39,7 @@ Permite al usuario localizar productos dentro del catálogo mediante búsquedas 
 - [ ] El sistema muestra los productos que cumplen con los criterios de búsqueda y filtrado.
 - [ ] El usuario puede consultar el detalle de un producto seleccionado.
 
-### Secuencia (flujo)
+### Secuencia
 1. El usuario accede a la funcionalidad de búsqueda.
 2. El usuario ingresa un criterio de búsqueda o selecciona uno o más filtros.
 3. El sistema procesa los criterios ingresados.
@@ -116,6 +116,17 @@ Permite al usuario autenticarse en el sistema para acceder a las funcionalidades
 - [ ] El usuario queda autenticado.
 - [ ] El sistema inicia una sesión asociada al cliente.
 - [ ] El usuario puede acceder a las funcionalidades que requieren autenticación.
+
+### Secuencia (flujo)
+1. El usuario selecciona la opción de iniciar sesión.
+2. El sistema muestra las opciones de autenticación disponibles.
+3. El usuario selecciona el método de autenticación.
+4. Si selecciona autenticación mediante proveedor externo, el sistema lo redirige al proveedor correspondiente.
+5. El proveedor autentica al usuario.
+6. El proveedor informa al sistema el resultado de la autenticación.
+7. El sistema identifica al usuario.
+8. El sistema inicia la sesión.
+9. El sistema permite al usuario acceder a las funcionalidades correspondientes.
 
 ---
 ## CU06 - Gestionar perfil
@@ -208,7 +219,7 @@ Permite al usuario consultar el estado actual de sus pedidos realizados y accede
 - [ ] El usuario visualiza el estado actual del pedido seleccionado.
 - [ ] No se modifica la información del pedido.
 
-### Secuencia (flujo)
+### Secuencia
 1. El usuario accede a su historial de pedidos.
 2. El sistema muestra los pedidos asociados a su cuenta.
 3. El usuario selecciona un pedido.
@@ -261,7 +272,7 @@ Permite al usuario utilizar un asistente que recopila sus preferencias y recomie
 - [ ] El sistema presenta al usuario una lista de productos recomendados de acuerdo con sus preferencias.
 - [ ] No se modifica información del catálogo.
 
-### Secuencia (flujo)
+### Secuencia
 1. El usuario accede al asistente de recomendaciones.
 2. El sistema solicita información relacionada con las preferencias o necesidades del usuario.
 3. El usuario proporciona sus preferencias.
@@ -272,7 +283,7 @@ Permite al usuario utilizar un asistente que recopila sus preferencias y recomie
 8. El usuario puede seleccionar un producto recomendado para consultar su detalle.
 
 ---
-## CU012 - Gestionar productos
+## CU12 - Gestionar productos
 
 **Actor principal:** Administrador de ventas
 **Actores secundarios:** -  
@@ -383,7 +394,7 @@ Permite al administrador consultar información estadística relacionada con las
 - [ ] El administrador visualiza las estadísticas solicitadas.
 - [ ] No se modifica información del sistema.
 
-### Secuencia (flujo)
+### Secuencia
 1. El administrador accede al módulo de estadísticas.
 2. El sistema verifica que el usuario tenga permisos de administrador.
 3. El sistema muestra las estadísticas disponibles.
@@ -457,7 +468,7 @@ Permite al administrador actualizar el estado de un pedido para reflejar su situ
 - [ ] El nuevo estado queda registrado en el sistema.
 - [ ] El usuario recibe la notificación correspondiente.
 
-### Secuencia (flujo)
+### Secuencia
 1. El administrador accede a la gestión de pedidos.
 2. El sistema muestra los pedidos disponibles.
 3. El administrador selecciona un pedido.
