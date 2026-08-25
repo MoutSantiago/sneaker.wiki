@@ -5,15 +5,13 @@
 **Issue:** [issue #20](https://github.com/Chantun/sneaker_c/issues/20)
 
 ### Descripción
-El sistema deberá contar con la capacidad de enviar notificaciones mediante correo electrónico relacionada con la compra de productos, promociones, administracion, entre otros.
+El sistema deberá contar con la capacidad de enviar notificaciones mediante correo electrónico relacionada con la compra de productos, enviando el comprobante de compra y actulizaciones sobre el estado del envío.
 
 ### Criterios de aceptación
-- [ ] Enviar notificaion por registro de nuevo usuario.
 - [ ] Enviar notificaion por confirmacion de compra.
-- [ ] Enviar notificaiones con promociones.
-- [ ] Enviar notificaiones a administradores con metricas.
-- [ ] Enviar notificaiones a administradores cuando queda poco stock.
+- [ ] Enviar notificaiones caundo se actuliza el estado del envío.
 
+---
 ## RF27 - Notificaciones de inicio de sesión
 
 **Tipo:** Funcional  
@@ -21,14 +19,13 @@ El sistema deberá contar con la capacidad de enviar notificaciones mediante cor
 **Issue:** [issue #32](https://github.com/Chantun/sneaker_c/issues/32)
 
 ### Descripción
-El sistema debe permitir el registro de usuarios mediante al menos una plataforma externa.  
-No es necesaria la impelentacion de un sistema tradicional de registro mediante email y contrasena. En caso de implementarla deberá existir un mecanismo de verificación de contraseña e incluir mecanismos de validación y seguridad de credenciales.
+El sistema le informará al usuario mediante correo electronico si su registración o inicio se seción fue correcto.
 
 ### Criterios de aceptación
-- [ ] Debe permitirse la registracion con al menos una plataforma externa.
-- [ ] no debe permitirse la registracion de un usuario ya registrado.
-- [ ] Se debe enviar un email de confirmación tras el registro.
+- [ ] Enviar notificación la registrase.
+- [ ] Enviar notificación al iniciar sesión.
 
+---
 ## RF28 - Notificaciones administración
 
 **Tipo:** Funcional  
@@ -36,14 +33,12 @@ No es necesaria la impelentacion de un sistema tradicional de registro mediante 
 **Issue:** [issue #33](https://github.com/Chantun/sneaker_c/issues/33)
 
 ### Descripción
-El sistema debe permitir el registro de usuarios mediante al menos una plataforma externa.  
-No es necesaria la impelentacion de un sistema tradicional de registro mediante email y contrasena. En caso de implementarla deberá existir un mecanismo de verificación de contraseña e incluir mecanismos de validación y seguridad de credenciales.
+El sistema informara al administrador mediante correo electronico caundo queden 10 unidades de stock en un producto.
 
 ### Criterios de aceptación
-- [ ] Debe permitirse la registracion con al menos una plataforma externa.
-- [ ] no debe permitirse la registracion de un usuario ya registrado.
-- [ ] Se debe enviar un email de confirmación tras el registro.
+- [ ] Enviar notificación a los administradores cuando quede poco stock.
 
+---
 ## RF29 - Notificaciones comerciales
 
 **Tipo:** Funcional  
@@ -51,10 +46,7 @@ No es necesaria la impelentacion de un sistema tradicional de registro mediante 
 **Issue:** [issue #34](https://github.com/Chantun/sneaker_c/issues/34)
 
 ### Descripción
-El sistema debe permitir el registro de usuarios mediante al menos una plataforma externa.  
-No es necesaria la impelentacion de un sistema tradicional de registro mediante email y contrasena. En caso de implementarla deberá existir un mecanismo de verificación de contraseña e incluir mecanismos de validación y seguridad de credenciales.
+El sistema informara a los usuarios sobre nuevas promociones asctivas.
 
 ### Criterios de aceptación
-- [ ] Debe permitirse la registracion con al menos una plataforma externa.
-- [ ] no debe permitirse la registracion de un usuario ya registrado.
-- [ ] Se debe enviar un email de confirmación tras el registro.
+- [ ] Enviar notificación sobre promociones a los usuarios.
