@@ -30,7 +30,7 @@ Permite al usuario autenticado visualizar el listado detallado de todas sus comp
 **Actores secundarios:** Proveedor  
 
 ### Descripción
-Permite al administrador gestionar los productos del catálogo. El administrador puede actualizar las características, cambiar prioridades, agregar etiquetas, modificar precios y actualizar atributos generales de los artículos. El control de stock no se realiza de forma directa, sino que el ingreso de stock se produce mediante una orden de compra asociada a un proveedor, y la salida se genera a través de las ventas o de extracciones manuales con su respectivo motivo.  
+Permite al administrador gestionar los productos del catálogo. El administrador puede actualizar las características, cambiar prioridades, agregar etiquetas, modificar precios y actualizar atributos generales de los artículos. 
 
 ### Precondiciones
 - [ ] El sistema se encuentra disponible.
