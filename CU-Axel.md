@@ -48,7 +48,7 @@ Permite al administrador gestionar los productos del catálogo. El administrador
 ## CU08 - Repetir compra
 
 **Actor principal:** Usuario  
-**Actores secundarios:** Ninguno  
+**Actores secundarios:** -
 
 ### Descripción
 Permite al usuario autenticado volver a realizar una compra anterior, cargando nuevamente los productos correspondientes en su carrito de compras de forma rápida.  
