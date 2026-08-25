@@ -33,6 +33,7 @@
 | [RF29](Requerimientos-Notificaciones#rf29---notificaciones-comerciales) | Notificaciones comerciales | notificaciones | Should | Abierto | [issue #34](https://github.com/Chantun/sneaker_c/issues/34) |
 | [RF30](Requerimientos-Administración#rf30---descarga-de-estadísticas) | Descarga de estadísticas | administración | Could | Abierto | [issue #35](https://github.com/Chantun/sneaker_c/issues/35) |
 | [RF31](Requerimientos-Administración#rf31---orden-de-compra) | Orden de compra | administración | Must | Abierto | [issue #36](https://github.com/Chantun/sneaker_c/issues/36) |
+| [RF32](Requerimientos-Administración#rf32---información-del-stock) | Información del stock | administración | Should | Abierto | [issue #37](https://github.com/Chantun/sneaker_c/issues/37) |
 ---
 ## Requerimientos no funcionales
 
