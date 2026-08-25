@@ -416,7 +416,7 @@ Adicinalemente podrá ver alertas sobre bajo stock.
 6. El administrador puede explorar la información retornada.
 
 ---
-## CU19 - Consultar alertas de bajo stock
+## CU18 - Consultar alertas de bajo stock
 
 **Actor principal:** Administrador de ventas
 **Actores secundarios:** -  
