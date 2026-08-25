@@ -1,4 +1,4 @@
-## CU - Consultar historial de compras
+## CU07 - Consultar historial de compras
 
 **Actor principal:** Usuario  
 **Actores secundarios:** Ninguno  
