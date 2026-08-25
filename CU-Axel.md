@@ -1,7 +1,7 @@
 ## CU07 - Consultar historial de compras
 
 **Actor principal:** Usuario  
-**Actores secundarios:** Ninguno  
+**Actores secundarios:** -
 
 ### Descripción
 Permite al usuario autenticado visualizar el listado detallado de todas sus compras pasadas, incluyendo los productos adquiridos, precios, importes totales, descuentos aplicados y el estado general de los pedidos. Adicionalmente, desde esta interfaz el usuario podrá acceder a la opción de repetir una compra anterior.  
