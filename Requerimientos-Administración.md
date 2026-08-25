@@ -111,10 +111,12 @@ El administrador debe poder descargar las estadisticas en formato exel desde el 
 **Issue:** [issue #36](https://github.com/Chantun/sneaker_c/issues/36)
 
 ### Descripción
-El administrador debe poder cargar una orden de compra con los articulos comprados, el proveedor y la fecha.  
-Los datos de la orden se deben ver reflejados en la base de datos.  
-Este es el unico metodo para ingresar stock al catalogo.
+El administrador debe poder cargar una orden de compra con los articulos comprados, el proveedor, la fecha y monto.  
+Si el los articulos ya existian en la base da datos, solo modifica el stock disponible.  
+Si los articulos no existian, se generaran con valores base y prioridad 0, los cuales tendran que ser modificados por un administrador.
 
 ### Criterios de aceptación
 - [ ] El administrador debe poder registar compras stock.
 - [ ] Los cambios deben reflejarse en la base de datos.
+- [ ] Los productos ya existentes se les aumenta el stock.
+- [ ] Los productos nuevos se generan con valores por defecto y prioridad 0.
