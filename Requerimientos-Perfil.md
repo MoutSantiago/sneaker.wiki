@@ -81,7 +81,7 @@ Las mismas serán accesibles mediante el apartado del perfil, donde se podrá ha
 - [RF06 - Acceso al perfil](#rf06---acceso-al-perfil)
 
 ### Notas
-Las direcciones tambien deben ser seleccionables al momento de realizar una compra.
+Las direcciones también deben ser seleccionables al momento de realizar una compra.
 
 ---
 ## RF10 - Historial de compras
@@ -113,11 +113,11 @@ Cada compra mostrara características como:
 **Issue:** [issue #11](https://github.com/Chantun/sneaker_c/issues/11)
 
 ### Descripción
-El cliente debe poder recomprar algo desde su historial de compras.  
-Al recomprar el producto se le añadirá al historial con los datos actualizados en caso de que sigua con stock.
+El cliente debe poder re-comprar algo desde su historial de compras.  
+Al re-comprar el producto se le añadirá al historial con los datos actualizados en caso de que siga con stock.
 
 ### Criterios de aceptación
-- [ ] Al seleccionar la recompra el producto se suma al carrito.
+- [ ] Al seleccionar la re-compra el producto se suma al carrito.
 - [ ] Se verifica que el producto tenga stock.
 
 ### Dependencias
