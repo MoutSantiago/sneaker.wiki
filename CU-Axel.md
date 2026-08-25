@@ -102,7 +102,7 @@ Permite al administrador visualizar las alertas generadas por el sistema cuando 
 
 ### Precondiciones
 - [ ] El sistema se encuentra disponible.
-- [ ] El administrador debe haber iniciado sesión.  
+- [ ] El administrador se encuentra autenticado.  
 
 ### Postcondiciones
 - [ ] No se modifica información persistente del sistema.  
@@ -112,3 +112,26 @@ Permite al administrador visualizar las alertas generadas por el sistema cuando 
 2. El administrador selecciona la sección de estadísticas o alertas de stock.
 3. El sistema procesa y muestra el listado de productos que se encuentran por debajo del requisito mínimo de stock.
 4. El administrador explora y consulta la información de las alertas mostradas.
+
+## CU15 - Gestionar combos
+
+**Actor principal:** Administrador de ventas
+**Actores secundarios:** -  
+
+### Descripción
+Permite al administrador crear combos formados por un calzado y diversos accesorios. El sistema gestiona automáticamente la disponibilidad del combo en función del stock de los productos que lo integran; si uno de los productos componentes se queda sin stock, el combo se elimina o desactiva automáticamente.  
+
+### Precondiciones
+- [ ] El sistema se encuentra disponible.
+- [ ] El administrador se encuentra autenticado.   
+
+### Postcondiciones
+- [ ] Se registra la creación del combo en el sistema de manera persistente.
+- [ ] El sistema desactiva o elimina automáticamente el combo si alguno de sus productos componentes se queda sin stock.  
+
+### Secuencia
+1. El administrador accede al panel de administración y selecciona la sección de gestión de combos.
+2. El sistema muestra la interfaz para la creación de combos.
+3. El administrador selecciona un calzado y los diversos accesorios disponibles para conformar el combo.
+4. El administrador define los detalles del combo (nombre, precio, etc.) y confirma la creación.
+5. El sistema valida que todos los productos seleccionados tengan stock disponible y registra el combo en la base de datos.
