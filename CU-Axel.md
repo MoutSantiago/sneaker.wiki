@@ -27,7 +27,7 @@ Permite al usuario autenticado visualizar el listado detallado de todas sus comp
 ## CU - Gestionar productos
 
 **Actor principal:** Administrador  
-**Actores secundarios:** Proveedor  
+**Actores secundarios:** -  
 
 ### Descripción
 Permite al administrador gestionar los productos del catálogo. El administrador puede actualizar las características, cambiar prioridades, agregar etiquetas, modificar precios y actualizar atributos generales de los artículos. 
