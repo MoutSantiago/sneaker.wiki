@@ -57,8 +57,8 @@ Opcional
 
 ## CU05 - Iniciar sesión
 
-**Actor principal:** Usuario  
-**Actores secundarios:** Proveedor de autenticación externo 
+**Actor principal:** Usuario 
+**Actores secundarios:** Proveedor de autenticación externo  
 **Diagrama:** [CU05 - Diagrama de casos de uso](http//...)
 
 ### Descripción
@@ -91,7 +91,7 @@ Opcional
 ## CU09 - Consultar estado del pedido
 
 **Actor principal:** Usuario  
-**Actores secundarios:** Servicio de correo electrónico, si el usuario consulta el estado mediante una notificación
+**Actores secundarios:** Servicio de correo electrónico  
 **Diagrama:** [CU09 - Diagrama de casos de uso](http//...)
 
 ### Descripción
@@ -177,8 +177,8 @@ Opcional
 
 ## CU20 - Actualizar estado del pedido
 
-**Actor principal:** Administrador de ventas
-**Actores secundarios:** Servicio de correo electrónico 
+**Actor principal:** Administrador de ventas  
+**Actores secundarios:** Servicio de correo electrónico  
 **Diagrama:** [CU20 - Diagrama de casos de uso](http//...)
 
 ### Descripción
