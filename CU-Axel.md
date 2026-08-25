@@ -91,3 +91,24 @@ Permite al administrador extraer productos del catálogo de la tienda de forma m
 5. El administrador ingresa una justificación obligatoria para la extracción.
 6. El sistema valida los datos ingresados y registra de forma automática la fecha, hora y el nombre del administrador responsable.
 7. El sistema actualiza el stock del producto, guarda el registro de la extracción y muestra un mensaje de confirmación.
+
+## CU19 - Consultar alertas de bajo stock
+
+**Actor principal:** Administrador  
+**Actores secundarios:** -  
+
+### Descripción
+Permite al administrador visualizar las alertas generadas por el sistema cuando los productos alcanzan un nivel de stock bajo, facilitando la identificación rápida de aquellos artículos que requieren reposición.  
+
+### Precondiciones
+- [ ] El sistema se encuentra disponible.
+- [ ] El administrador debe haber iniciado sesión.  
+
+### Postcondiciones
+- [ ] No se modifica información persistente del sistema.  
+
+### Secuencia
+1. El administrador accede al panel de administración.
+2. El administrador selecciona la sección de estadísticas o alertas de stock.
+3. El sistema procesa y muestra el listado de productos que se encuentran por debajo del requisito mínimo de stock.
+4. El administrador explora y consulta la información de las alertas mostradas.
