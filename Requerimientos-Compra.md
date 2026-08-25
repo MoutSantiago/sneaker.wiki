@@ -9,10 +9,10 @@ El sistema deberá integrar un medio de pago electrónico mediante Mercado Pago.
 El sistema deberá registrar el resultado del proceso de pago y asociarlo con la compra correspondiente.  
 
 ### Criterios de aceptación
-- [ ] Cortrecta integracion con la API de mercado pago.
+- [ ] Correcta integración con la API de mercado pago.
 
 ### Notas
-Este es el unico metodo de pago con el que trabaja el sistema.
+Este es el único método de pago con el que trabaja el sistema.
 
 ---
 ## RF14 - Proceso de compra
@@ -32,7 +32,7 @@ El comprobante debe tener:
 - **Importe**
 
 ### Criterios de aceptación
-- [ ] Solo se peude comprar los productos del carrito.
+- [ ] Solo se puede comprar los productos del carrito.
 - [ ] Seleccionar/registrar dirección o usar una de un solo uso.
 - [ ] Revisar y mostrar el detalle de la compra.
 - [ ] Aplicar descuentos o cupones, si corresponde.
@@ -40,10 +40,10 @@ El comprobante debe tener:
 - [ ] Registrar la compra en la base de datos.
 - [ ] Generar un comprobante de la operación.
 - [ ] Mostrar al usuario una confirmación de la compra.
-- [ ] Enviar comprobante por correo electronico.
+- [ ] Enviar comprobante por correo electrónico.
 - [ ] Permitir el retorno del usuario a la página principal.
 
 ### Dependencias
-- [RF05 - Inicio de sesion](Requerimientos-Autenticación#rf05---inicio-de-sesion)
+- [RF05 - Inicio de sesión](Requerimientos-Autenticación#rf05---inicio-de-sesión)
 - [RF08 - Gestión del carrito](Requerimientos-Perfil#rf08---gestión-del-carrito)
 - [RF13 - Integración con Mercado Pago](#integración-con-mercado-pago)
