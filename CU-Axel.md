@@ -20,4 +20,4 @@ Permite al usuario autenticado visualizar el listado detallado de todas sus comp
 2. El usuario selecciona la opción de consultar historial de compras.
 3. El sistema carga y muestra el listado de compras realizadas con sus respectivos detalles (fecha, productos, montos y estado).
 4. El usuario explora el historial de compras.
-5. *(Opcional)* El usuario selecciona una compra anterior para visualizar su detalle completo o utilizar la opción de repetir la compra.
+5. (Opcional) El usuario selecciona una compra anterior para visualizar su detalle completo o utilizar la opción de repetir la compra.
