@@ -25,7 +25,7 @@ Permite al usuario autenticado visualizar el listado detallado de todas sus comp
 ## CU013 - Gestionar productos
 
 **Actor principal:** Administrador  
-**Actores secundarios:** Ninguno  
+**Actores secundarios:** -
 
 ### Descripción
 Permite al administrador gestionar el catálogo de productos de la tienda (calzados y accesorios). Esto incluye dar de alta nuevos productos, modificar sus atributos (talles, colores, precios, categorías), registrar el abastecimiento de stock mediante proveedores o dar de baja lógicamente los artículos que ya no se comercialicen.  
