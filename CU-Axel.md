@@ -44,3 +44,27 @@ Permite al administrador gestionar los productos del catálogo. El administrador
 4. El administrador modifica los campos permitidos (cambiar prioridad, etiquetar, actualizar características o modificar el precio).
 5. El administrador guarda los cambios realizados.
 6. El sistema valida la información, actualiza los datos del producto de manera persistente y muestra un mensaje de éxito.
+
+## CU - Repetir compra
+
+**Actor principal:** Usuario  
+**Actores secundarios:** Ninguno  
+
+### Descripción
+Permite al usuario autenticado seleccionar una compra anterior de su historial y volver a cargar los mismos productos directamente en su carrito de compras actual para repetir el pedido de forma rápida.  
+
+### Precondiciones
+- [ ] El sistema se encuentra disponible.
+- [ ] El usuario debe haber iniciado sesión.
+- [ ] El usuario posee al menos una compra anterior registrada en su historial.  
+
+### Postcondiciones
+- [ ] Los productos de la compra anterior quedan cargados en el carrito de compras actual del usuario.  
+
+### Secuencia
+1. El usuario ingresa a su sección de perfil y selecciona el historial de compras.
+2. El sistema muestra el listado de las compras realizadas previamente.
+3. El usuario selecciona una compra específica del historial.
+4. El usuario presiona la opción para repetir la compra seleccionada.
+5. El sistema verifica la disponibilidad de stock actual de los productos de dicha compra.
+6. El sistema carga los productos disponibles en el carrito de compras y redirige al usuario (o le muestra una notificación de éxito con el contenido agregado al carrito).
