@@ -24,10 +24,10 @@ Las promociones solo pueden ser creadas y editadas por un administrador.
 **Issue:** [issue #27](https://github.com/Chantun/sneaker_c/issues/27)
 
 ### Descripción
-El usuario deberia poder aplicar cupones porcentuales al momento de realizar una compra.  
+El usuario debería poder aplicar cupones porcentuales al momento de realizar una compra.  
 Los cupones son creados por un administrador.  
-Solo se puede canjear un cupon por compra.  
-Cada cupon debe tener:
+Solo se puede canjear un cupón por compra.  
+Cada cupón debe tener:
 - **Porcentaje**
 - **Usos**
 - **Fecha de inicio**
@@ -49,11 +49,11 @@ Cada cupon debe tener:
 **Issue:** [issue #28](https://github.com/Chantun/sneaker_c/issues/28)
 
 ### Descripción
-El sistema debe aplicar una tarifa de envio a la compra dependiendo del importe de la compra y de la ubicacion del envio.
+El sistema debe aplicar una tarifa de envío a la compra dependiendo del importe de la compra y de la ubicación del envío.
 
 ### Criterios de aceptación
-- [ ] No se cobra envio si una compra tiene un importe mayor a 200000 pesos.
-- [ ] El precio del envio varia según la ubicación.
+- [ ] No se cobra envío si una compra tiene un importe mayor a 200000 pesos.
+- [ ] El precio del envío varia según la ubicación.
 
 ### Dependencias
 - [RF14 - Proceso de compra](Requerimientos-Compra#rf14---proceso-de-compra)
@@ -67,7 +67,7 @@ El sistema debe aplicar una tarifa de envio a la compra dependiendo del importe 
 
 ### Descripción
 El sistema debe permitir la creación de combos los cuales incluyen un calsado y diversos accesorios.  
-Los combos solo pueden ser creados por el administrador y verian en función de la disponibilidad de los productos, si uno de los productos que lo conforman se acaba, el combo tambien.
+Los combos solo pueden ser creados por el administrador y verían en función de la disponibilidad de los productos, si uno de los productos que lo conforman se acaba, el combo también.
 
 ### Criterios de aceptación
 - [ ] Que se puedan crear combos.
