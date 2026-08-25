@@ -21,7 +21,7 @@
 | [RF17](Requerimientos-Administración#rf17---extracción) | Extracción | administración | Should | Abierto | [issue #17](https://github.com/Chantun/sneaker_c/issues/17) |
 | [RF18](Requerimientos-Administración#rf18---estadísticas) | Estadísticas | administración | Should | Abierto | [issue #18](https://github.com/Chantun/sneaker_c/issues/18) |
 | [RF19](Requerimientos-Administración#rf19---soporte) | Soporte | administración | Must | Abierto | [issue #19](https://github.com/Chantun/sneaker_c/issues/19) |
-| [RF20](Requerimientos-Notificaciones#rf20---notificaciones) | Notificaciones | notificaciones | Should | Abierto | [issue #20](https://github.com/Chantun/sneaker_c/issues/20) |
+| [RF20](Requerimientos-Notificaciones#rf20---notificaciones-de-pedido) | Notificaciones de pedido | notificaciones | Must | Abierto | [issue #20](https://github.com/Chantun/sneaker_c/issues/20) |
 | [RF21](Requerimientos-Promos#rf21---promociones) | Promociones | promos | Must | Abierto | [issue #26](https://github.com/Chantun/sneaker_c/issues/26) |
 | [RF22](Requerimientos-Promos#rf22---cupones) | Cupones | promos | Must | Abierto | [issue #27](https://github.com/Chantun/sneaker_c/issues/27) |
 | [RF23](Requerimientos-Promos#rf23---tarifa-de-envío) | Tarifa de envío | promos | Should | Abierto | [issue #28](https://github.com/Chantun/sneaker_c/issues/28) |
