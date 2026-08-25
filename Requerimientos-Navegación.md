@@ -14,10 +14,10 @@ El catálogo deberá incluir productos pertenecientes, entre otras, a las siguie
 Los combos deberán estar condicionados a la disponibilidad de los productos que los componen.
 
 ### Criterios de aceptación
-- [ ] La navegacion debe ser accesible sin iniciar sesion.
+- [ ] La navegación debe ser accesible sin iniciar sesión.
 
 ### Notas
-El inicio de sesion se pedira al intentar acceder a ciertas funcionalidades.
+El inicio de sesión se pedirá al intentar acceder a ciertas funcionalidades.
 
 ---
 ## RF02 - Búsqueda de productos
@@ -29,11 +29,11 @@ El inicio de sesion se pedira al intentar acceder a ciertas funcionalidades.
 ### Descripción
 El sistema deberá permitir realizar búsquedas de productos dentro del catálogo.  
 La búsqueda deberá permitir filtrar productos utilizando los diferentes atributos disponibles.  
-Los filtros permiten filtrar por varias categorias como por varios colores.
+Los filtros permiten filtrar por varias categorías como por varios colores.
 
 ### Criterios de aceptación
-- [ ] Debe poder buscar productos por coincidencia de nombre o descripcion.
-- [ ] Debe poder filtar el catalogo en base a los atributos disponibles.
+- [ ] Debe poder buscar productos por coincidencia de nombre o descripción.
+- [ ] Debe poder filtrar el catalogo en base a los atributos disponibles.
 
 ### Dependencias
 - [RF01 - Navegación del catálogo](#rf01---navegación-del-catalogo)
@@ -54,10 +54,10 @@ El asistente podrá utilizar información como:
 
 ### Criterios de aceptación
 - [ ] Se debe poder acceder desde el catalogo.
-- [ ] A travez de un texto dado debe poder recomendar productos.
+- [ ] A través de un texto dado debe poder recomendar productos.
 
 ### Dependencias
 - [RF01 - Navegación del catálogo](#rf01---navegación-del-catalogo)
 
 ### Notas
-El asistente es marketing, un filtrado de ocacion, es decirt por el uso que el cliente le quiere dar al calzado, la intencion es que se "adapte" a las necesidades del cliente.
+El asistente es marketing, un filtrado de ocación, es decir por el uso que el cliente le quiere dar al calzado, la intención es que se "adapte" a las necesidades del cliente.
