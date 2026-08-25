@@ -120,3 +120,23 @@ Si los articulos no existian, se generaran con valores base y prioridad 0, los c
 - [ ] Los cambios deben reflejarse en la base de datos.
 - [ ] Los productos ya existentes se les aumenta el stock.
 - [ ] Los productos nuevos se generan con valores por defecto y prioridad 0.
+
+---
+## RF32 - Información del stock
+
+**Tipo:** Funcional  
+**Prioridad: SHOULD**  
+**Issue:** [issue #37](https://github.com/Chantun/sneaker_c/issues/37)
+
+### Descripción
+El administrador debe poder acceder a una sección dedicada para ver la informació actual del stock.  
+Esta sección debe ser accedible desde el panel de administración.  
+Debe mostrar información general sobre el stock.  
+Debe mostrar alertas sobre bajo stock.  
+Debe permitir al administrador filtrar por productos o categorias para ver información especifica.
+
+### Criterios de aceptación
+- [ ] El administrador debe poder acceder a la sección de stock.
+- [ ] Debe mostrar información general sobre el stock.
+- [ ] Debe mostrar alertas de bajo stock.
+- [ ] Se debo poder buscar información sobre productos o categorias especificas.
