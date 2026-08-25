@@ -48,21 +48,22 @@ Permite al administrador gestionar los productos del catálogo. El administrador
 ## CU08 - Repetir compra
 
 **Actor principal:** Usuario  
-**Actores secundarios:** -
+**Actores secundarios:** -  
 
 ### Descripción
-Permite al usuario autenticado volver a realizar una compra anterior, cargando nuevamente los productos correspondientes en su carrito de compras de forma rápida.  
+Permite al usuario autenticado recomprar algo desde su historial de compras. Al seleccionar la recompra, el producto se suma al carrito siempre y cuando tenga stock disponible.  
 
 ### Precondiciones
 - [ ] El sistema se encuentra disponible.
 - [ ] El usuario debe haber iniciado sesión.  
 
 ### Postcondiciones
-- [ ] Los productos de la compra seleccionada se cargan en el carrito actual del usuario.  
+- [ ] El producto seleccionado se añade al carrito con los datos actualizados.  
 
 ### Secuencia
-1. El usuario accede a la sección correspondiente a sus compras anteriores.
+1. El usuario accede a su historial de compras.
 2. El sistema muestra el listado de las compras previas.
-3. El usuario selecciona la opción para repetir una compra específica.
-4. El sistema procesa la solicitud y agrega los productos al carrito actual.
-5. El sistema muestra una confirmación al usuario.
+3. El usuario selecciona la opción para recomprar un producto de su historial.
+4. El sistema verifica que el producto tenga stock disponible.
+5. El sistema añade el producto al carrito de compras con sus datos actualizados.
+6. El sistema muestra una confirmación de la acción al usuario.
