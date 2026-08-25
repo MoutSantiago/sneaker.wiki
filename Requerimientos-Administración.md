@@ -26,7 +26,7 @@ El administrador debe poder ingresar a un panel especial donde tiene todas las o
 - [ ] El panel se debe acceder desde la pagina principal.
 
 ### Dependencias
-- [RF01 - Navegación del catálogo](Requerimientos-Navegacion#rf01---navegación-del-catálogo)
+- [RF01 - Navegación del catálogo](Requerimientos-Navegación#rf01---navegación-del-catálogo)
 - [RF15 - Administrador](#rf15---administrador)
 
 ---
@@ -95,10 +95,10 @@ Los administradores tendrán un apartado en el panel de administración donde pu
 **Issue:** [issue #35](https://github.com/Chantun/sneaker_c/issues/35)
 
 ### Descripción
-El administrador debe poder descargar las estadisticas en formato exel desde el apartado de estadisticas.
+El administrador debe poder descargar las estadísticas en formato exel desde el apartado de estadísticas.
 
 ### Criterios de aceptación
-- [ ] Debe permitirse la descarga de estadisticas en formato exel.
+- [ ] Debe permitirse la descarga de estadísticas en formato exel.
 
 ### Dependencias
 - [RF18 - Estadísticas](#rf18---estadísticas)
@@ -111,12 +111,12 @@ El administrador debe poder descargar las estadisticas en formato exel desde el 
 **Issue:** [issue #36](https://github.com/Chantun/sneaker_c/issues/36)
 
 ### Descripción
-El administrador debe poder cargar una orden de compra con los articulos comprados, el proveedor, la fecha y monto.  
-Si el los articulos ya existian en la base da datos, solo modifica el stock disponible.  
-Si los articulos no existian, se generaran con valores base y prioridad 0, los cuales tendran que ser modificados por un administrador.
+El administrador debe poder cargar una orden de compra con los artículos comprados, el proveedor, la fecha y monto.  
+Si el los artículos ya existían en la base da datos, solo modifica el stock disponible.  
+Si los artículos no existían, se generaran con valores base y prioridad 0, los cuales tendrán que ser modificados por un administrador.
 
 ### Criterios de aceptación
-- [ ] El administrador debe poder registar compras stock.
+- [ ] El administrador debe poder registrar compras stock.
 - [ ] Los cambios deben reflejarse en la base de datos.
 - [ ] Los productos ya existentes se les aumenta el stock.
 - [ ] Los productos nuevos se generan con valores por defecto y prioridad 0.
@@ -129,17 +129,17 @@ Si los articulos no existian, se generaran con valores base y prioridad 0, los c
 **Issue:** [issue #37](https://github.com/Chantun/sneaker_c/issues/37)
 
 ### Descripción
-El administrador debe poder acceder a una sección dedicada para ver la informació actual del stock.  
-Esta sección debe ser accedible desde el panel de administración.  
+El administrador debe poder acceder a una sección dedicada para ver la información actual del stock.  
+Esta sección debe ser accesible desde el panel de administración.  
 Debe mostrar información general sobre el stock.  
 Debe mostrar alertas sobre bajo stock.  
-Debe permitir al administrador filtrar por productos o categorias para ver información especifica.
+Debe permitir al administrador filtrar por productos o categorías para ver información especifica.
 
 ### Criterios de aceptación
 - [ ] El administrador debe poder acceder a la sección de stock.
 - [ ] Debe mostrar información general sobre el stock.
 - [ ] Debe mostrar alertas de bajo stock.
-- [ ] Se debo poder buscar información sobre productos o categorias especificas.
+- [ ] Se debo poder buscar información sobre productos o categorías especificas.
 
 ---
 ## RF33 - Actualizar pedidos
@@ -156,5 +156,5 @@ Solo puede actualizar el estado de hacia delante:
 
 ### Criterios de aceptación
 - [ ] El administrador debe poder acceder a la sección de pedidos.
-- [ ] El sistema debe cargar los pedidos que estan en curso.
-- [ ] El administrador puede actualizar el estdo del pedido.
+- [ ] El sistema debe cargar los pedidos que están en curso.
+- [ ] El administrador puede actualizar el estado del pedido.
