@@ -87,6 +87,7 @@ Los administradores tendrán un apartado en el panel de administración donde pu
 ### Dependencias
 - [RF16 - Panel de administración](#rf16---panel-de-administración)
 
+---
 ## RF30 - Descarga de estadísticas
 
 **Tipo:** Funcional  
@@ -94,10 +95,26 @@ Los administradores tendrán un apartado en el panel de administración donde pu
 **Issue:** [issue #35](https://github.com/Chantun/sneaker_c/issues/35)
 
 ### Descripción
-El sistema debe permitir el registro de usuarios mediante al menos una plataforma externa.  
-No es necesaria la impelentacion de un sistema tradicional de registro mediante email y contrasena. En caso de implementarla deberá existir un mecanismo de verificación de contraseña e incluir mecanismos de validación y seguridad de credenciales.
+El administrador debe poder descargar las estadisticas en formato exel desde el apartado de estadisticas.
 
 ### Criterios de aceptación
-- [ ] Debe permitirse la registracion con al menos una plataforma externa.
-- [ ] no debe permitirse la registracion de un usuario ya registrado.
-- [ ] Se debe enviar un email de confirmación tras el registro.
+- [ ] Debe permitirse la descarga de estadisticas en formato exel.
+
+### Dependencias
+- [RF18 - Estadísticas](#rf18---estadísticas)
+
+---
+## RF31 - Orden de compra
+
+**Tipo:** Funcional  
+**Prioridad: MUST**  
+**Issue:** [issue #36](https://github.com/Chantun/sneaker_c/issues/36)
+
+### Descripción
+El administrador debe poder cargar una orden de compra con los articulos comprados, el proveedor y la fecha.  
+Los datos de la orden se deben ver reflejados en la base de datos.  
+Este es el unico metodo para ingresar stock al catalogo.
+
+### Criterios de aceptación
+- [ ] El administrador debe poder registar compras stock.
+- [ ] Los cambios deben reflejarse en la base de datos.
