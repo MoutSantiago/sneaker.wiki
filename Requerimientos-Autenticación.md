@@ -1,4 +1,4 @@
-## RF04 - Registro de Usuario
+## RF04 - Registro de Usuario OAuth
 
 **Tipo:** Funcional  
 **Prioridad: MUST**  
@@ -6,7 +6,6 @@
 
 ### Descripción
 El sistema debe permitir el registro de usuarios mediante al menos una plataforma externa.  
-No es necesaria la implementación de un sistema tradicional de registro mediante email y contraseña. En caso de implementarla deberá existir un mecanismo de verificación de contraseña e incluir mecanismos de validación y seguridad de credenciales.
 
 ### Criterios de aceptación
 - [ ] Debe permitirse la registración con al menos una plataforma externa.
@@ -14,20 +13,23 @@ No es necesaria la implementación de un sistema tradicional de registro mediant
 - [ ] Se debe enviar un email de confirmación tras el registro.
 
 ---
-## RF05 - Inicio de sesión
+## RF05 - Inicio de sesión OAuth
 
 **Tipo:** Funcional  
 **Prioridad: MUST**  
 **Issue:** [issue #5](https://github.com/Chantun/sneaker_c/issues/5)
 
 ### Descripción
-De la misma forma que el registro, el inicio de sesión debe ser posible mediante una plataforma externa.  
-Si se permite el registro mediante credenciales, debe permitirse el inicio de sesión mediante el mismo sesión.
+De la misma forma que el registro, el inicio de sesión debe ser posible mediante una plataforma externa.
 
 ### Criterios de aceptación
 - [ ] Debe permitirse iniciar sesión con al menos una plataforma externa.
 - [ ] Si no se tiene cuenta se redirige al registro.
 
+- [RF04 - Registro de usuario](#rf04---registro-de-usuario-oauth)
+- [RF25 - Registro de usuario tradicional](#rf25---registro-de-usuario-tradicional)
+
+---
 ## RF25 - Registro de Usuario tradicional
 
 **Tipo:** Funcional  
@@ -35,14 +37,15 @@ Si se permite el registro mediante credenciales, debe permitirse el inicio de se
 **Issue:** [issue #30](https://github.com/Chantun/sneaker_c/issues/30)
 
 ### Descripción
-El sistema debe permitir el registro de usuarios mediante al menos una plataforma externa.  
-No es necesaria la impelentacion de un sistema tradicional de registro mediante email y contrasena. En caso de implementarla deberá existir un mecanismo de verificación de contraseña e incluir mecanismos de validación y seguridad de credenciales.
+El sistema debe permitir el registro tradicional mediante correo y contraseña.  
+El sistema debe asegurarse de la seguiridad de los datos del ususario.
 
 ### Criterios de aceptación
-- [ ] Debe permitirse la registracion con al menos una plataforma externa.
+- [ ] Debe permitirse la registracion con correo y contraseña.
 - [ ] no debe permitirse la registracion de un usuario ya registrado.
 - [ ] Se debe enviar un email de confirmación tras el registro.
 
+---
 ## RF26 - Inicio de sesión tradicional
 
 **Tipo:** Funcional  
@@ -50,15 +53,12 @@ No es necesaria la impelentacion de un sistema tradicional de registro mediante 
 **Issue:** [issue #31](https://github.com/Chantun/sneaker_c/issues/31)
 
 ### Descripción
-El sistema debe permitir el registro de usuarios mediante al menos una plataforma externa.  
-No es necesaria la impelentacion de un sistema tradicional de registro mediante email y contrasena. En caso de implementarla deberá existir un mecanismo de verificación de contraseña e incluir mecanismos de validación y seguridad de credenciales.
+El sistema debe permitir el inicio de sesión tradicional con correo y contraseña.
 
 ### Criterios de aceptación
-- [ ] Debe permitirse la registracion con al menos una plataforma externa.
-- [ ] no debe permitirse la registracion de un usuario ya registrado.
-- [ ] Se debe enviar un email de confirmación tras el registro.
+- [ ] Debe permitirse el inicio de sesión con correo y contraseña.
+- [ ] Si no se tiene cuenta se redirige al registro.
 
 ### Dependencias
-- [RF04 - Registro de usuario](#rf04---registro-de-usuario)
 - [RF25 - Registro de usuario tradicional](#rf25---registro-de-usuario-tradicional)
 
