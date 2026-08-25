@@ -3,7 +3,7 @@
 | ID     | Nombre              | Modulo | Prioridad | Estado | Issue |
 |--------|---------------------|--------|-----------|--------|-------|
 | [RF01](Requerimientos-Navegación#rf01---navegación-del-catálogo) | Navegación del catálogo | navegación | Must | Abierto | [issue #1](https://github.com/Chantun/sneaker_c/issues/1) |
-| [RF02](Requerimientos-Navegación#rf02---búsqueda-de-productos) | Busqueda de productos | navegación | Must | Abierto | [issue #2](https://github.com/Chantun/sneaker_c/issues/2) |
+| [RF02](Requerimientos-Navegación#rf02---búsqueda-de-productos) | Búsqueda de productos | navegación | Must | Abierto | [issue #2](https://github.com/Chantun/sneaker_c/issues/2) |
 | [RF03](Requerimientos-Navegación#rf03---asistente-de-búsqueda) | Asistente de búsqueda | navegación | Must | Abierto | [issue #3](https://github.com/Chantun/sneaker_c/issues/3) |
 | [RF04](Requerimientos-Autenticación#rf04---registro-de-usuario-oauth) | Registro de usuario OAuth | autenticación | Must | Abierto | [issue #4](https://github.com/Chantun/sneaker_c/issues/4) |
 | [RF05](Requerimientos-Autenticación#rf05---inicio-de-sesión-oauth) | Inicio de sesión OAuth | autenticación | Must | Abierto | [issue #5](https://github.com/Chantun/sneaker_c/issues/5) |
