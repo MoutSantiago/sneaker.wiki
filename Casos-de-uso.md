@@ -23,7 +23,7 @@ Permite al usuario consultar el catálogo de productos disponibles en Sneaker si
 6. El sistema muestra el detalle general del producto.
 
 ---
-## CU02 - Buscar y consultar productos
+## CU02 - Buscar productos
 
 **Actor principal:** Usuario / Usuario no autenticado  
 **Actores secundarios:** -  
@@ -51,8 +51,8 @@ Permite al usuario localizar productos dentro del catálogo mediante búsquedas 
 ---
 ## CU03 - Consultar detalles de producto
 
-**Actor principal:** Usuario  
-**Actores secundarios:** Administrador
+**Actor principal:** Usuario / Usuario no autenticado  
+**Actores secundarios:** -
 
 ### Descripción
 Permite al usuario ver la información concreta sobre un producto sin la necesidad de haber iniciado sesión.  
@@ -75,7 +75,7 @@ Tambien se debo poder acceder a ellos mediante el carrito o el historial de comp
 ---
 ## CU04 - Registrarse
 
-**Actor principal:** Usuario  
+**Actor principal:** Usuario / Usuario no autenticado  
 **Actores secundarios:** Plataforma externa
 
 ### Descripción
@@ -132,7 +132,7 @@ Permite al usuario autenticarse en el sistema para acceder a las funcionalidades
 ## CU06 - Gestionar perfil
 
 **Actor principal:** Usuario  
-**Actores secundarios:** Administrador
+**Actores secundarios:** -
 
 ### Descripción
 Permite al usuario ingresar a su perfil y gestional la información en el.  
@@ -309,7 +309,7 @@ Permite al administrador gestionar los productos del catálogo. El administrador
 ---
 ## CU13 - Gestionar de promociones y cupones
 
-**Actor principal:** Administrador  
+**Actor principal:** Administrador de ventas  
 **Actores secundarios:** -  
 
 ### Descripción
@@ -406,7 +406,7 @@ Permite al administrador consultar información estadística relacionada con las
 ---
 ## CU17 - Consultar información del stock
 
-**Actor principal:** Administrador  
+**Actor principal:** Administrador de ventas  
 **Actores secundarios:** -  
 
 ### Descripción
