@@ -67,3 +67,27 @@ Permite al usuario autenticado recomprar algo desde su historial de compras. Al 
 4. El sistema verifica que el producto tenga stock disponible.
 5. El sistema añade el producto al carrito de compras con sus datos actualizados.
 6. El sistema muestra una confirmación de la acción al usuario.
+
+## CU16 - Registrar extracción de productos
+
+**Actor principal:** Administrador  
+**Actores secundarios:** -  
+
+### Descripción
+Permite al administrador extraer productos del catálogo de la tienda de forma manual, registrando obligatoriamente la cantidad, la justificación, la fecha, la hora y el nombre de quien realizó la extracción.  
+
+### Precondiciones
+- [ ] El sistema se encuentra disponible.
+- [ ] El administrador debe haber iniciado sesión.  
+
+### Postcondiciones
+- [ ] Se registra la extracción en el sistema, actualizando el stock del producto de manera persistente junto con sus datos de auditoría (justificación, fecha, hora y usuario responsable).  
+
+### Secuencia
+1. El administrador accede al panel de administración y selecciona la opción de extracción de productos.
+2. El sistema muestra el catálogo o listado disponible de productos.
+3. El administrador selecciona el producto que quiere extraer.
+4. El administrador indica la cantidad de unidades que desea extraer.
+5. El administrador ingresa una justificación obligatoria para la extracción.
+6. El sistema valida los datos ingresados y registra de forma automática la fecha, hora y el nombre del administrador responsable.
+7. El sistema actualiza el stock del producto, guarda el registro de la extracción y muestra un mensaje de confirmación.
