@@ -55,8 +55,8 @@ Permite al usuario localizar productos dentro del catálogo mediante búsquedas 
 
 ### Descripción
 Permite al usuario ver la información concreta sobre un producto sin la necesidad de haber iniciado sesión.  
-Los productos deben ser accesibles dede el catalogo.  
-Tambien se debe poder acceder a ellos mediante el carrito o el historial de compras en caso de que el usuario haya iniciado sesión.
+Los productos deben ser accesibles desde el catalogo.  
+También se debe poder acceder a ellos mediante el carrito o el historial de compras en caso de que el usuario haya iniciado sesión.
 
 ### Precondiciones
 - [ ] El sistema se encuentra disponible.
@@ -69,7 +69,7 @@ Tambien se debe poder acceder a ellos mediante el carrito o el historial de comp
 ### Secuencia
 1. El usuario ingresa a un producto.
 2. El sistema muestra la información del producto.
-3. El usuario explora la información del prodcuto.
+3. El usuario explora la información del producto.
 
 ---
 ## CU04 - Registrarse
@@ -95,7 +95,7 @@ Permite al usuario registrarse en la pagina mediante una plataforma externa.
 3. El usuario selecciona la plataforma externa.
 4. La plataforma se encarga del registro y de los datos del usuario.
 5. El usuario queda registrado.
-6. El sistema le envia una notificación de confirmación.
+6. El sistema le envía una notificación de confirmación.
 
 ---
 ## CU05 - Iniciar sesión
@@ -147,7 +147,7 @@ Adicionalmente, el usuario podrá gestionar favoritos, carrito y direcciones.
 ### Secuencia
 1. El usuario ingresa a su perfil.
 2. El sistema carga la información del usuario.
-3. El usuario puede modificar la información que no haya sido generada automaticamente en el registro.
+3. El usuario puede modificar la información que no haya sido generada automáticamente en el registro.
 4. El usuario puede acceder y modificar a la sección de favoritos.
 5. El usuario puede acceder y modificar a la sección de direcciones.
 6. El usuario puede acceder a su carrito.
@@ -184,7 +184,7 @@ Permite al usuario autenticado visualizar el listado detallado de todas sus comp
 **Actores secundarios:** -  
 
 ### Descripción
-Permite al usuario autenticado recomprar algo desde su historial de compras. Al seleccionar la recompra, el producto se suma al carrito siempre y cuando tenga stock disponible.  
+Permite al usuario autenticado re-comprar algo desde su historial de compras. Al seleccionar la re-compra, el producto se suma al carrito siempre y cuando tenga stock disponible.  
 
 ### Precondiciones
 - [ ] El sistema se encuentra disponible.
@@ -197,7 +197,7 @@ Permite al usuario autenticado recomprar algo desde su historial de compras. Al 
 ### Secuencia
 1. El usuario accede a su historial de compras.
 2. El sistema muestra el listado de las compras previas.
-3. El usuario selecciona la opción para recomprar un producto de su historial.
+3. El usuario selecciona la opción para re-comprar un producto de su historial.
 4. El sistema verifica que el producto tenga stock disponible.
 5. El sistema añade el producto al carrito de compras con sus datos actualizados.
 6. El sistema muestra una confirmación de la acción al usuario.
@@ -328,7 +328,7 @@ Permite al administrador crear, modificar o eliminar promociones y cupones.
 3. El administrador puede crear promociones.
 4. El administrador puede modificar promociones existentes.
 5. El administrador puede eliminar promociones existentes.
-6. El sistema guarda los cmabios realizados.
+6. El sistema guarda los cambios realizados.
 
 ---
 ## CU14 - Gestionar combos
@@ -337,7 +337,7 @@ Permite al administrador crear, modificar o eliminar promociones y cupones.
 **Actores secundarios:** -  
 
 ### Descripción
-Permite al administrador crear combos formados por un calzado y diversos accesorios. El sistema gestiona automáticamente la disponibilidad del combo en función del stock de los productos que lo integran; si uno de los productosque lo componen se queda sin stock, el combo se elimina o desactiva automáticamente.  
+Permite al administrador crear combos formados por un calzado y diversos accesorios. El sistema gestiona automáticamente la disponibilidad del combo en función del stock de los productos que lo integran; si uno de los productos que lo componen se queda sin stock, el combo se elimina o desactiva automáticamente.  
 
 ### Precondiciones
 - [ ] El sistema se encuentra disponible.
@@ -425,7 +425,7 @@ Adicionalmente podrá ver alertas sobre bajo stock.
 1. El administrador accede al panel de administración.
 2. El administrador accede a la sección de stock.
 3. El sistema cargará la información general y alertas.
-4. El administrador puede buscar información específica sobre categorias o productos.
+4. El administrador puede buscar información específica sobre categorías o productos.
 5. El sistema carga la información sobre los productos buscados.
 6. El administrador puede explorar la información retornada.
 
