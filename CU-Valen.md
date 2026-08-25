@@ -15,5 +15,8 @@ Breve resumen del propósito del caso de uso y en qué contexto ocurre.
 ### Postcondiciones
 - [ ] El usuario queda autenticado y con una sesión activa.
 
+### Secuencia (flujo)
+Opcional
+
 ### Notas
 Opcional
