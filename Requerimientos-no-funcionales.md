@@ -45,9 +45,9 @@ El stock no puede ser modificado manualmente, solo mediante compra de productos,
 **Issue:** [issue #25](https://github.com/Chantun/sneaker_c/issues/25)
 
 ### Descripción
-El sistema debera considerar la disponibilidad de los productos.  
-El sistema debera alertar al administrador cuando quede poco stock de un determinado producto.  
+El sistema deberá considerar la disponibilidad de los productos.  
+El sistema deberá alertar al administrador cuando quede poco stock de un determinado producto.  
 Cuando un producto no posea unidades disponibles:
-- Debera mostrarce como 'no stock'
-- Debera reducirse su prioridad en los resultados de busqueda y navegacion.
-- No debera permitirse su compra.
+- Deberá mostrarse como 'no stock'
+- Deberá reducirse su prioridad en los resultados de búsqueda y navegación.
+- No deberá permitirse su compra.
