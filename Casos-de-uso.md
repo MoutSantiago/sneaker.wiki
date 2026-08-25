@@ -55,8 +55,8 @@ Permite al usuario localizar productos dentro del catálogo mediante búsquedas 
 
 ### Descripción
 Permite al usuario ver la información concreta sobre un producto sin la necesidad de haber iniciado sesión.  
-Los porductos deben ser accesibles dede el catalogo.  
-Tambien se debo poder acceder a ellos mediante el carrito o el historial de compras en caso de que el usuario haya iniciado sesión.
+Los productos deben ser accesibles dede el catalogo.  
+Tambien se debe poder acceder a ellos mediante el carrito o el historial de compras en caso de que el usuario haya iniciado sesión.
 
 ### Precondiciones
 - [ ] El sistema se encuentra disponible.
