@@ -2,7 +2,7 @@
 
 **Actor principal:** Usuario / Usuario no autenticado  
 **Actores secundarios:** -  
-**Diagrama:** [CU01 - Diagrama de flujo](http//...)
+**Diagrama:** [CU01 - Diagrama de casos de uso](http//...)
 
 ### Descripción
 Permite al usuario consultar el catálogo de productos disponibles en Sneaker sin necesidad de iniciar sesión. El usuario podrá recorrer las categorías y visualizar información general de los productos ofrecidos.
@@ -30,7 +30,7 @@ Opcional
 
 **Actor principal:** Usuario / Usuario no autenticado  
 **Actores secundarios:** -  
-**Diagrama:** [CU01 - Diagrama de flujo](http//...)
+**Diagrama:** [CU02 - Diagrama de casos de uso](http//...)
 
 ### Descripción
 Permite al usuario localizar productos dentro del catálogo mediante búsquedas y filtros, y consultar el detalle de un producto determinado.
@@ -116,30 +116,96 @@ Permite al usuario consultar el estado actual de sus pedidos realizados y accede
 ### Notas
 Opcional
 
-## CU01 - Consultar catálogo
+## CU12 - Utilizar asistente
 
 **Actor principal:** Usuario / Usuario no autenticado  
 **Actores secundarios:** -  
-**Diagrama:** [CU01 - Diagrama de flujo](http//...)
+**Diagrama:** [CU12 - Diagrama de casos de uso](http//...)
 
 ### Descripción
-Permite al usuario consultar el catálogo de productos disponibles en Sneaker sin necesidad de iniciar sesión. El usuario podrá recorrer las categorías y visualizar información general de los productos ofrecidos.
+Permite al usuario utilizar un asistente que recopila sus preferencias y recomienda productos del catálogo que sean compatibles con ellas.
 
 ### Precondiciones
 - [ ] El sistema se encuentra disponible.
-- [ ] Existen productos registrados en el catálogo.
+- [ ] Existen productos registrados.
+- [ ] Los productos poseen información suficiente para realizar las recomendaciones.
 
 ### Postcondiciones
-- [ ] El usuario visualiza el catálogo y la información general de los productos disponibles.
-- [ ] No se modifica información persistente del sistema.
+- [ ] El sistema presenta al usuario una lista de productos recomendados de acuerdo con sus preferencias.
+- [ ] No se modifica información del catálogo.
 
 ### Secuencia (flujo)
-1. El usuario ingresa al catálogo.
-2. El sistema muestra las categorías disponibles.
-3. El usuario selecciona una categoría o visualiza el catálogo general.
-4. El sistema muestra los productos correspondientes.
-5. El usuario puede seleccionar un producto para consultar su información.
-6. El sistema muestra el detalle general del producto.
+1. El usuario accede al asistente de recomendaciones.
+2. El sistema solicita información relacionada con las preferencias o necesidades del usuario.
+3. El usuario proporciona sus preferencias.
+4. El sistema analiza las preferencias ingresadas.
+5. El sistema consulta las características y etiquetas asociadas a los productos.
+6. El sistema identifica los productos compatibles con las preferencias.
+7. El sistema muestra los productos recomendados.
+8. El usuario puede seleccionar un producto recomendado para consultar su detalle.
+
+### Notas
+Opcional
+
+## CU17 - Consultar estadísticas
+
+**Actor principal:** Administrador de ventas
+**Actores secundarios:** -  
+**Diagrama:** [CU17 - Diagrama de casos de uso](http//...)
+
+### Descripción
+Permite al administrador consultar información estadística relacionada con las ventas y el funcionamiento del negocio para facilitar el seguimiento y la toma de decisiones.
+
+### Precondiciones
+- [ ] El administrador se encuentra autenticado.
+- [ ] Existen datos registrados en el sistema.
+
+### Postcondiciones
+- [ ] El administrador visualiza las estadísticas solicitadas.
+- [ ] No se modifica información del sistema.
+
+### Secuencia (flujo)
+1. El administrador accede al módulo de estadísticas.
+2. El sistema verifica que el usuario tenga permisos de administrador.
+3. El sistema muestra las estadísticas disponibles.
+4. El administrador selecciona, si corresponde, el período o criterio que desea consultar.
+5. El sistema procesa la información.
+6. El sistema muestra los resultados al administrador.
+
+### Notas
+Opcional
+
+## CU20 - Actualizar estado del pedido
+
+**Actor principal:** Administrador de ventas
+**Actores secundarios:** Servicio de correo electrónico 
+**Diagrama:** [CU20 - Diagrama de casos de uso](http//...)
+
+### Descripción
+Permite al administrador actualizar el estado de un pedido para reflejar su situación dentro del proceso de entrega y notificar al cliente sobre el cambio.
+
+### Precondiciones
+- [ ] El administrador se encuentra autenticado.
+- [ ] El administrador posee permisos para gestionar pedidos.
+- [ ] El pedido se encuentra registrado en el sistema.
+- [ ] El estado seleccionado es válido para el pedido.
+
+### Postcondiciones
+- [ ] El estado del pedido queda actualizado.
+- [ ] El nuevo estado queda registrado en el sistema.
+- [ ] El usuario recibe la notificación correspondiente.
+
+### Secuencia (flujo)
+1. El administrador accede a la gestión de pedidos.
+2. El sistema muestra los pedidos disponibles.
+3. El administrador selecciona un pedido.
+4. El sistema muestra la información y el estado actual del pedido.
+5. El administrador selecciona el nuevo estado.
+6. El sistema valida que el cambio de estado sea válido.
+7. El sistema actualiza el estado del pedido.
+8. El sistema registra la modificación.
+9. El sistema notifica al usuario sobre el cambio de estado.
+10. El sistema muestra al administrador la confirmación de la actualización.
 
 ### Notas
 Opcional
