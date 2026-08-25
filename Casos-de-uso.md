@@ -51,8 +51,8 @@ Permite al usuario localizar productos dentro del catálogo mediante búsquedas 
 ---
 ## CU03 - Consultar detalles de producto
 
-**Actor principal:** Usuario
-**Actores secundarios:** Administrador 
+**Actor principal:** Usuario  
+**Actores secundarios:** Administrador
 
 ### Descripción
 Permite al usuario ver la información concreta sobre un producto sin la necesidad de haber iniciado sesión.  
@@ -75,7 +75,7 @@ Tambien se debo poder acceder a ellos mediante el carrito o el historial de comp
 ---
 ## CU04 - Registrarse
 
-**Actor principal:** Usuario
+**Actor principal:** Usuario  
 **Actores secundarios:** Plataforma externa
 
 ### Descripción
@@ -101,7 +101,7 @@ Permite al usuario registrarse en la plataforma mediante una plataforma externa.
 ---
 ## CU05 - Iniciar sesión
 
-**Actor principal:** Usuario 
+**Actor principal:** Usuario  
 **Actores secundarios:** Proveedor de autenticación externo
 
 ### Descripción
@@ -131,7 +131,7 @@ Permite al usuario autenticarse en el sistema para acceder a las funcionalidades
 ---
 ## CU06 - Gestionar perfil
 
-**Actor principal:** Usuario
+**Actor principal:** Usuario  
 **Actores secundarios:** Administrador
 
 ### Descripción
@@ -230,7 +230,7 @@ Permite al usuario consultar el estado actual de sus pedidos realizados y accede
 ---
 ## CU10 - Realizar compra
 
-**Actor principal:** Usuario
+**Actor principal:** Usuario  
 **Actores secundarios:** Mercado Pago
 
 ### Descripción
@@ -285,7 +285,7 @@ Permite al usuario utilizar un asistente que recopila sus preferencias y recomie
 ---
 ## CU12 - Gestionar productos
 
-**Actor principal:** Administrador de ventas
+**Actor principal:** Administrador de ventas  
 **Actores secundarios:** -  
 
 ### Descripción
@@ -309,7 +309,8 @@ Permite al administrador gestionar los productos del catálogo. El administrador
 ---
 ## CU13 - Gestionar de promociones y cupones
 
-**Actor principal:** Administrador
+**Actor principal:** Administrador  
+**Actores secundarios:** -  
 
 ### Descripción
 Permite al administrador crear, modificar o eliminar promociones y cupones.
@@ -331,7 +332,7 @@ Permite al administrador crear, modificar o eliminar promociones y cupones.
 ---
 ## CU14 - Gestionar combos
 
-**Actor principal:** Administrador de ventas
+**Actor principal:** Administrador de ventas  
 **Actores secundarios:** -  
 
 ### Descripción
@@ -355,7 +356,7 @@ Permite al administrador crear combos formados por un calzado y diversos accesor
 ---
 ## CU15 - Registrar extracción de productos
 
-**Actor principal:** Administrador de ventas
+**Actor principal:** Administrador de ventas  
 **Actores secundarios:** -  
 
 ### Descripción
@@ -405,7 +406,8 @@ Permite al administrador consultar información estadística relacionada con las
 ---
 ## CU17 - Consultar información del stock
 
-**Actor principal:** Administrador
+**Actor principal:** Administrador  
+**Actores secundarios:** -  
 
 ### Descripción
 Permite al administrador ver la información sobre el stock actual.  
@@ -429,7 +431,7 @@ Adicinalemente podrá ver alertas sobre bajo stock.
 ---
 ## CU18 - Consultar alertas de bajo stock
 
-**Actor principal:** Administrador de ventas
+**Actor principal:** Administrador de ventas  
 **Actores secundarios:** -  
 
 ### Descripción
