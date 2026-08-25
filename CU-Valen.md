@@ -1,22 +1,27 @@
-## Ejemplo de formato (ia)
-## CU01 - Iniciar sesión con proveedor externo
+## CU01 - Consultar catálogo
 
-**Actor principal:** Usuario no autenticado  
-**Actores secundarios:** Proveedor OAuth (Google, GitHub, etc.)  
+**Actor principal:** Usuario / Usuario no autenticado  
+**Actores secundarios:** -  
 **Diagrama:** [CU01 - Diagrama de flujo](http//...)
 
 ### Descripción
-Breve resumen del propósito del caso de uso y en qué contexto ocurre.
+Permite al usuario consultar el catálogo de productos disponibles en Sneaker sin necesidad de iniciar sesión. El usuario podrá recorrer las categorías y visualizar información general de los productos ofrecidos.
 
 ### Precondiciones
-- [ ] El usuario cuenta con una cuenta activa en el proveedor externo.
-- [ ] El sistema tiene configurada la integración OAuth con dicho proveedor.
+- [ ] El sistema se encuentra disponible.
+- [ ] Existen productos registrados en el catálogo.
 
 ### Postcondiciones
-- [ ] El usuario queda autenticado y con una sesión activa.
+- [ ] El usuario visualiza el catálogo y la información general de los productos disponibles.
+- [ ] No se modifica información persistente del sistema.
 
 ### Secuencia (flujo)
-Opcional
+1. El usuario ingresa al catálogo.
+2. El sistema muestra las categorías disponibles.
+3. El usuario selecciona una categoría o visualiza el catálogo general.
+4. El sistema muestra los productos correspondientes.
+5. El usuario puede seleccionar un producto para consultar su información.
+6. El sistema muestra el detalle general del producto.
 
 ### Notas
 Opcional
