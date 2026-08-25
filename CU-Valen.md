@@ -59,7 +59,6 @@ Opcional
 
 **Actor principal:** Usuario  
 **Actores secundarios:** Proveedor de autenticación externo
-
 **Diagrama:** [CU05 - Diagrama de casos de uso](http//...)
 
 ### Descripción
@@ -93,7 +92,6 @@ Opcional
 
 **Actor principal:** Usuario / Usuario no autenticado  
 **Actores secundarios:** Servicio de correo electrónico, si el usuario consulta el estado mediante una notificación.
-
 **Diagrama:** [CU09 - Diagrama de casos de uso](http//...)
 
 ### Descripción
