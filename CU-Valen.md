@@ -149,7 +149,7 @@ Opcional
 
 ## CU17 - Consultar estadísticas
 
-**Actor principal:** Administrador de ventas
+**Actor principal:** Administrador de ventas  
 **Actores secundarios:** -  
 **Diagrama:** [CU17 - Diagrama de casos de uso](http//...)
 
