@@ -24,7 +24,7 @@ Permite al usuario autenticado visualizar el listado detallado de todas sus comp
 
 ## CU013 - Gestionar productos
 
-**Actor principal:** Administrador  
+**Actor principal:** Administrador de ventas
 **Actores secundarios:** -  
 
 ### Descripción
@@ -70,7 +70,7 @@ Permite al usuario autenticado recomprar algo desde su historial de compras. Al 
 
 ## CU16 - Registrar extracción de productos
 
-**Actor principal:** Administrador  
+**Actor principal:** Administrador de ventas
 **Actores secundarios:** -  
 
 ### Descripción
@@ -94,7 +94,7 @@ Permite al administrador extraer productos del catálogo de la tienda de forma m
 
 ## CU19 - Consultar alertas de bajo stock
 
-**Actor principal:** Administrador  
+**Actor principal:** Administrador de ventas
 **Actores secundarios:** -  
 
 ### Descripción
