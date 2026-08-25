@@ -38,7 +38,7 @@ De la misma forma que el registro, el inicio de sesión debe ser posible mediant
 
 ### Descripción
 El sistema debe permitir el registro tradicional mediante correo y contraseña.  
-El sistema debe asegurarse de la seguiridad de los datos del ususario.
+El sistema debe asegurarse de la seguridad de los datos del usuario.
 
 ### Criterios de aceptación
 - [ ] Debe permitirse la registración con correo y contraseña.
