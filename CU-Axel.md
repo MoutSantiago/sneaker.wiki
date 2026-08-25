@@ -24,25 +24,25 @@ Permite al usuario autenticado visualizar el listado detallado de todas sus comp
 
 ## CU013 - Gestionar productos
 
+## CU - Gestionar productos
+
 **Actor principal:** Administrador  
-**Actores secundarios:** -
+**Actores secundarios:** Proveedor  
 
 ### Descripción
-Permite al administrador gestionar el catálogo de productos de la tienda (calzados y accesorios). Esto incluye dar de alta nuevos productos, modificar sus atributos (talles, colores, precios, categorías), registrar el abastecimiento de stock mediante proveedores o dar de baja lógicamente los artículos que ya no se comercialicen.  
+Permite al administrador gestionar los productos del catálogo. El administrador puede actualizar las características, cambiar prioridades, agregar etiquetas, modificar precios y actualizar atributos generales de los artículos. El control de stock no se realiza de forma directa, sino que el ingreso de stock se produce mediante una orden de compra asociada a un proveedor, y la salida se genera a través de las ventas o de extracciones manuales con su respectivo motivo.  
 
 ### Precondiciones
 - [ ] El sistema se encuentra disponible.
-- [ ] El administrador debe haber iniciado sesión con sus credenciales autorizadas.  
+- [ ] El administrador debe haber iniciado sesión con su cuenta autorizada.  
 
 ### Postcondiciones
-- [ ] Se registran, modifican o actualizan los datos y el stock de los productos en la base de datos de manera persistente.  
+- [ ] Se registran y persisten los cambios en los atributos, precios, etiquetas o prioridades de los productos en la base de datos.  
 
 ### Secuencia
-1. El administrador accede al panel de administración.
-2. El administrador selecciona la sección de gestión de productos / catálogo.
-3. El sistema muestra el listado actual de productos con sus detalles y niveles de stock.
-4. El administrador selecciona una de las opciones de gestión:
-   - **Alta:** Ingresa los datos del nuevo producto (nombre, categorías, talles, colores, precios y stock inicial asociado a una orden de proveedor).
-   - **Modificación:** Selecciona un producto existente, edita sus atributos o precios y guarda los cambios.
-   - **Baja / Eliminación lógica:** Selecciona un producto para retirarlo o darlo de baja del catálogo activo.
-5. El sistema valida la información ingresada, actualiza la base de datos y muestra un mensaje de confirmación al administrador.
+1. El administrador accede al panel de administración y selecciona la sección de gestión de productos.
+2. El sistema muestra el listado actual de productos de la tienda con sus detalles y stock.
+3. El administrador selecciona un producto para editarlo o gestionarlo.
+4. El administrador modifica los campos permitidos (cambiar prioridad, etiquetar, actualizar características o modificar el precio).
+5. El administrador guarda los cambios realizados.
+6. El sistema valida la información, actualiza los datos del producto de manera persistente y muestra un mensaje de éxito.
