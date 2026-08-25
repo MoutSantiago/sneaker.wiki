@@ -140,3 +140,21 @@ Debe permitir al administrador filtrar por productos o categorias para ver infor
 - [ ] Debe mostrar información general sobre el stock.
 - [ ] Debe mostrar alertas de bajo stock.
 - [ ] Se debo poder buscar información sobre productos o categorias especificas.
+
+---
+## RF33 - Actualizar pedidos
+
+**Tipo:** Funcional  
+**Prioridad: MUST**  
+**Issue:** [issue #38](https://github.com/Chantun/sneaker_c/issues/38)
+
+### Descripción
+El administrador debe ser quien actualiza la información sobre el estado de cada pedido.  
+Solo puede actualizar el estado de hacia delante:
+- En preparación => En camino
+- En camino => Llegó
+
+### Criterios de aceptación
+- [ ] El administrador debe poder acceder a la sección de pedidos.
+- [ ] El sistema debe cargar los pedidos que estan en curso.
+- [ ] El administrador puede actualizar el estdo del pedido.
