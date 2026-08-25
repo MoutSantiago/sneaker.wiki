@@ -32,7 +32,7 @@ Permite al administrador gestionar los productos del catálogo. El administrador
 
 ### Precondiciones
 - [ ] El sistema se encuentra disponible.
-- [ ] El administrador debe haber iniciado sesión con su cuenta autorizada.  
+- [ ] El administrador se encuentra autenticado.
 
 ### Postcondiciones
 - [ ] Se registran y persisten los cambios en los atributos, precios, etiquetas o prioridades de los productos en la base de datos.  
@@ -78,7 +78,7 @@ Permite al administrador extraer productos del catálogo de la tienda de forma m
 
 ### Precondiciones
 - [ ] El sistema se encuentra disponible.
-- [ ] El administrador debe haber iniciado sesión.  
+- [ ] El administrador se encuentra autenticado. 
 
 ### Postcondiciones
 - [ ] Se registra la extracción en el sistema, actualizando el stock del producto de manera persistente junto con sus datos de auditoría (justificación, fecha, hora y usuario responsable).  
