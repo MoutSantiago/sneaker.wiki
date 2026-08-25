@@ -24,8 +24,6 @@ Permite al usuario autenticado visualizar el listado detallado de todas sus comp
 
 ## CU013 - Gestionar productos
 
-## CU - Gestionar productos
-
 **Actor principal:** Administrador  
 **Actores secundarios:** -  
 
