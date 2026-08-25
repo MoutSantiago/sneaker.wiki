@@ -20,7 +20,6 @@ Permite al usuario consultar el catálogo de productos disponibles en Sneaker si
 3. El usuario selecciona una categoría o visualiza el catálogo general.
 4. El sistema muestra los productos correspondientes.
 5. El usuario puede seleccionar un producto para consultar su información.
-6. El sistema muestra el detalle general del producto.
 
 ---
 ## CU02 - Buscar productos
