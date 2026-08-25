@@ -45,7 +45,7 @@ Permite al administrador gestionar los productos del catálogo. El administrador
 5. El administrador guarda los cambios realizados.
 6. El sistema valida la información, actualiza los datos del producto de manera persistente y muestra un mensaje de éxito.
 
-## CU - Repetir compra
+## CU08 - Repetir compra
 
 **Actor principal:** Usuario  
 **Actores secundarios:** Ninguno  
