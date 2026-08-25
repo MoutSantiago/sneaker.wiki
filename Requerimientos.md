@@ -28,6 +28,9 @@
 | [RF24](Requerimientos-Promos#rf24---combos) | Combos | promos | Must | Abierto | [issue #29](https://github.com/Chantun/sneaker_c/issues/29) |
 | [RF25](Requerimientos-Autenticación#rf25---registro-de-usuario-tradicional) | Registro de usuario tradicional | autenticación | Could | Abierto | [issue #30](https://github.com/Chantun/sneaker_c/issues/30) |
 | [RF26](Requerimientos-Autenticación#rf26---inicio-de-sesión-tradicional) | Inicio de sesión tradicional | autenticación | Could | Abierto | [issue #31](https://github.com/Chantun/sneaker_c/issues/31) |
+| [RF27](Requerimientos-Notificaciones#rf27---notificaciones-de-inicio-de-sesión) | Notificaciones de inicio de sesión | notificaciones | Could | Abierto | [issue #32](https://github.com/Chantun/sneaker_c/issues/32) |
+| [RF28](Requerimientos-Notificaciones#rf28---notificaciones-administración) | Notificaciones administración | notificaciones | Must | Abierto | [issue #33](https://github.com/Chantun/sneaker_c/issues/33) |
+| [RF29](Requerimientos-Notificaciones#rf29---notificaciones-comerciales) | Notificaciones comerciales | notificaciones | Should | Abierto | [issue #34](https://github.com/Chantun/sneaker_c/issues/34) |
 | [RF30](Requerimientos-Administración#rf30---descarga-de-estadísticas) | Descarga de estadísticas | administración | Could | Abierto | [issue #35](https://github.com/Chantun/sneaker_c/issues/35) |
 | [RF31](Requerimientos-Administración#rf31---orden-de-compra) | Orden de compra | administración | Must | Abierto | [issue #36](https://github.com/Chantun/sneaker_c/issues/36) |
 ---
