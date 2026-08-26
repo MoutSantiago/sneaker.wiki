@@ -50,5 +50,5 @@
 | [RNF07](Requerimientos-no-funcionales#rnf07---trazabilidad) | Trazabilidad | Must | Abierto | [issue #40](https://github.com/Chantun/sneaker_c/issues/40) |
 | [RNF08](Requerimientos-no-funcionales#rnf08---mantenibilidad) | Mantenibilidad | Should | Abierto | [issue #41](https://github.com/Chantun/sneaker_c/issues/41) |
 | [RNF09](Requerimientos-no-funcionales#rnf09---recuperación-ante-errores) | Recuperación ante errores | Should | Abierto | [issue #42](https://github.com/Chantun/sneaker_c/issues/42) |
-| [RNF10](Requerimientos-no-funcionales#rnf10---privacidad) | Privacidad | Must | Abierto | [issue #43](https://github.com/Chantun/sneaker_c/issues/43) |
+| [RNF10](Requerimientos-no-funcionales#rnf10---privacidad) | Privacidad | Could | Abierto | [issue #43](https://github.com/Chantun/sneaker_c/issues/43) |
 | [RNF11](Requerimientos-no-funcionales#rnf11---observabilidad) | Observabilidad | Could | Abierto | [issue #44](https://github.com/Chantun/sneaker_c/issues/44) |
