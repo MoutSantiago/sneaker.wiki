@@ -33,7 +33,7 @@ De la misma forma que el registro, el inicio de sesión debe ser posible mediant
 ## RF25 - Registro de Usuario tradicional
 
 **Tipo:** Funcional  
-**Prioridad: COULD**  
+**Prioridad: WON'T**  
 **Issue:** [issue #30](https://github.com/Chantun/sneaker_c/issues/30)
 
 ### Descripción
@@ -50,7 +50,7 @@ El sistema debe asegurarse de la seguridad de los datos del usuario.
 ## RF26 - Inicio de sesión tradicional
 
 **Tipo:** Funcional  
-**Prioridad: COULD**  
+**Prioridad: WON'T**  
 **Issue:** [issue #31](https://github.com/Chantun/sneaker_c/issues/31)
 
 ### Descripción
