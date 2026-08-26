@@ -6,8 +6,8 @@
 
 ### Descripción
 La interfaz deberá adaptarse correctamente a computadoras, tablets y dispositivos móviles.
----
 
+---
 ## RNF02 - Protección de datos
 
 **Tipo:** No funcional  
@@ -16,8 +16,8 @@ La interfaz deberá adaptarse correctamente a computadoras, tablets y dispositiv
 
 ### Descripción
 El sistema deberá garantizar la confidencialidad de los datos personales y de las credenciales almacenadas.
----
 
+---
 ## RNF03 - Integridad de las transacciones
 
 **Tipo:** No funcional  
@@ -26,8 +26,8 @@ El sistema deberá garantizar la confidencialidad de los datos personales y de l
 
 ### Descripción
 El sistema deberá garantizar que una compra confirmada quede registrada correctamente y asociada al usuario correspondiente.
----
 
+---
 ## RNF04 - Integridad del stock
 
 **Tipo:** No funcional  
@@ -36,8 +36,8 @@ El sistema deberá garantizar que una compra confirmada quede registrada correct
 
 ### Descripción
 El sistema deberá evitar que se confirme la compra de unidades que ya no se encuentran disponibles.
----
 
+---
 ## RNF05 - Integración con servicios externos
 
 **Tipo:** No funcional  
@@ -46,8 +46,8 @@ El sistema deberá evitar que se confirme la compra de unidades que ya no se enc
 
 ### Descripción
 El sistema deberá poder comunicarse de manera segura con Mercado Pago y con el servicio de correo electrónico.
----
 
+---
 ## RNF06 - Consistencia de la información
 
 **Tipo:** No funcional  
@@ -56,8 +56,8 @@ El sistema deberá poder comunicarse de manera segura con Mercado Pago y con el 
 
 ### Descripción
 La información mostrada al cliente sobre precios, disponibilidad, promociones y pedidos deberá mantenerse consistente con la información almacenada en el sistema.
----
 
+---
 ## RNF07 - Trazabilidad
 
 **Tipo:** No funcional  
@@ -66,8 +66,8 @@ La información mostrada al cliente sobre precios, disponibilidad, promociones y
 
 ### Descripción
 Las operaciones administrativas que afecten el inventario deberán quedar registradas, incluyendo el responsable y el motivo de la operación.
----
 
+---
 ## RNF08 - Mantenibilidad
 
 **Tipo:** No funcional  
@@ -76,8 +76,8 @@ Las operaciones administrativas que afecten el inventario deberán quedar regist
 
 ### Descripción
 El sistema deberá estar desarrollado de forma modular, permitiendo modificar o incorporar funcionalidades sin afectar innecesariamente otros componentes.
----
 
+---
 ## RNF09 - Recuperación ante errores
 
 **Tipo:** No funcional  
@@ -86,8 +86,8 @@ El sistema deberá estar desarrollado de forma modular, permitiendo modificar o 
 
 ### Descripción
 Ante un error durante una operación, el sistema deberá evitar registrar información parcial o inconsistente.
----
 
+---
 ## RNF10 - Privacidad
 
 **Tipo:** No funcional  
@@ -96,8 +96,8 @@ Ante un error durante una operación, el sistema deberá evitar registrar inform
 
 ### Descripción
 Los datos personales de los clientes no deberán estar disponibles para otros clientes ni exponerse innecesariamente en la interfaz.
----
 
+---
 ## RNF11 - Observabilidad
 
 **Tipo:** No funcional  
@@ -106,4 +106,3 @@ Los datos personales de los clientes no deberán estar disponibles para otros cl
 
 ### Descripción
 El sistema podría contar con métricas y registros técnicos que faciliten la detección de errores y problemas de rendimiento.
----
