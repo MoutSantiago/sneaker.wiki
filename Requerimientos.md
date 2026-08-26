@@ -41,8 +41,14 @@
 
 | ID     | Nombre              | Prioridad | Estado | Issue |
 |--------|---------------------|-----------|--------|-------|
-| [RNF01](Requerimientos-no-funcionales#rnf01---diseño-responsive) | Diseño responsive | Should | Abierto | [issue #21](https://github.com/Chantun/sneaker_c/issues/21) |
-| [RNF02](Requerimientos-no-funcionales#rnf02---seguridad) | Seguridad | Must | Abierto | [issue #22](https://github.com/Chantun/sneaker_c/issues/22) |
-| [RNF03](Requerimientos-no-funcionales#rnf03---integración-externa) | Integración externa | Must | Abierto | [issue #23](https://github.com/Chantun/sneaker_c/issues/23) |
-| [RNF04](Requerimientos-no-funcionales#rnf04---manejo-de-stock) | Manejo de stock | Must | Abierto | [issue #24](https://github.com/Chantun/sneaker_c/issues/24) |
-| [RNF05](Requerimientos-no-funcionales#rnf05---disponibilidad) | Disponibilidad | Must | Abierto | [issue #25](https://github.com/Chantun/sneaker_c/issues/25) |
+| [RNF01](Requerimientos-no-funcionales#rnf01---diseño-responsive) | Diseño responsive | Must | Abierto | [issue #21](https://github.com/Chantun/sneaker_c/issues/21) |
+| [RNF02](Requerimientos-no-funcionales#rnf02---protección-de-datos) | Protección de datos | Must | Abierto | [issue #22](https://github.com/Chantun/sneaker_c/issues/22) |
+| [RNF03](Requerimientos-no-funcionales#rnf03---integridad-de-las-transacciones) | Integridad de las transacciones | Must | Abierto | [issue #23](https://github.com/Chantun/sneaker_c/issues/23) |
+| [RNF04](Requerimientos-no-funcionales#rnf04---integridad-del-stock) | Integridad del stock | Must | Abierto | [issue #24](https://github.com/Chantun/sneaker_c/issues/24) |
+| [RNF05](Requerimientos-no-funcionales#rnf05---integración-con-servicios-externos) | Integración con servicios externos | Must | Abierto | [issue #25](https://github.com/Chantun/sneaker_c/issues/25) |
+| [RNF06](Requerimientos-no-funcionales#rnf06---consistencia-de-la-información) | Consistencia de la información | Must | Abierto | [issue #39](https://github.com/Chantun/sneaker_c/issues/39) |
+| [RNF07](Requerimientos-no-funcionales#rnf07---trazabilidad) | Trazabilidad | Must | Abierto | [issue #40](https://github.com/Chantun/sneaker_c/issues/40) |
+| [RNF08](Requerimientos-no-funcionales#rnf08---mantenibilidad) | Mantenibilidad | Should | Abierto | [issue #41](https://github.com/Chantun/sneaker_c/issues/41) |
+| [RNF09](Requerimientos-no-funcionales#rnf09---recuperación-ante-errores) | Recuperación ante errores | Should | Abierto | [issue #42](https://github.com/Chantun/sneaker_c/issues/42) |
+| [RNF10](Requerimientos-no-funcionales#rnf10---privacidad) | Privacidad | Must | Abierto | [issue #43](https://github.com/Chantun/sneaker_c/issues/43) |
+| [RNF11](Requerimientos-no-funcionales#rnf11---observabilidad) | Observabilidad | Could | Abierto | [issue #44](https://github.com/Chantun/sneaker_c/issues/44) |
