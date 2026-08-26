@@ -91,7 +91,7 @@ Ante un error durante una operación, el sistema deberá evitar registrar inform
 ## RNF10 - Privacidad
 
 **Tipo:** No funcional  
-**Prioridad: MUST**  
+**Prioridad: COULD**  
 **Issue:** [issue #43](https://github.com/Chantun/sneaker_c/issues/43)
 
 ### Descripción
