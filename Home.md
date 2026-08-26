@@ -20,6 +20,3 @@ El sistema esta dirigido solamente a consumidores finales.
 
 ### Identidad visual
 Se partirá de un logotipo oficial que les darán para extraer los colores principales y guiar el diseño. La estética debe ser formal, limpia y que cumpla su finalidad de manera directa.
-
----
-## 
