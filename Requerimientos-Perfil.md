@@ -145,3 +145,23 @@ Los estados del envió son:
 ### Dependencias
 - [RF06 - Acceso al perfil](#rf06---acceso-al-perfil)
 - [RF14 - Proceso de compra](Requerimientos-Compra#rf14---proceso-de-compra)
+
+---
+## RF34 - Reseñas
+
+**Tipo:** Funcional  
+**Prioridad: SHOULD**  
+**Issue:** [issue #45](https://github.com/Chantun/sneaker_c/issues/45)
+
+### Descripción
+El sistema deberia permitir a los clientes reseñar a los porductos que hayan comprado y ya hayan llegado.  
+Esta función debe estar alojada en el historial de compras y en la pagina del producto comprado.  
+Las reseñas deben mostrarse en la pagina del producto.
+
+### Criterios de aceptación
+- [ ] Se debe poder crear reseñas con rating de 1 - 5 y un comentario.
+- [ ] Las reseñas deben ser vistas dese la pestaña del producto.
+
+### Dependencias
+- [RF10 - Historial de compras](#rf10---historial-de-compras)
+- [RF12 - Seguimiento de pedidos](#rf12---seguimiento-de-pedidos)
