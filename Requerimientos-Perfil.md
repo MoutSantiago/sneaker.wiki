@@ -154,7 +154,7 @@ Los estados del envió son:
 **Issue:** [issue #45](https://github.com/Chantun/sneaker_c/issues/45)
 
 ### Descripción
-El sistema deberia permitir a los clientes reseñar a los porductos que hayan comprado y ya hayan llegado.  
+El sistema debería permitir a los clientes reseñar a los productos que hayan comprado y ya hayan llegado.  
 Esta función debe estar alojada en el historial de compras y en la pagina del producto comprado.  
 Las reseñas deben mostrarse en la pagina del producto.
 
