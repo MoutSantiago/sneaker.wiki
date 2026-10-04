@@ -64,8 +64,24 @@ Los principales objetivos del proyecto son:
 - Mantener una correcta organización y trazabilidad del desarrollo.
 
 ---
+# 3. Metodología scrum
 
-# 3. Metodología de trabajo
+La metodología elegida será la metodología ágil scrum.  
+
+## Sprints
+Los sprints durarán 2 semanas, con una estimación de 4 a 6 horas de trabajo diarias por integrante del equipo en días hábiles, haciendo un total estimado de 120 horas por sprint.
+
+## Priorización
+Las tareas están priorizadas con MoSCoW y se seguirá esta clasificación para el oren de desarrollo.
+
+## Esfuerzo
+La estimación de esfuerzo de cada tarea se hará en horas.
+
+## Daily scrum
+Se realizarán reuniones cortas con los integrantes del grupo varias veces por semana.
+
+---
+# 4. Metodología de trabajo
 
 El desarrollo del proyecto se realizará de manera incremental, dividiendo el trabajo en diferentes fases.
 
