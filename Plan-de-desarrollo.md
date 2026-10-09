@@ -211,51 +211,8 @@ Obtener un sistema funcional con los errores detectados documentados y corregido
 
 ---
 
-# 8. Fase 6 - Peer Review
 
-## Objetivo
-
-Realizar una revisión cruzada del trabajo desarrollado por los integrantes del equipo.
-
-Cada integrante deberá revisar código o funcionalidades desarrolladas por otro integrante.
-
-## Actividades
-
-* Revisar Pull Requests.
-* Verificar criterios de aceptación.
-* Revisar legibilidad del código.
-* Revisar organización del código.
-* Detectar posibles errores.
-* Verificar que los cambios no afecten otras funcionalidades.
-* Verificar el cumplimiento de los requerimientos.
-* Proponer correcciones.
-* Registrar observaciones en los Pull Requests.
-
-## Flujo
-
-```text
-Desarrollo
-    ↓
-Pull Request
-    ↓
-Revisión por otro integrante
-    ↓
-Correcciones
-    ↓
-Nueva revisión
-    ↓
-Aprobación
-    ↓
-Merge
-```
-
-## Resultado esperado
-
-Contar con código revisado y aprobado antes de su integración.
-
----
-
-# 9. Fase 7 - Preparación y entrega final
+# 8. Fase 6 - Preparación y entrega final
 
 ## Objetivo
 
@@ -285,25 +242,44 @@ Obtener una versión funcional del sistema con su documentación correspondiente
 
 ---
 
-# 10. Metodología scrum
+# 9. Metodología Scrumban
 
-La metodología elegida será la metodología ágil scrum.  
+La metodología elegida para el desarrollo del proyecto será **Scrumban**, un enfoque híbrido que combina la estructura de planificación, los eventos y los objetivos por sprint de Scrum con la gestión visual del flujo de trabajo y las restricciones de trabajo en curso (WIP) de Kanban.
+Esta metodología permitirá organizar el desarrollo mediante períodos de planificación definidos, manteniendo al mismo tiempo la flexibilidad necesaria para adaptarse a cambios de prioridades, dificultades técnicas y dependencias entre tareas.
 
 ## Sprints
-Los sprints durarán 2 semanas, con una estimación de 4 a 6 horas de trabajo diarias por integrante del equipo en días hábiles, haciendo un total estimado de 120 horas por sprint.
+Los sprints tendrán una duración de **2 semanas**. Se estima una dedicación de entre 4 y 6 horas diarias por integrante durante los días hábiles, lo que representa una capacidad teórica de entre 120 y 180 horas por sprint para el equipo completo de tres integrantes.
+Al comienzo de cada sprint, el equipo definirá un objetivo y seleccionará las tareas prioritarias que se abordarán, considerando su importancia, complejidad, dependencias y capacidad disponible.
+Al finalizar el sprint, se revisarán los resultados obtenidos y se evaluará el cumplimiento del objetivo establecido.
 
 ## Priorización
-Las tareas están priorizadas con MoSCoW y se seguirá esta clasificación para el orden de desarrollo.
+Las tareas se priorizarán mediante el criterio **MoSCoW**, utilizando las siguientes categorías:
 
-## Esfuerzo
-La estimación de esfuerzo de cada tarea se hará en horas.
+* _Must:_ funcionalidades indispensables.
+* _Should:_ funcionalidades importantes, pero no imprescindibles para la primera entrega.
+* _Could:_ funcionalidades deseables que se implementarán si existe capacidad disponible.
+* _Won't:_ funcionalidades que quedan fuera del alcance acordado para la entrega actual.
 
-## Daily scrum
-Se realizarán reuniones cortas con los integrantes del grupo varias veces por semana.
+La prioridad permitirá organizar el orden de desarrollo y seleccionar las tareas para cada sprint.
+
+## Reuniones de seguimiento
+Se realizarán reuniones breves varias veces por semana para revisar el avance de las tareas, identificar bloqueos y coordinar el trabajo entre los integrantes.
+Además, al inicio de cada sprint se realizará la planificación del período y, al finalizar, una revisión de los resultados y una retrospectiva para identificar oportunidades de mejora.
+
+## Tablero de trabajo
+El flujo de trabajo se visualizará mediante **GitHub Projects**, utilizando las siguientes columnas:
+
+* _Backlog:_ tareas identificadas que todavía no fueron seleccionadas para su ejecución.
+* _Disponible:_ tareas priorizadas y preparadas para comenzar.
+* _En progreso:_ tareas que se encuentran en desarrollo.
+* _En revisión:_ tareas pendientes de pruebas, revisión o aprobación.
+* _Finalizado:_ tareas completadas, verificadas e integradas.
+
+Las tareas bloqueadas deberán identificarse para facilitar su seguimiento y resolución.
 
 ---
 
-# 11. Organización del repositorio
+# 10. Organización del repositorio
 
 El repositorio se organizará progresivamente a medida que avance el desarrollo.
 
@@ -342,7 +318,7 @@ El repositorio contendrá principalmente:
 
 ---
 
-# 12. Estrategia de ramas
+# 11. Estrategia de ramas
 
 Se utilizará una estrategia basada en el **estándar gitflow** para organizar el desarrollo.
 
@@ -389,7 +365,7 @@ Una vez finalizada una funcionalidad, se realizará un Pull Request para integra
 
 ---
 
-# 13. Gestión mediante GitHub Issues
+# 12. Gestión mediante GitHub Issues
 
 Cada tarea relevante del desarrollo deberá estar representada mediante una Issue.
 
@@ -437,7 +413,7 @@ Cuando una tarea sea completada y revisada, deberá cerrarse.
 
 ---
 
-# 14. Milestones
+# 13. Milestones
 
 Las Milestones se utilizarán para agrupar Issues correspondientes a diferentes etapas del desarrollo.
 
@@ -455,7 +431,7 @@ Las Issues deberán asociarse a la Milestone correspondiente para facilitar el s
 
 ---
 
-# 15. Criterios generales de finalización
+# 14. Criterios generales de finalización
 
 Una funcionalidad será considerada finalizada cuando cumpla con las siguientes condiciones:
 
@@ -474,7 +450,7 @@ Para una funcionalidad que dependa de otros módulos, también deberá verificar
 
 ---
 
-# 16. Seguimiento del proyecto
+# 15. Seguimiento del proyecto
 
 El avance del proyecto será controlado mediante:
 
@@ -508,7 +484,7 @@ Las tareas de mayor tamaño podrán dividirse en subtareas para facilitar el seg
 
 ---
 
-# 17. Herramientas previstas
+# 16. Herramientas previstas
 
 | Herramienta            | Uso                                 |
 | ---------------------- | ----------------------------------- |
